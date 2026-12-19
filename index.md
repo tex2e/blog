@@ -31,7 +31,7 @@ AI エージェントは全記事を一度に読み込まず、以下の階層�
 ## カテゴリ別インデックス
 
 <!-- OKF:INDEX:START -->
-Total articles: **665** across **29** top-level categories ([full category map](./_posts/index.md)).
+Total articles: **666** across **29** top-level categories ([full category map](./_posts/index.md)).
 
 | Category | Articles | Index |
 |---|---:|---|
@@ -46,7 +46,7 @@ Total articles: **665** across **29** top-level categories ([full category map](
 | java | 8 | [_posts/java/index.md](./_posts/java/index.md) |
 | javascript | 19 | [_posts/javascript/index.md](./_posts/javascript/index.md) |
 | keyboard | 13 | [_posts/keyboard/index.md](./_posts/keyboard/index.md) |
-| latex | 11 | [_posts/latex/index.md](./_posts/latex/index.md) |
+| latex | 12 | [_posts/latex/index.md](./_posts/latex/index.md) |
 | linux | 58 | [_posts/linux/index.md](./_posts/linux/index.md) |
 | makefile | 5 | [_posts/makefile/index.md](./_posts/makefile/index.md) |
 | math | 13 | [_posts/math/index.md](./_posts/math/index.md) |

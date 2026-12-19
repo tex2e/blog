@@ -2,7 +2,7 @@
 
 Root: [Bundle Index](../index.md) | Changelog: [log.md](../log.md)
 
-Total posts: **665** across **43** directories.
+Total posts: **666** across **43** directories.
 
 ## Categories
 
@@ -19,7 +19,7 @@ Total posts: **665** across **43** directories.
 | java | 8 | [./java/index.md](./java/index.md) |
 | javascript | 19 | [./javascript/index.md](./javascript/index.md) |
 | keyboard | 13 | [./keyboard/index.md](./keyboard/index.md) |
-| latex | 11 | [./latex/index.md](./latex/index.md) |
+| latex | 12 | [./latex/index.md](./latex/index.md) |
 | linux | 58 | [./linux/index.md](./linux/index.md) |
 | makefile | 5 | [./makefile/index.md](./makefile/index.md) |
 | math | 13 | [./math/index.md](./math/index.md) |

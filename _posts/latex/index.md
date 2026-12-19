@@ -2,8 +2,9 @@
 
 Parent: [All Categories](../index.md)
 
-## Articles (11)
+## Articles (12)
 
+- [履歴書・職務経歴書をLuaLaTeXとGitで管理する](./2026-12-19-lualatex-resume-git-ai.md) (`How-To | stable | stale_after: 2027-12-19`) — Microsoft 365未契約のmacOS環境で、履歴書・職務経歴書をLuaLaTeXとGitで管理し、4ページから2ページへのAI添削も安心して進められた運用手順と構成を解説します。
 - [LaTeX + TikZ を使った画像作成](./2022-02-20-tikz-intro.md) (`How-To | stable | stale_after: 2025-03-13`) — LaTeXとTikZパッケージを用いてPDFやPNG形式の画像を生成し直線やベジェ曲線、円などの図形を描画する方法を解説。
 - [texlive2020(basic)のインストール on WSL](./2020-07-20-texlive2020-in-wsl.md) (`How-To | stable | stale_after: 2025-03-13`) — WSL上のUbuntuにTeX Live 2020のbasicスキームとpLaTeX等の日本語組版パッケージをインストールし動作確認する手順。
 - [JekyllでMathJaxからKaTeXに移行した](./2020-03-25-mathjax-to-katex.md) (`How-To | stable | stale_after: 2022-03-21`) — JekyllやGitHub Pagesで数式描画をMathJaxからKaTeXへ移行するための導入手順とkramdown設定・記法の注意点を解説。
