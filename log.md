@@ -4,6 +4,7 @@
 記事の新規作成・更新・鮮度検証・非推奨化を行った際は、`ruby scripts/okf.rb log` または手動追記で記録してください。
 
 ## 2026-12-26
+- **Creation**: [_posts/misc/2026-12-26-looking-back-2026.md](./_posts/misc/2026-12-26-looking-back-2026.md) — 2026年の仕事（次期プロダクト開発の学びと暗号分野への転職決定）・プライベート（連載「暗号のひみつ」・Mac mini M6購入・AI活用）を振り返る記事を追加 (`antigravity/gemini`)
 - **Update**: [_posts/crypto/hsm-book/2026-12-23-5-aws-cloudhsm.md](./_posts/crypto/hsm-book/2026-12-23-5-aws-cloudhsm.md) — LunaのCU権限と比較表のYubiHSM 2の保管上限を訂正 (`codex/gpt-6`)
 - **Update**: [_posts/crypto/hsm-book/2026-12-23-4-entrust-nshield.md](./_posts/crypto/hsm-book/2026-12-23-4-entrust-nshield.md) — 比較表にYubiHSM 2の保管個数と合計サイズの上限を明記 (`codex/gpt-6`)
 - **Update**: [_posts/crypto/hsm-book/2026-12-23-3-thales-luna.md](./_posts/crypto/hsm-book/2026-12-23-3-thales-luna.md) — PO・CO・CUの初期化手順とCUの公開オブジェクト作成権限、YubiHSM 2の保管上限を訂正 (`codex/gpt-6`)

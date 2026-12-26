@@ -2,8 +2,9 @@
 
 Parent: [All Categories](../index.md)
 
-## Articles (33)
+## Articles (34)
 
+- [2026年振り返り](./2026-12-26-looking-back-2026.md) (`Essay | stable`) — 次期プロダクト開発での意思決定とモダン化基盤の学び、暗号分野への転職決定、連載「暗号のひみつ」やMac mini M6購入・AI活用など2026年を振り返ります。
 - [Open Knowledge Format (OKF) の解説とブログへの導入](./2026-11-14-open-knowledge-format.md) (`Concept | stable | stale_after: 2027-11-14`) — Google CloudのOpen Knowledge Format (OKF v0.2)の仕組みと、600本以上の記事を持つ個人ブログをAIで自律保守できる知識ベースへ整備した経緯・設計を解説します。
 - [Claude Code・Codex・Antigravityでリポジトリのスキルを共有する](./2026-10-23-share-agent-skills.md) (`How-To | stable | stale_after: 2027-10-23`) — Claude Code、Codex、Antigravityで.agents/skillsとシンボリックリンクによりスキルを共有する手順を示します。
 - [AIと生きる：思考を止めるな、加速させよ](./2026-03-08-ai-accelerates-thinking.md) (`Essay | stable`) — 生成AIへの過度な依存による認知的負債を避け、批判的思考や望ましい困難を通じて思考を加速させるAIとの向き合い方を論じます。
