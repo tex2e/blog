@@ -2,7 +2,7 @@
 
 Root: [Bundle Index](../index.md) | Changelog: [log.md](../log.md)
 
-Total posts: **666** across **43** directories.
+Total posts: **671** across **44** directories.
 
 ## Categories
 
@@ -10,7 +10,7 @@ Total posts: **666** across **43** directories.
 |---|---:|---|
 | blog | 5 | [./blog/index.md](./blog/index.md) |
 | c | 4 | [./c/index.md](./c/index.md) |
-| crypto | 65 | [./crypto/index.md](./crypto/index.md) |
+| crypto | 70 | [./crypto/index.md](./crypto/index.md) |
 | database | 15 | [./database/index.md](./database/index.md) |
 | dotnet | 56 | [./dotnet/index.md](./dotnet/index.md) |
 | english | 6 | [./english/index.md](./english/index.md) |

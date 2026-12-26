@@ -2,6 +2,10 @@
 
 Parent: [All Categories](../index.md)
 
+## Subcategories
+
+- [hsm-book/](./hsm-book/index.md) (5 posts)
+
 ## Articles (65)
 
 - [AES-NI 命令を用いた AES-128 暗号化の実装方法](./2026-04-27-aes-ni.md) (`How-To | stable | stale_after: 2029-04-27`) — C言語でwmmintrin.hのIntel組み込み関数を使い、AES-NI命令によるAES-128の鍵拡張とECBモード暗号化を実装・コンパイルする手順を解説します。

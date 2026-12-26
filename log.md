@@ -3,6 +3,25 @@
 このファイルは [Open Knowledge Format (OKF v0.2)](./index.md) に基づくブログ記事およびメタ情報の変更履歴（逆時系列）です。
 記事の新規作成・更新・鮮度検証・非推奨化を行った際は、`ruby scripts/okf.rb log` または手動追記で記録してください。
 
+## 2026-12-26
+- **Update**: [_posts/crypto/hsm-book/2026-12-23-5-aws-cloudhsm.md](./_posts/crypto/hsm-book/2026-12-23-5-aws-cloudhsm.md) — LunaのCU権限と比較表のYubiHSM 2の保管上限を訂正 (`codex/gpt-6`)
+- **Update**: [_posts/crypto/hsm-book/2026-12-23-4-entrust-nshield.md](./_posts/crypto/hsm-book/2026-12-23-4-entrust-nshield.md) — 比較表にYubiHSM 2の保管個数と合計サイズの上限を明記 (`codex/gpt-6`)
+- **Update**: [_posts/crypto/hsm-book/2026-12-23-3-thales-luna.md](./_posts/crypto/hsm-book/2026-12-23-3-thales-luna.md) — PO・CO・CUの初期化手順とCUの公開オブジェクト作成権限、YubiHSM 2の保管上限を訂正 (`codex/gpt-6`)
+- **Update**: [_posts/crypto/hsm-book/2026-12-23-2-yubihsm.md](./_posts/crypto/hsm-book/2026-12-23-2-yubihsm.md) — 監査ログの例外と保管上限を明記し、ECDH・RSA-PSS・RSA-OAEPの各例に鍵生成・削除を追加 (`codex/gpt-6`)
+- **Update**: [_posts/crypto/hsm-book/2026-12-23-1-hsm-architecture.md](./_posts/crypto/hsm-book/2026-12-23-1-hsm-architecture.md) — FIPSの物理保護要件とCloud KMSの保護方式を修正し、YubiHSM 2の個数・容量制限を明記 (`codex/gpt-6`)
+- **Update**: [_posts/crypto/hsm-book/2026-12-23-5-aws-cloudhsm.md](./_posts/crypto/hsm-book/2026-12-23-5-aws-cloudhsm.md) — 永続鍵・セッション鍵・ユーザの同期範囲、mTLSの認証主体と二重TLS図の前提を修正 (`codex/gpt-6`)
+- **Update**: [_posts/crypto/hsm-book/2026-12-23-4-entrust-nshield.md](./_posts/crypto/hsm-book/2026-12-23-4-entrust-nshield.md) — OCSの1-of-Nと複数枚認証の違い、負荷分散時のpreload要件を追記 (`codex/gpt-6`)
+- **Update**: [_posts/crypto/hsm-book/2026-12-23-3-thales-luna.md](./_posts/crypto/hsm-book/2026-12-23-3-thales-luna.md) — COとCUのログイン方法を区別し、TLSのAADとSTC図の前提を追記 (`codex/gpt-6`)
+- **Update**: [_posts/crypto/hsm-book/2026-12-23-2-yubihsm.md](./_posts/crypto/hsm-book/2026-12-23-2-yubihsm.md) — 別機器への復旧手順と同一機器のWrap例を分離し、テスト鍵の削除・監査ログの連続性検証・SCP03図注を修正 (`codex/gpt-6`)
+- **Update**: [_posts/crypto/hsm-book/2026-12-23-1-hsm-architecture.md](./_posts/crypto/hsm-book/2026-12-23-1-hsm-architecture.md) — 鍵の非抽出性と前方秘匿性の条件、製品別の論理分離を明確化 (`codex/gpt-6`)
+
+## 2026-12-23
+- **Creation**: [_posts/crypto/hsm-book/2026-12-23-5-aws-cloudhsm.md](./_posts/crypto/hsm-book/2026-12-23-5-aws-cloudhsm.md) — HSM入門第5章（AWS CloudHSMの内部モデルと通信プロトコル・4製品総合比較）と図解を追加 (`antigravity/gemini`)
+- **Creation**: [_posts/crypto/hsm-book/2026-12-23-4-entrust-nshield.md](./_posts/crypto/hsm-book/2026-12-23-4-entrust-nshield.md) — HSM入門第4章（Entrust nShieldの内部モデルと通信プロトコル）と図解を追加 (`antigravity/gemini`)
+- **Creation**: [_posts/crypto/hsm-book/2026-12-23-3-thales-luna.md](./_posts/crypto/hsm-book/2026-12-23-3-thales-luna.md) — HSM入門第3章（Thales Luna HSMの内部モデルと通信プロトコル）と図解を追加 (`antigravity/gemini`)
+- **Creation**: [_posts/crypto/hsm-book/2026-12-23-2-yubihsm.md](./_posts/crypto/hsm-book/2026-12-23-2-yubihsm.md) — HSM入門第2章（YubiHSM 2の内部モデルと実装・運用を統合）と図解を追加 (`antigravity/gemini`)
+- **Creation**: [_posts/crypto/hsm-book/2026-12-23-1-hsm-architecture.md](./_posts/crypto/hsm-book/2026-12-23-1-hsm-architecture.md) — HSM入門第1章（HSMの基礎理論と共通アーキテクチャ）と図解を追加 (`antigravity/gemini`)
+
 ## 2026-12-19
 - **Creation**: [_posts/latex/2026-12-19-lualatex-resume-git-ai.md](./_posts/latex/2026-12-19-lualatex-resume-git-ai.md) — 履歴書・職務経歴書をLuaLaTeXとGitで管理する記事を追加 (`human:tex2e`)
 

@@ -31,13 +31,13 @@ AI エージェントは全記事を一度に読み込まず、以下の階層�
 ## カテゴリ別インデックス
 
 <!-- OKF:INDEX:START -->
-Total articles: **666** across **29** top-level categories ([full category map](./_posts/index.md)).
+Total articles: **671** across **29** top-level categories ([full category map](./_posts/index.md)).
 
 | Category | Articles | Index |
 |---|---:|---|
 | blog | 5 | [_posts/blog/index.md](./_posts/blog/index.md) |
 | c | 4 | [_posts/c/index.md](./_posts/c/index.md) |
-| crypto | 65 | [_posts/crypto/index.md](./_posts/crypto/index.md) |
+| crypto | 70 | [_posts/crypto/index.md](./_posts/crypto/index.md) |
 | database | 15 | [_posts/database/index.md](./_posts/database/index.md) |
 | dotnet | 56 | [_posts/dotnet/index.md](./_posts/dotnet/index.md) |
 | english | 6 | [_posts/english/index.md](./_posts/english/index.md) |
