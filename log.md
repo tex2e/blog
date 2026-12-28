@@ -3,6 +3,9 @@
 このファイルは [Open Knowledge Format (OKF v0.2)](./index.md) に基づくブログ記事およびメタ情報の変更履歴（逆時系列）です。
 記事の新規作成・更新・鮮度検証・非推奨化を行った際は、`ruby scripts/okf.rb log` または手動追記で記録してください。
 
+## 2026-12-28
+- **Update**: [_posts/crypto/2024-03-04-secure-password-storage.md](./_posts/crypto/2024-03-04-secure-password-storage.md) — ソルト・パスワードハッシュの効果を明確化し、独自HMAC認証をOPAQUEの説明に置換 (`chatgpt/dot`)
+
 ## 2026-12-26
 - **Creation**: [_posts/misc/2026-12-26-looking-back-2026.md](./_posts/misc/2026-12-26-looking-back-2026.md) — 2026年の仕事（次期プロダクト開発の学びと暗号分野への転職決定）・プライベート（連載「暗号のひみつ」・Mac mini M6購入・AI活用）を振り返る記事を追加 (`antigravity/gemini`)
 - **Update**: [_posts/crypto/hsm-book/2026-12-23-5-aws-cloudhsm.md](./_posts/crypto/hsm-book/2026-12-23-5-aws-cloudhsm.md) — LunaのCU権限と比較表のYubiHSM 2の保管上限を訂正 (`codex/gpt-6`)

@@ -14,7 +14,7 @@ Parent: [All Categories](../index.md)
 - [[暗号技術入門] 共通鍵暗号](./2024-03-07-symmetric-key-ciphers.md) (`Book Chapter | stable`) — ブロック暗号とストリーム暗号の違いを軸に、AESやChaCha20などの主要アルゴリズム、暗号利用モード、MACを組み合わせた認証付き暗号を解説します。
 - [[暗号技術入門] 鍵共有・鍵交換](./2024-03-06-key-exchange.md) (`Book Chapter | stable`) — 鍵合意・鍵輸送の基本概念から、色の混合の例え、離散対数問題に基づくDiffie-Hellman鍵交換(DHKE)やECDHの仕組みを解説します。
 - [[暗号技術入門] 暗号学的に安全な擬似乱数生成器 (CSPRNG)](./2024-03-05-secure-random-generators.md) (`Book Chapter | stable`) — 暗号技術における乱数とエントロピーの役割を解説し、疑似乱数生成器(PRNG)と暗号学的に安全なCSPRNGの仕組みと利用指針を紹介します。
-- [[暗号技術入門] 安全なパスワードの保存方法](./2024-03-04-secure-password-storage.md) (`Book Chapter | stable`) — 平文保存や単純ハッシュの危険性を解説し、ソルト付きハッシュやArgon2・ScryptなどKDFを用いた安全なパスワード保存手法を説明します。
+- [[暗号技術入門] 安全なパスワードの保存方法](./2024-03-04-secure-password-storage.md) (`Book Chapter | stable | stale_after: 2027-12-28`) — 平文保存や単純ハッシュの危険性を解説し、ソルト付きハッシュやArgon2・ScryptなどKDFを用いた安全なパスワード保存手法を説明します。
 - [[暗号技術入門] メッセージ認証コード (MAC) と鍵導出関数](./2024-03-03-mac-and-key-derivation.md) (`Book Chapter | stable`) — MACやHMACによる改ざん検知とAEADでの役割、およびPBKDF2・Scrypt・Argon2など鍵導出関数（KDF）を解説。
 - [[暗号技術入門] ハッシュ関数](./2024-03-02-cryptography-hash-functions.md) (`Book Chapter | stable`) — 暗号学的ハッシュ関数の性質とSHA-2・SHA-3・BLAKE2・RIPEMD-160の特徴、およびPoWなどの利用例を解説。
 - [[暗号技術入門] 現代の暗号技術の概要](./2024-03-01-cryptography-overview.md) (`Book Chapter | stable`) — 暗号技術の基礎として対称・非対称暗号、デジタル署名、メッセージ認証、安全な乱数、鍵交換、ハッシュ、攪拌と拡散を概説。
