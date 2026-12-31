@@ -3,7 +3,6 @@ name: OKF Validation and Freshness Check
 on:
   push:
     branches:
-      - master
       - main
     paths:
       - '_posts/**'
