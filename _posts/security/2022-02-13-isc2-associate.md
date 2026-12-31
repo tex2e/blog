@@ -5,10 +5,13 @@ type:          How-To
 description:   "CISSP試験合格後に実務経験が不足している場合に行う、ISC2アソシエイト（準会員）のオンライン承認申請と年会費支払いの手順を解説します。"
 tags:          [security, cissp, isc2, certification]
 status:        stable
-stale_after:   2023-03-13T00:00:00Z
+stale_after:   2027-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2022-02-16T12:25:27Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:20:00Z
 sources:
   - id:        ref-1
     resource:  https://www.isc2.org/Endorsement
@@ -28,14 +31,16 @@ photoswipe:    false
 CISSPの試験に合格したけど実務経験が足りないので、ISC2の準会員として登録することにしました。
 ISC2のアソシエイト (Associate) で登録する際の手順についての覚書です。
 
+> **追記（2026年12月）**: Associate of ISC2 の維持要件は引き続き年会費（AMF）$50／年および年間 15 CPE（Group A）の取得です。掲載しているスクリーンショットは 2022 年当時のものなので、現在のポータル画面の表示文言や導線は一部変更されている場合があります。
+
 #### 手順
 1. ISC2のアカウントを作成 / 有効化します
 2. 合格通知メールのURL ([https://www.isc2.org/Endorsement](https://www.isc2.org/Endorsement)) にアクセスします
 3. Online Endorsement Application のリンクにアクセスします (https://apps.isc2.org/Endorsement/#/Home)
-1. Endorsement Application (承認申請) を新規作成します
-2. 合格した試験は「CISSP」を選択して、メンバーシップの種類は「Associate (準会員)」を選択します
-3. 提出すると審査が開始されます
-4. 承認後に年会費を払うと、ISC2の準会員になります
+4. Endorsement Application (承認申請) を新規作成します
+5. 合格した試験は「CISSP」を選択して、メンバーシップの種類は「Associate (準会員)」を選択します
+6. 提出すると審査が開始されます
+7. 承認後に年会費を払うと、ISC2の準会員になります
 
 #### 画像
 

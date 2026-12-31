@@ -4,6 +4,8 @@
 記事の新規作成・更新・鮮度検証・非推奨化を行った際は、`ruby scripts/okf.rb log` または手動追記で記録してください。
 
 ## 2026-12-31
+- **Update**: [_posts/security/2022-03-18-cpe-credit-blog.md](./_posts/security/2022-03-18-cpe-credit-blog.md) — 2026年12月時点のCPE上限（単著10／共著5／編集2）・ISC2 CPE Portal URL・監査向け控え保管の注記を追記 (`antigravity/gemini`)
+- **Update**: [_posts/security/2022-02-13-isc2-associate.md](./_posts/security/2022-02-13-isc2-associate.md) — 手順リストの連番（1〜7）を修正し、2026年12月時点の維持要件（AMF $50／年、15 Group A CPE）と画面注記を追記 (`antigravity/gemini`)
 - **Update**: [_posts/crypto/2020-02-14-graph-of-point-addition-on-EC.md](./_posts/crypto/2020-02-14-graph-of-point-addition-on-EC.md) — SageNB（notebook()）廃止に伴うsage -n jupyterlab起動手順の注記を追記 (`antigravity/gemini`)
 - **Deprecation**: [_posts/crypto/2020-09-13-install-sage-on-ubuntu20.04.md](./_posts/crypto/2020-09-13-install-sage-on-ubuntu20.04.md) — Ubuntu 20.04サポート終了および24.04でのapt除外に伴いdeprecated化し、Miniforge/conda-forge推奨手順を追記 (`antigravity/gemini`)
 - **Deprecation**: [_posts/crypto/2019-08-11-install-sage-on-ubuntu.md](./_posts/crypto/2019-08-11-install-sage-on-ubuntu.md) — Ubuntu 16.04とPPA廃止に伴いdeprecated化し、Miniforge/conda-forge推奨手順を追記 (`antigravity/gemini`)
