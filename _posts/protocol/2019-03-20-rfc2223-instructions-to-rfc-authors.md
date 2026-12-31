@@ -4,18 +4,26 @@ title:         "nroffマクロを使ったRFCの作成"
 type:          How-To
 description:   "RFC 2223に基づき、nroffのmsマクロと改ページ調整用のPerlスクリプトfix.plを使ってRFC形式の文書を作成する方法を解説します。"
 tags:          [protocol, rfc, nroff, rfc2223]
-status:        stable
-stale_after:   2024-03-21T00:00:00Z
+status:        deprecated
 generated:
   by:          human:tex2e
   at:          2019-03-20T10:11:35Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:05:00Z
 sources:
   - id:        ref-1
     resource:  https://tools.ietf.org/html/rfc2223
     title:     "Instructions to RFC Authors -- RFC 2223"
   - id:        ref-2
     resource:  https://tools.ietf.org/rfc/rfc1149.txt
-    title:     "A Standard for the Transmission of IP Datagrams on Avian Carriers（鳥類キャリアによるIPデータグラムの伝送規格） -- RFC 1449"
+    title:     "A Standard for the Transmission of IP Datagrams on Avian Carriers（鳥類キャリアによるIPデータグラムの伝送規格） -- RFC 1149"
+  - id:        ref-3
+    resource:  https://datatracker.ietf.org/doc/html/rfc7322
+    title:     "RFC Style Guide -- RFC 7322"
+  - id:        ref-4
+    resource:  https://datatracker.ietf.org/doc/html/rfc7991
+    title:     "The \"xml2rfc\" Version 3 Vocabulary -- RFC 7991"
 date:          2019-03-20
 category:      Protocol
 author:        tex2e
@@ -24,6 +32,8 @@ redirect_from: /misc/rfc2223-instructions-to-rfc-authors
 comments:      true
 published:     true
 ---
+
+> **非推奨（歴史的記録）**: 本記事が参照している **RFC 2223** は **RFC 7322**（RFC Style Guide）によって廃止（Obsoleted）されました。現在の IETF における RFC 作成では `nroff` ではなく XML v3 形式（`xml2rfc`、[RFC 7991](https://datatracker.ietf.org/doc/html/rfc7991)）が標準として用いられています。
 
 [Instructions to RFC Authors -- RFC 2223](https://tools.ietf.org/html/rfc2223) の付録にRFCのnroffマクロについての記述があります。
 一般的に、RFCの作成では nroff の ms マクロ（書類用マクロ）を使います。
@@ -39,7 +49,7 @@ nroff -ms input-file | fix.pl > output-file
 
 #### RFCの元となる文書（roff形式）
 
-元となる文書には「[A Standard for the Transmission of IP Datagrams on Avian Carriers（鳥類キャリアによるIPデータグラムの伝送規格） -- RFC 1449](https://tools.ietf.org/rfc/rfc1149.txt)」というエイプリルフールにRFCで発表されたジョーク規格を使いました。
+元となる文書には「[A Standard for the Transmission of IP Datagrams on Avian Carriers（鳥類キャリアによるIPデータグラムの伝送規格） -- RFC 1149](https://tools.ietf.org/rfc/rfc1149.txt)」というエイプリルフールにRFCで発表されたジョーク規格を使いました。
 
 input-file
 

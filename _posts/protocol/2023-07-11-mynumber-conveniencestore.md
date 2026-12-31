@@ -5,10 +5,13 @@ type:          Concept
 description:   "マイナンバーカードを用いたコンビニ交付サービスについて、取得可能な証明書の種類、キオスク端末からJ-LIS・自治体サーバまでのシステム構成と発行制限を解説します。"
 tags:          [protocol, mynumber, kiosk, government]
 status:        stable
-stale_after:   2026-10-31T00:00:00Z
+stale_after:   2027-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2023-07-08T02:02:52Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:05:00Z
 date:          2023-07-11
 category:      Protocol
 cover:         /assets/cover14.jpg
@@ -33,6 +36,8 @@ similarPosts:
 コンビニ交付のサービスを利用するためには以下の条件が必要です。
 - お住まいの市区町村が、コンビニ交付サービスを提供していること
 - ご利用になる方が、マイナンバーカードを取得していること
+
+> **追記（スマートフォン対応）**: 物理カードに加え、Android のスマホ用電子証明書や、iPhone の Apple ウォレットに搭載したマイナンバーカード（2025年6月24日サービス開始、Face ID / Touch ID 認証で暗証番号不要）を用いて対応コンビニのマルチコピー機から証明書を取得することもできるようになっています。
 
 ### 取得できる証明書
 

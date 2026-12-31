@@ -6,10 +6,13 @@ type:          Concept
 description:   "マイナポータルのぴったりサービスを用いたオンライン申請管理の仕組み、電子証明書シリアル番号による名寄せ手順、対象となる標準様式を解説します。"
 tags:          [protocol, mynumber, mynaportal, government]
 status:        stable
-stale_after:   2026-10-31T00:00:00Z
+stale_after:   2027-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2023-07-08T02:02:52Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:05:00Z
 sources:
   - id:        ref-1
     resource:  https://www.soumu.go.jp/main_content/000858094.pdf

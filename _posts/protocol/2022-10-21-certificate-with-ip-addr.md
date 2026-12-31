@@ -5,10 +5,13 @@ type:          How-To
 description:   "IPアドレス直接アクセスのHTTPS通信で証明書検証を成功させるため、OpenSSLでSANにIPを設定した証明書を作成する手順とRFC 2818の背景を解説します。"
 tags:          [protocol, tls, x509, openssl, san]
 status:        stable
-stale_after:   2025-10-30T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2022-10-22T05:51:14Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:05:00Z
 sources:
   - id:        ref-1
     resource:  https://datatracker.ietf.org/doc/html/rfc2818
@@ -48,6 +51,8 @@ $ openssl x509 -text -in server.crt -noout
 
 - サブジェクト："/C=国名/ST=都道府県名/L=市町村名/O=組織名/CN=コモンネーム(ドメイン名)"
 - サブジェクト代替名：subjectAltName = DNS:ドメイン名, IP:サーバのIPアドレス
+
+> **補足**: OpenSSL 1.1.1 以降では `extfile` を作らずに `-addext "subjectAltName=DNS:mytest.example.com,IP:192.168.11.2"` のように直接指定することもできます。また、RFC 2818 は現在 RFC 9110 / RFC 9525 によって更新・廃止されており、CN（コモンネーム）ではなく SAN（subjectAltName）を使う方針がより厳格に規定されています。
 
 <!-- markdown-link-check-disable -->
 Webサーバ側に秘密鍵、クライアント側に証明書をインストールした状態でWebページ (例: https://192.168.11.2/) にアクセスすると証明書の検証に失敗せずに、HTTPS通信ができます。

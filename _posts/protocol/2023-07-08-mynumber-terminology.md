@@ -5,10 +5,13 @@ type:          Reference
 description:   "マイナンバー制度の住民記録分野および医療保険分野で使用される宛名番号・符号・住基ネット・中間サーバなどの専門用語をまとめた用語集です。"
 tags:          [protocol, mynumber, terminology, jpki]
 status:        stable
-stale_after:   2026-10-31T00:00:00Z
+stale_after:   2027-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2023-07-08T02:02:52Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:05:00Z
 sources:
   - id:        ref-1
     resource:  https://www.soumu.go.jp/main_content/000882881.pdf

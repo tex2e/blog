@@ -5,10 +5,13 @@ type:          How-To
 description:   "PythonとFlaskを使い、GoogleのOpenID Connectの認可・トークン・UserInfo各エンドポイントと通信してユーザ情報を取得する手順を解説します。"
 tags:          [protocol, openid-connect, oauth2, python, flask]
 status:        stable
-stale_after:   2023-12-29T00:00:00Z
+stale_after:   2027-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2022-08-12T07:59:14Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:05:00Z
 sources:
   - id:        ref-1
     resource:  https://github.com/tex2e/oauth-example
@@ -73,7 +76,7 @@ User   RelyingParty    IDProvider   UserInfo
   - `*1` は認可エンドポイント (Authorization Endpoint)。Userはブラウザ画面でGoogleにログインします。
   - `*2` はトークンエンドポイント (Token Endpoint)。アプリケーションが認可エンドポイントから受信したcodeを利用してトークンを取得します。
 - User Info
-  - `*3` はユーザ情報を返すエンドポイント。アプリケーションがとークンエンドポイントから受信したid_tokenを利用してユーザ情報を取得します。
+  - `*3` はユーザ情報を返すエンドポイント。アプリケーションがトークンエンドポイントから受信した `access_token` を利用してユーザ情報を取得します。
 
 
 #### 事前準備
@@ -117,6 +120,8 @@ https://127.0.0.1/callback?code=4%2F0A**********ALg&scope=profile+openid+https%3
 
 #### (3) トークンエンドポイントへのアクセス
 Webサーバ側でGoogleのトークンエンドポイントと通信します。
+
+> **注記**: 記事執筆時点では `/oauth2/v4/token` を使用していますが、現在の Google OpenID Connect Discovery（`https://accounts.google.com/.well-known/openid-configuration`）で案内されているトークンエンドポイントは `https://oauth2.googleapis.com/token` です。
 
 リクエスト：
 ```bash

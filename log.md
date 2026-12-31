@@ -4,6 +4,8 @@
 記事の新規作成・更新・鮮度検証・非推奨化を行った際は、`ruby scripts/okf.rb log` または手動追記で記録してください。
 
 ## 2026-12-31
+- **Update**: [_posts/protocol/index.md](./_posts/protocol/index.md) — protocolの標準・認証・マイナンバー関連9記事を更新・検証（RFC 9562 UUIDv6/v7/v8追記、RFC 9700追記、2024-12-02保険証移行・2025-06-24 iPhoneコンビニ交付対応等） (`antigravity/gemini`)
+- **Deprecation**: [_posts/protocol/2019-03-20-rfc2223-instructions-to-rfc-authors.md](./_posts/protocol/2019-03-20-rfc2223-instructions-to-rfc-authors.md) — RFC 2223はRFC 7322で廃止され、現在はxml2rfc(RFC 7991)が標準のため非推奨化（RFC 1449誤記も修正） (`antigravity/gemini`)
 - **Update**: [_posts/shell/index.md](./_posts/shell/index.md) — shellカテゴリの期限切れ20記事を検証・更新（ImageMagick 7注記、ImageMagick誤記修正、bash波括弧構文修正、引用符改善等） (`antigravity/gemini`)
 - **Verification**: [_posts/python/2023-01-29-json-dumps-ensure-ascii-false.md](./_posts/python/2023-01-29-json-dumps-ensure-ascii-false.md) — pythonカテゴリ残り期限切れ7記事（get-idm-from-scard, apdu-return-status-msg, auto-SushiDA, word-based-language-model, read-excel-file, defaultdict, json-dumps-ensure-ascii-false）を再検証しstale_afterを更新 (`antigravity/gemini`)
 - **Update**: [_posts/python/2019-12-17-selenium-google-translate.md](./_posts/python/2019-12-17-selenium-google-translate.md) — find_element_by修正・DOM変更注意およびselenium-screenshot/flask-https/mtls補足追記 (`antigravity/gemini`)

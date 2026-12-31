@@ -5,10 +5,13 @@ type:          Reference
 description:   "RFC 5321で定義されているSMTPの3桁の応答コード一覧と、2桁目の数字が示す応答カテゴリ（構文・情報・接続・メールシステム）の意味をまとめています。"
 tags:          [protocol, smtp, rfc5321, email]
 status:        stable
-stale_after:   2023-03-16T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2020-03-16T07:25:18Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:05:00Z
 sources:
   - id:        ref-1
     resource:  https://tools.ietf.org/html/rfc821
@@ -32,7 +35,7 @@ published:     true
 # draft:   true
 ---
 
-SMTP (Simple Mail Transfer Protocol) は1982に[RFC 821](https://tools.ietf.org/html/rfc821)として標準化され、2001年に[RFC 2821](https://tools.ietf.org/html/rfc2821)、2008年に[RFC 5321](https://tools.ietf.org/html/rfc5321)に改定されました。
+SMTP (Simple Mail Transfer Protocol) は1982年に[RFC 821](https://tools.ietf.org/html/rfc821)として標準化され、2001年に[RFC 2821](https://tools.ietf.org/html/rfc2821)、2008年に[RFC 5321](https://tools.ietf.org/html/rfc5321)に改定されました。
 ここでは[RFC 5321 -- 4.2.3. 応答コード](https://tools.ietf.org/html/rfc5321#section-4.2.3)に書かれているSMTPの応答コードの一覧を示します。
 
 ### 応答コード
