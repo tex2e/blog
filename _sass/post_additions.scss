@@ -54,3 +54,15 @@ figure p {
 .single-book .post-content .post-deprecated-notice {
     max-width: 1000px;
 }
+
+.post-content .mermaid {
+    width: 90%;
+    max-width: 650px;
+    margin: 1.5em auto;
+    text-align: center;
+    overflow-x: auto;
+}
+
+.single-book .post-content .mermaid {
+    max-width: 1000px;
+}

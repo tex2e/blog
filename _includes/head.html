@@ -56,15 +56,22 @@
   <script defer src="https://unpkg.com/mermaid@10.9.3/dist/mermaid.min.js"></script>
   <script>
     document.addEventListener("DOMContentLoaded", function () {
+      document.querySelectorAll('pre > code.language-mermaid').forEach(function (code) {
+        var pre = code.parentNode;
+        var div = document.createElement('div');
+        div.className = 'mermaid';
+        div.textContent = code.textContent;
+        pre.parentNode.replaceChild(div, pre);
+      });
       mermaid.initialize({
-        startOnLoad: true,
+        startOnLoad: false,
         theme: 'default',
         flowchart: {
           useMaxWidth: false,
           htmlLabels: true
         }
-      })
-      window.mermaid.init(undefined, document.querySelectorAll('code.language-mermaid'));
+      });
+      mermaid.run({ querySelector: '.mermaid' });
     });
   </script>
   {%- endif %}
