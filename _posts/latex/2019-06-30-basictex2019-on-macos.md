@@ -4,11 +4,13 @@ title:         "BasicTex2019 on MacOS"
 type:          How-To
 description:   "macOSでHomebrewとtlmgrを使ってBasicTeX 2019へアップデートし日本語環境やヒラギノフォント等を設定する手順。"
 tags:          [latex, basictex, macos, tlmgr]
-status:        stable
-stale_after:   2022-06-30T00:00:00Z
+status:        deprecated
 generated:
   by:          human:tex2e
   at:          2019-06-30T07:08:05Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:45:00Z
 sources:
   - id:        ref-1
     resource:  https://doratex.hatenablog.jp/entry/20190502/1556775026
@@ -21,6 +23,8 @@ redirect_from:
 comments:      true
 published:     true
 ---
+
+> **追記（2026年12月）**: BasicTeX 2019 は古いリリースであり、現在の Homebrew では `brew cask` サブコマンドも廃止されています。macOS で導入する場合は `brew install --cask basictex`（または `brew install --cask mactex`）を利用してください。以下は 2019 年当時の記録です。
 
 BasicTex2018 から BasicTex2019 にアップデートしたので、その方法についてメモします。
 MacOS で BasicTex2019 へのアップデート手順は以下の通りです。

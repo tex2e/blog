@@ -4,6 +4,10 @@
 記事の新規作成・更新・鮮度検証・非推奨化を行った際は、`ruby scripts/okf.rb log` または手動追記で記録してください。
 
 ## 2026-12-31
+- **Deprecation**: [_posts/latex/2020-07-20-texlive2020-in-wsl.md](./_posts/latex/2020-07-20-texlive2020-in-wsl.md) — 旧TeX Live 2020手順のためdeprecated化し、公式Quick installとLuaLaTeX補足を追加 (`antigravity/gemini`)
+- **Deprecation**: [_posts/latex/2019-10-04-upgrade-to-texlive2019-on-ubuntu.md](./_posts/latex/2019-10-04-upgrade-to-texlive2019-on-ubuntu.md) — 旧TeX Live 2018→2019移行手順のためdeprecated化し、公式ガイドへ誘導 (`antigravity/gemini`)
+- **Deprecation**: [_posts/latex/2019-06-30-basictex2019-on-macos.md](./_posts/latex/2019-06-30-basictex2019-on-macos.md) — 旧BasicTeX 2019・brew cask廃止のためdeprecated化し、brew install --caskへ誘導 (`antigravity/gemini`)
+- **Deprecation**: [_posts/latex/2018-06-16-texlive2018-on-ubuntu.md](./_posts/latex/2018-06-16-texlive2018-on-ubuntu.md) — 旧TeX Live 2018手順のためdeprecated化し、公式Quick installへ誘導 (`antigravity/gemini`)
 - **Update**: [_posts/protocol/2019-12-11-quic-tls.md](./_posts/protocol/2019-12-11-quic-tls.md) — RFC 9001（2021年5月標準化）およびdraft版差異の注記を追加し再検証 (`antigravity/gemini`)
 - **Update**: [_posts/protocol/2019-11-16-draft-ietf-quic-tls.md](./_posts/protocol/2019-11-16-draft-ietf-quic-tls.md) — RFC 9001（2021年5月標準化）への注記を追加し再検証 (`antigravity/gemini`)
 - **Update**: [_posts/protocol/2019-11-13-draft-ietf-quic-transport.md](./_posts/protocol/2019-11-13-draft-ietf-quic-transport.md) — RFC 9000（2021年5月標準化）への注記を追加し再検証 (`antigravity/gemini`)

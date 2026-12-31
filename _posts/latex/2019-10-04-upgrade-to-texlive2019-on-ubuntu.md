@@ -4,11 +4,13 @@ title:         "texlive2019へのアップグレード on Ubuntu"
 type:          How-To
 description:   "Ubuntu上のTeX Live環境をディレクトリ複製とPATH変更、update-tlmgr-latestスクリプトを用いて2018から2019へ移行する手順。"
 tags:          [latex, texlive, ubuntu, linux]
-status:        stable
-stale_after:   2022-10-10T00:00:00Z
+status:        deprecated
 generated:
   by:          human:tex2e
   at:          2019-10-04T04:54:43Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:45:00Z
 sources:
   - id:        ref-1
     resource:  https://tug.org/texlive/upgrade.html
@@ -21,6 +23,8 @@ redirect_from:
 comments:      true
 published:     true
 ---
+
+> **追記（2026年12月）**: TeX Live 2018→2019 の移行手順は古い情報です。最新リリースへの導入・更新は公式の [Quick install - TeX Live](https://tug.org/texlive/quickinstall.html) および [Upgrade - TeX Live](https://tug.org/texlive/upgrade.html) を参照してください。以下は 2019 年当時の記録です。
 
 Ubuntuのtexliveを2018から2019にアップグレードしたので、その方法についての備忘録。
 

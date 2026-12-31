@@ -4,11 +4,13 @@ title:         "texlive2018(basic)のインストール on Ubuntu"
 type:          How-To
 description:   "Ubuntu環境にinstall-tlを用いてTeX Live 2018のbasicスキームをインストールしパスや環境設定を行う手順。"
 tags:          [latex, texlive, ubuntu, linux]
-status:        stable
-stale_after:   2023-07-19T00:00:00Z
+status:        deprecated
 generated:
   by:          human:tex2e
   at:          2018-06-16T12:35:09Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:45:00Z
 sources:
   - id:        ref-1
     resource:  http://ftp.jaist.ac.jp/pub/CTAN/systems/texlive/tlnet/
@@ -21,6 +23,8 @@ redirect_from: /tex/texlive2018-on-ubuntu
 comments:      true
 published:     true
 ---
+
+> **追記（2026年12月）**: TeX Live 2018 は古いリリースです。新規導入・アップデート時は公式の [Quick install - TeX Live](https://tug.org/texlive/quickinstall.html) から最新版の TeX Live を利用してください。以下は 2018 年当時の記録です。
 
 Ubuntu で texlive2018 にアップデートしたので、その方法についてメモします。
 
