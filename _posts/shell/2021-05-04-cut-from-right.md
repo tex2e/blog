@@ -5,7 +5,7 @@ type:          How-To
 description:   "Bashで文字列の末尾からN文字を削除するためにrevとcutを組み合わせる方法と、rev非搭載環境向けのawk代替コマンドを解説します。"
 tags:          [shell, bash, cut, awk]
 status:        stable
-stale_after:   2025-03-13T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-05-05T09:42:31Z
@@ -22,6 +22,9 @@ published:     true
 latex:         false
 photoswipe:    false
 # sitemap: false
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:00:00Z
 # feed:    false
 ---
 

@@ -5,7 +5,7 @@ type:          How-To
 description:   "Bashスクリプトでmktempコマンドにより安全に一時ファイルを作成し、trapを使って正常・異常終了時に確実に自動削除するベストプラクティスを解説します。"
 tags:          [shell, bash, mktemp, trap]
 status:        stable
-stale_after:   2026-12-14T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2016-12-30T13:09:04Z
@@ -14,6 +14,9 @@ category:      Shell
 cover:         /assets/cover14.jpg
 redirect_from:
 comments:      true
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:00:00Z
 published:     true
 ---
 

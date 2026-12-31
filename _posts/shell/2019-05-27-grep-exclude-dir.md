@@ -5,7 +5,7 @@ type:          How-To
 description:   "grep -rで.gitなどの特定ディレクトリや*.min.jsのようなファイルを検索対象から除外するための--exclude-dirと--excludeの使い方を解説します。"
 tags:          [shell, grep, linux, cli]
 status:        stable
-stale_after:   2026-08-22T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2019-05-27T08:49:09Z
@@ -14,6 +14,9 @@ category:      Shell
 cover:         /assets/cover14.jpg
 redirect_from:
 comments:      true
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:00:00Z
 published:     true
 ---
 

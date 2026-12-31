@@ -5,7 +5,7 @@ type:          How-To
 description:   "Linuxのfindコマンドで-orオプションを使い、複数のファイル名やディレクトリ名の条件のいずれかに一致する対象を検索する方法を解説します。"
 tags:          [shell, linux, find, search]
 status:        stable
-stale_after:   2026-08-22T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-10-20T11:53:31Z
@@ -18,6 +18,9 @@ published:     true
 latex:         false
 photoswipe:    false
 # sitemap: false
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:00:00Z
 # feed:    false
 ---
 

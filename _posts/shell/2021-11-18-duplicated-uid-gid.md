@@ -5,7 +5,7 @@ type:          How-To
 description:   "Linuxの/etc/passwdや/etc/groupからUIDとGIDの重複を検出するBashスクリプトとnewusersの注意点を紹介。"
 tags:          [shell, linux, bash, security]
 status:        stable
-stale_after:   2025-03-13T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-11-18T12:45:00Z
@@ -18,6 +18,9 @@ published:     true
 latex:         false
 photoswipe:    false
 # sitemap: false
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:00:00Z
 # feed:    false
 ---
 

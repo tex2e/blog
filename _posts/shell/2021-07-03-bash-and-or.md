@@ -5,7 +5,7 @@ type:          Reference
 description:   "Bashのif文で&&や||演算子、非推奨の-a/-o引数、中括弧による条件のグループ化を記述する方法を解説。"
 tags:          [shell, bash, syntax]
 status:        stable
-stale_after:   2025-03-13T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-07-05T11:42:03Z
@@ -18,6 +18,9 @@ published:     true
 latex:         false
 photoswipe:    false
 # sitemap: false
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:00:00Z
 # feed:    false
 ---
 
@@ -56,7 +59,7 @@ fi
 複雑な条件文を使いたい場合は `{ }` を使って優先順位を指定しましょう。
 
 ```bash
-if { [ "$1" = "run" ] && [ "$2" != "" ] } || { [ "$1" = "setup" ] || [ "$1" = "init" ] }; then
+if { [ "$1" = "run" ] && [ "$2" != "" ]; } || { [ "$1" = "setup" ] || [ "$1" = "init" ]; }; then
     # 引数が run PARAM または setup または init のとき
 fi
 ```

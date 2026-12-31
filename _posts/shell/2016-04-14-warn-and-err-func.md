@@ -5,7 +5,7 @@ type:          Reference
 description:   "シェルスクリプトでANSIエスケープシーケンスにより色付きで警告・エラー・成功・失敗メッセージを出力するwarn/error/success/failed関数集です。"
 tags:          [shell, bash, ansi-colors, logging]
 status:        stable
-stale_after:   2026-08-22T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2016-12-05T14:01:50Z
@@ -14,6 +14,9 @@ category:      Shell
 cover:         /assets/cover14.jpg
 redirect_from: /shell/warn-and-error-func
 comments:      true
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:00:00Z
 published:     true
 ---
 

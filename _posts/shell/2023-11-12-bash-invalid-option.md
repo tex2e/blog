@@ -5,7 +5,7 @@ type:          Troubleshooting
 description:   "Windowsで作成したシェルスクリプト実行時にCRLF改行が原因で無効なオプションエラーが出る事象とLF変換による対処法を解説。"
 tags:          [shell, bash, crlf, troubleshooting]
 status:        stable
-stale_after:   2026-11-11T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2023-11-11T01:53:02Z
@@ -18,6 +18,9 @@ published:     true
 latex:         false
 photoswipe:    false
 # sitemap: false
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:00:00Z
 # feed:    false
 ---
 

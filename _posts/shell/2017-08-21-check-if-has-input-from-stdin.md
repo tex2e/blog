@@ -5,7 +5,7 @@ type:          How-To
 description:   "Bashスクリプトでtest -p /dev/stdinを使い、パイプやFIFOを通じた標準入力の有無を判定する方法について解説します。"
 tags:          [shell, bash, stdin, pipe]
 status:        stable
-stale_after:   2026-08-22T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2017-08-21T09:57:18Z
@@ -14,6 +14,9 @@ category:      Shell
 cover:         /assets/cover14.jpg
 redirect_from:
 comments:      true
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:00:00Z
 published:     true
 ---
 

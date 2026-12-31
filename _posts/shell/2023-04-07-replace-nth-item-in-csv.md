@@ -5,7 +5,7 @@ type:          How-To
 description:   "awkコマンドの-F、OFS、gsubを使い、CSVやタブ区切りファイルで指定したN番目の列だけを置換する方法を解説。"
 tags:          [shell, awk, csv, bash]
 status:        stable
-stale_after:   2026-04-09T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2023-04-09T10:12:37Z
@@ -18,6 +18,9 @@ published:     true
 latex:         false
 photoswipe:    false
 # sitemap: false
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:00:00Z
 # feed:    false
 ---
 

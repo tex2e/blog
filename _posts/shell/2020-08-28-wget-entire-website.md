@@ -5,7 +5,7 @@ type:          How-To
 description:   "wgetの--mirrorや--convert-links・--page-requisites・--waitオプションを使い、Webサイト全体をローカルへミラーリングする方法を解説します。"
 tags:          [shell, wget, crawling, cli]
 status:        stable
-stale_after:   2025-03-13T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2020-08-29T07:28:40Z
@@ -18,6 +18,9 @@ published:     true
 latex:         false
 photoswipe:    false
 # sitemap: false
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:00:00Z
 # feed:    false
 ---
 

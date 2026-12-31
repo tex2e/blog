@@ -5,7 +5,7 @@ type:          How-To
 description:   "GPG秘密鍵をエクスポートして別PCへインポートし、公開鍵の信用値設定やGitタグ署名を有効にする手順を解説。"
 tags:          [shell, gpg, git, encryption]
 status:        stable
-stale_after:   2025-03-13T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-05-05T09:42:48Z
@@ -31,6 +31,9 @@ published:     true
 latex:         false
 photoswipe:    false
 # sitemap: false
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:00:00Z
 # feed:    false
 ---
 

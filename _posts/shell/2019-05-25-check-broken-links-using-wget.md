@@ -5,7 +5,7 @@ type:          How-To
 description:   "wgetの--spiderと再帰オプションを用いてWebサイトを巡回し、リンク切れページをwget.logに出力して検出する方法を解説します。"
 tags:          [shell, wget, link-checker, cli]
 status:        stable
-stale_after:   2026-08-22T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2019-05-25T13:03:19Z
@@ -18,6 +18,9 @@ category:      Shell
 cover:         /assets/cover14.jpg
 redirect_from:
 comments:      true
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:00:00Z
 published:     true
 ---
 
