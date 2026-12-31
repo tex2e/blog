@@ -5,10 +5,13 @@ type:          How-To
 description:   "Rubyのコンストラクタでハッシュ引数とObject#sendを使い、多数のインスタンス変数の初期化をメタプログラミングで簡潔化する手法。"
 tags:          [ruby, metaprogramming, class]
 status:        stable
-stale_after:   2020-12-13T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2017-08-21T09:56:32Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:10:00Z
 date:          2017-07-23
 category:      Ruby
 author:        tex2e
@@ -69,3 +72,5 @@ end
 
 したがって、インスタンス変数の値の読み書きは実際には関数が行うので、
 動的な関数呼び出しができる Object#send を利用する。
+
+> **補足（2026年12月）**: 現在の Ruby では、`self.methods.include?(k)` + `send` よりも `public_send("#{k}=", v) if respond_to?("#{k}=")` の方がセッターの存在確認とアクセス制限の面で安全です。また、単なるデータ保持クラスであれば Ruby 3.2 以降の `Struct.new(..., keyword_init: true)` やイミュータブルな `Data.define(...)` を使うとメタプログラミングなしでキーワード引数による初期化ができます。

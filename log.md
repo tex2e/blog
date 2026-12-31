@@ -4,6 +4,10 @@
 記事の新規作成・更新・鮮度検証・非推奨化を行った際は、`ruby scripts/okf.rb log` または手動追記で記録してください。
 
 ## 2026-12-31
+- **Update**: [_posts/ruby/2025-05-03-register-windows-service.md](./_posts/ruby/2025-05-03-register-windows-service.md) — sourcesのRedmine URL末尾の閉じ括弧欠落を修正し再検証 (`antigravity/gemini`)
+- **Update**: [_posts/ruby/2016-09-24-rake-guide.md](./_posts/ruby/2016-09-24-rake-guide.md) — bundled gem同梱・bundle exec rake実行の補足を追記し再検証 (`antigravity/gemini`)
+- **Update**: [_posts/ruby/2016-04-12-rails-on-heroku.md](./_posts/ruby/2016-04-12-rails-on-heroku.md) — detabase誤記修正およびHerokuのephemeral FS・DATABASE_URL補足を追記し再検証 (`antigravity/gemini`)
+- **Update**: [_posts/ruby/2017-07-23-initialize-props.md](./_posts/ruby/2017-07-23-initialize-props.md) — public_send/respond_to?とRuby 3.2+のStruct(keyword_init)/Data.define補足を追記し再検証 (`antigravity/gemini`)
 - **Update**: [_posts/powershell/2022-04-14-sed.md](./_posts/powershell/2022-04-14-sed.md) — PowerShell 7+/5.1のUTF-8 BOM挙動差とGet-Content -Rawの補足を追記し再検証 (`antigravity/gemini`)
 - **Update**: [_posts/powershell/2023-04-22-check-is-admin.md](./_posts/powershell/2023-04-22-check-is-admin.md) — #Requires -RunAsAdministratorの補足を追記し再検証 (`antigravity/gemini`)
 - **Update**: [_posts/powershell/2022-04-13-Get-Content-TotalCount-Tail.md](./_posts/powershell/2022-04-13-Get-Content-TotalCount-Tail.md) — -Wait（tail -f相当）の追記とMicrosoft Learn URL更新を実施 (`antigravity/gemini`)

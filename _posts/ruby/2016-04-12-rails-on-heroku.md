@@ -5,10 +5,13 @@ type:          Troubleshooting
 description:   "RailsをHerokuへpushする際にsqlite3のインストールエラーで失敗する原因と、PostgreSQLへ切り替える対処法。"
 tags:          [ruby, rails, heroku, sqlite3]
 status:        stable
-stale_after:   2025-07-21T00:00:00Z
+stale_after:   2027-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2016-12-05T14:01:50Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:10:00Z
 sources:
   - id:        ref-1
     resource:  https://devcenter.heroku.com/articles/sqlite3
@@ -90,7 +93,7 @@ production環境のadapterを
 
 に変更します。
 
-detabaseの名前も変更すると、`config/database.yml`は最終的には次のような感じになります。
+databaseの名前も変更すると、`config/database.yml`は最終的には次のような感じになります。
 
 ```yml
 default: &default
@@ -119,3 +122,5 @@ production:
 さらに詳しい情報は、公式のドキュメント
 [SQLite on Heroku](https://devcenter.heroku.com/articles/sqlite3)
 を参照してください。
+
+> **補足（2026年12月）**: 現在も Heroku のファイルシステムは一時的（ephemeral）であるため、本番環境では SQLite ではなく PostgreSQL（`pg` gem）を利用する方針は変わりません。なお、Heroku の本番環境では `DATABASE_URL` 環境変数経由で接続情報が自動的に注入されます。
