@@ -5,14 +5,17 @@ type:          Reference
 description:   "Linuxのheadやtailコマンド相当の先頭行・末尾行取得をPowerShellのGet-Contentの-TotalCountと-Tailで行う方法を説明します。"
 tags:          [powershell, get-content, head, tail]
 status:        stable
-stale_after:   2025-04-13T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2022-04-13T12:39:01Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:10:00Z
 sources:
   - id:        ref-1
-    resource:  https://docs.microsoft.com/ja-jp/powershell/module/microsoft.powershell.management/get-content?view=powershell-7.2
-    title:     "Get-Content (Microsoft.PowerShell.Management) - PowerShell \\| Microsoft Docs"
+    resource:  https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.management/get-content
+    title:     "Get-Content (Microsoft.PowerShell.Management) - PowerShell \\| Microsoft Learn"
 date:          2022-04-13
 category:      PowerShell
 cover:         /assets/cover14.jpg
@@ -39,7 +42,9 @@ Linux の tail コマンドのように、PowerShellで末尾の数行だけを�
 Get-Content test.txt -Tail 10
 ```
 
+また、Linux の `tail -f` のように追記をリアルタイムで監視したい場合は、`-Wait` オプションを組み合わせます（例: `Get-Content test.txt -Tail 10 -Wait`）。
+
 以上です。
 
 #### 参考文献
-- [Get-Content (Microsoft.PowerShell.Management) - PowerShell \| Microsoft Docs](https://docs.microsoft.com/ja-jp/powershell/module/microsoft.powershell.management/get-content?view=powershell-7.2)
+- [Get-Content (Microsoft.PowerShell.Management) - PowerShell \| Microsoft Learn](https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.management/get-content)

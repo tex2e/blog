@@ -8,7 +8,7 @@ Parent: [All Categories](../index.md)
 - [[PowerShell] 多階層のフォルダを一発で作成する (mkdir -p)](./2024-01-28-New-Item-mkdir-p.md) (`How-To | stable | stale_after: 2027-07-21`) — PowerShellのNew-Itemに-ItemType Directoryと-ErrorAction SilentlyContinueを指定し、mkdir -p相当の多階層フォルダを作成する方法を説明します。
 - [[PowerShell] 正規表現で名前付きグループ (Named Group) を使う](./2024-01-26-regex-namedgroup.md) (`How-To | stable | stale_after: 2027-08-05`) — PowerShellの正規表現で名前付きグループを使うため、-match演算子ではなくregexクラスのMatchesメソッドで値を抽出する方法を解説します。
 - [[PowerShell] N日経過したファイルを削除する](./2023-11-11-delete-by-last-write-time.md) (`How-To | stable | stale_after: 2027-07-28`) — PowerShellのGet-ChildItemとLastWriteTimeプロパティ、AddDaysを組み合わせて、更新から指定日数経過したファイルを削除する方法を解説します。
-- [[PowerShell] 実行時に管理者権限で動作しているか調べる](./2023-04-22-check-is-admin.md) (`How-To | stable | stale_after: 2026-04-22`) — PowerShellで.NETのWindowsPrincipalクラスを利用し、実行中のスクリプトが管理者権限を持っているか判定する方法を紹介します。
+- [[PowerShell] 実行時に管理者権限で動作しているか調べる](./2023-04-22-check-is-admin.md) (`How-To | stable | stale_after: 2029-12-31`) — PowerShellで.NETのWindowsPrincipalクラスを利用し、実行中のスクリプトが管理者権限を持っているか判定する方法を紹介します。
 - [[PowerShell] ローカルユーザを無効化する](./2022-11-11-disable-localuser.md) (`How-To | stable | stale_after: 2027-07-28`) — PowerShellのDisable-LocalUserおよびEnable-LocalUserコマンドレットを使い、ローカルユーザを無効化・有効化する方法を説明します。
 - [[PowerShell] ローカルユーザのパスワードを変更する](./2022-11-10-change-localuser-password.md) (`How-To | stable | stale_after: 2027-07-28`) — PowerShellのGet-LocalUserとConvertTo-SecureString、Set-LocalUserを用いてローカルユーザのパスワードを変更する方法を解説します。
 - [[PowerShell] コンソールでSSH公開鍵認証をする](./2022-07-12-ssh-pub-key-auth.md) (`How-To | stable | stale_after: 2027-07-28`) — Windows 10のPowerShell標準のOpenSSHを使い、SSH鍵生成からサーバへの公開鍵登録、秘密鍵を指定したSSH接続手順を説明します。
@@ -21,8 +21,8 @@ Parent: [All Categories](../index.md)
 - [[PowerShell] ファイルの更新を監視する (Get-Content -Wait, FileSystemWatcher)](./2022-04-17-Register-ObjectEvent.md) (`How-To | stable | stale_after: 2027-07-28`) — PowerShellのGet-Content -WaitやFileSystemWatcher、Register-ObjectEventを用いてファイルの変更等を監視する方法を解説します。
 - [[PowerShell] 進捗を表すプログレスバーを表示する (Write-Progress)](./2022-04-16-Write-Progress.md) (`How-To | stable | stale_after: 2027-07-28`) — PowerShellのWrite-Progressコマンドレットと-PercentCompleteオプションを使ってコンソール上に進捗バーを表示する方法を紹介します。
 - [[PowerShell] 標準出力に色付けをする (Write-Host)](./2022-04-15-Write-Host-Color.md) (`How-To | stable | stale_after: 2027-07-28`) — PowerShellのWrite-Hostコマンドレットで-ForegroundColorと-BackgroundColorを指定し出力文字に色を付ける方法を解説します。
-- [PowerShellでファイル内の文字列置換 (sed -i) をする](./2022-04-14-sed.md) (`How-To | stable | stale_after: 2026-09-17`) — PowerShellでGet-Contentと-replace、Set-Contentを組み合わせてsed -i相当のファイル内文字列置換を行う手順と注意点を解説します。
-- [PowerShellでhead, tail (Get-Content) を使う](./2022-04-13-Get-Content-TotalCount-Tail.md) (`Reference | stable | stale_after: 2025-04-13`) — Linuxのheadやtailコマンド相当の先頭行・末尾行取得をPowerShellのGet-Contentの-TotalCountと-Tailで行う方法を説明します。
+- [PowerShellでファイル内の文字列置換 (sed -i) をする](./2022-04-14-sed.md) (`How-To | stable | stale_after: 2029-12-31`) — PowerShellでGet-Contentと-replace、Set-Contentを組み合わせてsed -i相当のファイル内文字列置換を行う手順と注意点を解説します。
+- [PowerShellでhead, tail (Get-Content) を使う](./2022-04-13-Get-Content-TotalCount-Tail.md) (`Reference | stable | stale_after: 2029-12-31`) — Linuxのheadやtailコマンド相当の先頭行・末尾行取得をPowerShellのGet-Contentの-TotalCountと-Tailで行う方法を説明します。
 - [PowerShellでgrep (Select-String) を使う](./2022-04-12-Select-String.md) (`Reference | stable | stale_after: 2029-12-31`) — Linuxのgrepにおける再帰検索や否定マッチ、大文字小文字区別、エンコーディング指定をPowerShellのSelect-Stringで行う対応集です。
 - [[PowerShell] Map, Filter, Reduceの使い方](./2022-04-11-map-filter-reduce.md) (`How-To | stable | stale_after: 2027-07-28`) — PowerShellでforeachやwhere、スクリプトブロックのbegin・process・endを用いてMap・Filter・Reduceを実装する方法を示します。
 - [[PowerShell] 関数とパイプラインの使い方](./2022-04-10-function.md) (`Reference | stable | stale_after: 2027-10-15`) — PowerShellにおける関数定義、paramや参照渡し、戻り値の仕様、begin・process・endブロック、高階関数を解説します。
