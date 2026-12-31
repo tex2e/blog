@@ -20,7 +20,7 @@ Parent: [All Categories](../index.md)
 - [[暗号技術入門] 現代の暗号技術の概要](./2024-03-01-cryptography-overview.md) (`Book Chapter | stable`) — 暗号技術の基礎として対称・非対称暗号、デジタル署名、メッセージ認証、安全な乱数、鍵交換、ハッシュ、攪拌と拡散を概説。
 - [暗号における識別不可能性](./2024-02-04-indistinguishability.md) (`Concept | stable`) — 暗号における識別不可能性の概念を説明し、情報論的識別不可能性と確率的多項式時間による計算量的識別不可能性を定式化。
 - [ゼロ知識証明とシュノアプロトコル](./2024-02-03-zero-knowledge-proof-schnorr-protocol.md) (`Concept | stable`) — ゼロ知識証明の3つの性質（完全性・健全性・ゼロ知識性）と、離散対数問題を用いたシュノアプロトコルの流れを解説。
-- [パスワードをハッシュ値する方法（ソルト、ストレッチング）](./2024-02-02-hashed-password.md) (`Concept | stable`) — パスワードのハッシュ化におけるSHA-2やSHA-3の選択、ソルト付与、およびストレッチングによる解読困難化を解説。
+- [パスワードをハッシュ化する方法（ソルト、ストレッチング）](./2024-02-02-hashed-password.md) (`Concept | stable`) — パスワードのハッシュ化におけるSHA-2やSHA-3の選択、ソルト付与、およびストレッチングによる解読困難化を解説。
 - [プライバシー保護技術 (PETs)](./2024-02-01-privacy-protection.md) (`Concept | stable`) — データ利活用とプライバシー保護を両立するPETs（差分プライバシー・統合分析・準同型暗号・秘密分散・ゼロ知識証明）を解説。
 - [[ProVerif] プロトコル形式的安全検証ツール入門](./2022-08-11-proverif-tutorial.md) (`How-To | stable | stale_after: 2027-08-07`) — 形式検証ツールProVerifの基本構文、query・eventによる検証、暗号プリミティブ定義と中間者攻撃検出の入門手順を解説。
 - [[ProVerif] MacOS (Monterey) にProVerifをインストールする](./2022-08-10-install-proverif-on-macos-2.md) (`How-To | stable | stale_after: 2027-08-07`) — macOS MontereyへHomebrewとOPAMを用いて形式検証ツールProVerif 2.04をインストールするコマンド手順と実行ログ。

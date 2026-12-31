@@ -3,7 +3,7 @@ layout:        book
 title:         "3. SELinux実践"
 menutitle:     "3. SELinux/SELinux実践"
 type:          Book Chapter
-description:   "SELinux入門 第3章 SELinux実践"
+description:   "SELinux入門第3章。SELinux有効化手順からhttpdのファイル書き込み・CGI実行許可、Python簡易Webサーバのドメイン設定、ポリシー修正を実践します。"
 tags:          [selinux, linux, configuration, enforcing]
 status:        stable
 stale_after:   2025-10-23T00:00:00Z

@@ -13,7 +13,7 @@ Parent: [All Categories](../index.md)
 - [[Linux] 共有ライブラリの読み込みエラーをLD_LIBRARY_PATHで解決させる](./2025-09-23-cannot-open-shared-lib.md) (`Troubleshooting | stable | stale_after: 2028-09-23`) — ソースビルドしたOpenSSL実行時の共有ライブラリ読み込みエラーの原因をlddで調査し、LD_LIBRARY_PATHで解決する方法を解説します。
 - [[Linux] sqlcmdとbcpコマンドをインストールする](./2025-08-24-install-sqlcmd-bcp.md) (`How-To | stable | stale_after: 2028-08-23`) — Ubuntu環境にMicrosoftリポジトリを追加してmsodbcsql18とmssql-tools18を導入し、sqlcmdとbcpコマンドへパスを通す手順を解説します。
 - [Rocky Linux で hostnamectl コマンドでサーバ名を変更する](./2024-01-30-rocky-change-hostname.md) (`How-To | stable | stale_after: 2027-11-28`) — Rocky Linuxでhostnamectl set-hostnameとsystemd-hostnamed再起動によりホスト名を変更し、/etc/hostsを更新する手順を解説します。
-- [Rocky Linux における nmcil によるIPアドレス固定](./2024-01-29-rocky-nmcli-change-ipaddr.md) (`How-To | stable | stale_after: 2027-02-03`) — Rocky Linuxでnmcli conn modを使いIPv4アドレス指定後にmethodをmanualへ変更してIPアドレスを固定化する手順を解説します。
+- [Rocky Linux における nmcli によるIPアドレス固定](./2024-01-29-rocky-nmcli-change-ipaddr.md) (`How-To | stable | stale_after: 2029-12-31`) — Rocky Linuxでnmcli conn modを使いIPv4アドレス指定後にmethodをmanualへ変更してIPアドレスを固定化する手順を解説します。
 - [systemdからinit.dのスクリプトを呼び出すまでの流れ](./2023-11-13-systemd-call-initd.md) (`Concept | stable | stale_after: 2026-11-12`) — 起動時にsystemd-sysv-generatorが/etc/rc?.d配下のinit.dスクリプトをユニットへ変換しsystemctlから制御可能にする仕組みを解説します。
 - [Ubuntu22.04で固定IPの設定やDNSの変更をする (netplan)](./2023-05-01-ubuntu-netplan.md) (`How-To | stable | stale_after: 2026-05-01`) — Ubuntu 22.04のNetplan設定YAMLを編集し、固定IPアドレス・DNSサーバ・デフォルトゲートウェイを設定して適用する手順を解説します。
 - [CentOS8でハードディスクを拡張する手順](./2022-11-05-extend-hdd-centos.md) (`How-To | stable | stale_after: 2025-11-05`) — CentOS 8で仮想ディスク拡張後にfdisk・pvcreate・vgextend・lvextend・xfs_growfsを用いてLVM領域を拡張する手順を解説します。

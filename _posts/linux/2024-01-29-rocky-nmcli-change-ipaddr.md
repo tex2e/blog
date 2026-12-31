@@ -1,14 +1,17 @@
 ---
 layout:        post
-title:         "Rocky Linux における nmcil によるIPアドレス固定"
+title:         "Rocky Linux における nmcli によるIPアドレス固定"
 type:          How-To
 description:   "Rocky Linuxでnmcli conn modを使いIPv4アドレス指定後にmethodをmanualへ変更してIPアドレスを固定化する手順を解説します。"
 tags:          [linux, rocky-linux, nmcli, networking]
 status:        stable
-stale_after:   2027-02-03T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2024-02-03T12:52:12Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:45:00Z
 date:          2024-01-29
 category:      Linux
 cover:         /assets/cover14.jpg
@@ -38,7 +41,7 @@ lo     f706fa18-8bff-4294-8ed5-6b48e74ecfd4  loopback  lo
 次に、IPアドレスを固定化します。
 先に、ipv4.addresses でIPアドレスを指定し、その後に ipv4.method を manual (手動) に設定します。
 設定順が逆になるとエラーになります。
-設定が終わったら、nmcli conn up で設定を適用させます（nmcil conn down は不要です）。
+設定が終わったら、nmcli conn up で設定を適用させます（nmcli conn down は不要です）。
 
 ```bash
 ~]# nmcli conn mod ens34 ipv4.addresses 192.168.11.190/24

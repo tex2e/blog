@@ -4,6 +4,11 @@
 記事の新規作成・更新・鮮度検証・非推奨化を行った際は、`ruby scripts/okf.rb log` または手動追記で記録してください。
 
 ## 2026-12-31
+- **Update**: [_posts/security/2022-02-13-isc2-associate.md](./_posts/security/2022-02-13-isc2-associate.md) — 画像付き記事5件（isc2-associate, router-rtx1000, broaden-and-build-theory, multi-cursor-editing, nuget-cache-clear）でphotoswipeを有効化 (`antigravity/gemini`)
+- **Update**: [_posts/selinux/selinux-book/2022-02-27-1-access-control.md](./_posts/selinux/selinux-book/2022-02-27-1-access-control.md) — selinux-book全3章のdescriptionを充実化（45〜140文字目安に調整） (`antigravity/gemini`)
+- **Update**: [_posts/protocol/2019-11-13-draft-ietf-quic-transport.md](./_posts/protocol/2019-11-13-draft-ietf-quic-transport.md) — 7.3.1節のTODOをRFC 9000 Section 7.4.1の0-RTTトランスポートパラメータ要約で解消 (`antigravity/gemini`)
+- **Update**: [_posts/crypto/2024-02-02-hashed-password.md](./_posts/crypto/2024-02-02-hashed-password.md) — タイトル「ハッシュ化」および本文の誤記3箇所を修正し再検証 (`antigravity/gemini`)
+- **Update**: [_posts/linux/2024-01-29-rocky-nmcli-change-ipaddr.md](./_posts/linux/2024-01-29-rocky-nmcli-change-ipaddr.md) — タイトルと本文のnmcil誤記をnmcliに修正し再検証 (`antigravity/gemini`)
 - **Update**: [_posts/security/2022-03-18-cpe-credit-blog.md](./_posts/security/2022-03-18-cpe-credit-blog.md) — 2026年12月時点のCPE上限（単著10／共著5／編集2）・ISC2 CPE Portal URL・監査向け控え保管の注記を追記 (`antigravity/gemini`)
 - **Update**: [_posts/security/2022-02-13-isc2-associate.md](./_posts/security/2022-02-13-isc2-associate.md) — 手順リストの連番（1〜7）を修正し、2026年12月時点の維持要件（AMF $50／年、15 Group A CPE）と画面注記を追記 (`antigravity/gemini`)
 - **Update**: [_posts/crypto/2020-02-14-graph-of-point-addition-on-EC.md](./_posts/crypto/2020-02-14-graph-of-point-addition-on-EC.md) — SageNB（notebook()）廃止に伴うsage -n jupyterlab起動手順の注記を追記 (`antigravity/gemini`)

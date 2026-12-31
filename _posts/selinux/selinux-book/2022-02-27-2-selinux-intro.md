@@ -3,7 +3,7 @@ layout:        book
 title:         "2. SELinux入門"
 menutitle:     "2. SELinux/SELinux入門"
 type:          Book Chapter
-description:   "SELinux入門 第2章 SELinuxの使い方"
+description:   "SELinux入門第2章。DACとMACの評価順、ドメイン遷移・タイプ遷移、ファイルやポートのラベリング、Booleanとセキュリティコンテキスト確認を解説します。"
 tags:          [selinux, linux, mac, domain-transition]
 status:        stable
 stale_after:   2025-10-23T00:00:00Z
