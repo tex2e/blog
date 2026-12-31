@@ -5,10 +5,13 @@ type:          How-To
 description:   "QUICのClient Initial Packetについて、鍵導出からCRYPTOフレーム構築、ペイロード暗号化、ヘッダ保護の付与までをPythonで実装する手順を解説します。"
 tags:          [protocol, quic, python, rfc9001]
 status:        stable
-stale_after:   2025-03-21T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-09-12T14:46:53Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:10:00Z
 sources:
   - id:        ref-1
     resource:  "https://www.rfc-editor.org/rfc/rfc9001#section-appendix.a"

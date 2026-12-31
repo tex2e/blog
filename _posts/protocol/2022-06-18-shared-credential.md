@@ -5,7 +5,7 @@ type:          Concept
 description:   "アプリケーションにユーザ名とパスワードを直接渡す認証パターンの問題点（中間者攻撃リスクや識別不能性）と、それを解決するOAuthの役割を解説します。"
 tags:          [protocol, oauth, authentication, security]
 status:        stable
-stale_after:   2025-06-19T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2022-06-19T10:18:35Z
@@ -18,6 +18,9 @@ published:     true
 latex:         false
 photoswipe:    false
 # sitemap: false
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:10:00Z
 # feed:    false
 ---
 

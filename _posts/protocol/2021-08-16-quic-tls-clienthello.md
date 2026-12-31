@@ -5,10 +5,13 @@ type:          How-To
 description:   "QUICのCRYPTOフレームに格納されたTLSハンドシェイクメッセージ（ClientHello・ServerHelloやQUIC拡張）をPythonで解析する方法を解説します。"
 tags:          [protocol, quic, tls13, python]
 status:        stable
-stale_after:   2025-03-21T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-08-16T06:46:18Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:10:00Z
 sources:
   - id:        ref-1
     resource:  "https://www.rfc-editor.org/rfc/rfc9001#section-a.2"

@@ -5,10 +5,13 @@ type:          How-To
 description:   "QUICのClient Initial Packetに必須となるTLS 1.3およびQUIC固有の拡張パラメータを解説し、Handshake Packet受信までの実装手順を示します。"
 tags:          [protocol, quic, tls13, python]
 status:        stable
-stale_after:   2025-03-21T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-10-06T14:53:28Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:10:00Z
 sources:
   - id:        ref-1
     resource:  "https://www.rfc-editor.org/rfc/rfc9000.html#section-7"

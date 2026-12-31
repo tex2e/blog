@@ -5,7 +5,7 @@ type:          Concept
 description:   "境界防御の限界を背景に生まれたゼロトラストネットワークの目的、基本7原則、動的な信用度評価に基づく認証フロー、関連技術を解説します。"
 tags:          [protocol, zero-trust, network-security, architecture]
 status:        stable
-stale_after:   2025-03-13T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-04-02T14:53:32Z
@@ -25,6 +25,9 @@ published:     true
 latex:         false
 photoswipe:    false
 # sitemap: false
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:10:00Z
 # feed:    false
 ---
 

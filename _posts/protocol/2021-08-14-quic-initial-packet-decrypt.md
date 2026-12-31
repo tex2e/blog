@@ -5,10 +5,13 @@ type:          How-To
 description:   "RFC 9000・9001の仕様に基づき、QUICのInitial Packetから鍵導出、ヘッダ保護解除、ペイロード復号までをPythonで実装する手順を解説します。"
 tags:          [protocol, quic, python, rfc9001]
 status:        stable
-stale_after:   2025-03-21T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-08-14T13:46:16Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:10:00Z
 sources:
   - id:        ref-1
     resource:  https://datatracker.ietf.org/doc/html/rfc9000

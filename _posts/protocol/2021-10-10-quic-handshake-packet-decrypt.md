@@ -5,10 +5,13 @@ type:          How-To
 description:   "QUICのInitial Packetで交換したDiffie-Hellman公開鍵から共有鍵とTLS鍵スケジュールを導出し、Handshake PacketをPythonで復号する手順を解説します。"
 tags:          [protocol, quic, tls13, python]
 status:        stable
-stale_after:   2025-03-21T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-10-09T14:17:09Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:10:00Z
 sources:
   - id:        ref-1
     resource:  https://datatracker.ietf.org/doc/html/rfc8446

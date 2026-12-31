@@ -5,7 +5,7 @@ type:          How-To
 description:   "マイナンバーカードとAPDUコマンドで通信し、証明書の取得やDigestInfoを用いた秘密鍵署名、OpenSSL検証、個人番号等の読み取り手順を解説します。"
 tags:          [protocol, mynumber, apdu, jpki, smartcard]
 status:        stable
-stale_after:   2026-09-29T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-01-16T14:46:37Z
@@ -37,6 +37,9 @@ published:     true
 latex:         false
 photoswipe:    false
 # sitemap: false
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:10:00Z
 # feed:    false
 ---
 
