@@ -5,10 +5,13 @@ type:          How-To
 description:   "Makefileからincludeディレクティブで別ファイルを読み込む方法と、サブディレクトリへ移動してmakeを実行する際の$(PWD)指定法を説明します。"
 tags:          [makefile, gnu-make]
 status:        stable
-stale_after:   2026-09-17T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2017-12-09T03:41:08Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:10:00Z
 date:          2017-12-09
 category:      Makefile
 author:        tex2e
@@ -75,6 +78,8 @@ cd sub && make
 subprocess:
 	cd "$(PWD)/sub" && make subprocess
 ```
+
+> **補足（2026年12月）**: GNU Make でサブディレクトリの Makefile を呼び出す場合は、`$(MAKE) -C sub subprocess` と書く方が推奨されます。`-j`（並列実行）やコマンドライン変数・オプションが正しく引き継がれ、`PWD` に依存せずに動作します。
 
 ```
 # ./sub/Makefile

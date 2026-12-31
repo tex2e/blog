@@ -5,10 +5,13 @@ type:          How-To
 description:   "複数ディレクトリ配下の入力ファイルを単一の出力ディレクトリへ変換するため、wildcard・notdir・foreach・eval・callでMakefileルールを動的生成する方法を解説します。"
 tags:          [makefile, gnu-make, pattern-rules]
 status:        stable
-stale_after:   2022-11-08T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2019-11-07T10:26:14Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:10:00Z
 date:          2019-11-07
 category:      Makefile
 author:        tex2e

@@ -5,10 +5,13 @@ type:          Reference
 description:   "Makefileの自動変数（ターゲットや依存ファイルを表す特殊記号）およびMakeの暗黙ルールで使われる変数と追加引数の意味をまとめた一覧です。"
 tags:          [makefile, gnu-make, variables]
 status:        stable
-stale_after:   2026-09-17T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2016-12-05T14:01:50Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:10:00Z
 sources:
   - id:        ref-1
     resource:  https://amzn.to/3LnhELt

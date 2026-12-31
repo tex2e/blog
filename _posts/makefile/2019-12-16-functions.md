@@ -5,10 +5,13 @@ type:          Reference
 description:   "Makefileの組み込み関数について、文字列操作・ファイル名操作・foreach/call/eval/shellなど各種関数の引数と使用例をまとめた一覧です。"
 tags:          [makefile, gnu-make, functions]
 status:        stable
-stale_after:   2026-09-17T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2019-12-15T10:50:28Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:10:00Z
 sources:
   - id:        ref-1
     resource:  https://www.gnu.org/software/make/manual/html_node/Functions.html

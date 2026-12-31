@@ -4,6 +4,9 @@
 記事の新規作成・更新・鮮度検証・非推奨化を行った際は、`ruby scripts/okf.rb log` または手動追記で記録してください。
 
 ## 2026-12-31
+- **Verification**: [_posts/makefile/2019-12-16-functions.md](./_posts/makefile/2019-12-16-functions.md) — Makefileカテゴリ残り記事（automatic-variables, multi-dir-of-each-input-file, functions）を再検証しstale_afterを更新 (`antigravity/gemini`)
+- **Update**: [_posts/makefile/2017-12-09-import-another-makefile.md](./_posts/makefile/2017-12-09-import-another-makefile.md) — サブMakefile呼び出しの推奨記法$(MAKE) -Cを追記し再検証 (`antigravity/gemini`)
+- **Update**: [_posts/makefile/2016-12-05-cross-platform.md](./_posts/makefile/2016-12-05-cross-platform.md) — MSYS2/Git BashおよびネイティブWindows（$(OS)=Windows_NT）での分岐補足を追記し再検証 (`antigravity/gemini`)
 - **Verification**: [_posts/windows/2022-10-05-aws-ec2-windows-server-timezone.md](./_posts/windows/2022-10-05-aws-ec2-windows-server-timezone.md) — Windowsカテゴリ残り記事（aws-ec2-windows-server-timezone, printnightmare）を再検証しstale_afterを更新 (`antigravity/gemini`)
 - **Update**: [_posts/windows/2020-05-12-mac-unzip-windows-file.md](./_posts/windows/2020-05-12-mac-unzip-windows-file.md) — 近年のmacOS標準アーカイブユーティリティとunarの補足を追記し再検証 (`antigravity/gemini`)
 - **Update**: [_posts/windows/2022-08-06-RDP-from-macos.md](./_posts/windows/2022-08-06-RDP-from-macos.md) — Microsoft Remote DesktopのWindows App改称（2024年9月）注記とMicrosoft Learn URL更新を実施 (`antigravity/gemini`)
