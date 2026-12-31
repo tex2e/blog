@@ -4,7 +4,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <title>{% if page.title %}{{ page.title | strip_html | escape }} | {{ site.title | strip_html | escape }}{% else %}{{ site.title | strip_html | escape }}{% endif %}</title>
-  <meta name="description" content="{% if page.description %}{{ page.description }}{% else if page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ site.description }}{% endif %}">
+  <meta name="description" content="{% if page.description %}{{ page.description }}{% elsif page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ site.description }}{% endif %}">
+  <link rel="canonical" href="{{ site.url }}{{ site.baseurl }}{{ page.url | replace: '/index.html','/' }}">
   <link rel="shortcut icon" href="{{ site.baseurl }}/assets/favicon.ico">
 
   {%- if page.noindex or page.draft %}
@@ -65,35 +66,6 @@
       })
       window.mermaid.init(undefined, document.querySelectorAll('code.language-mermaid'));
     });
-  </script>
-  {%- endif %}
-
-  {%- if jekyll.environment == "production" %}
-  <!-- Global site tag (gtag.js) - Google Analytics -->
-  <!--   https://developers.google.com/tag-platform/devguides/consent -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-75892425-1"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-
-    // GDPR for EU
-    gtag('consent', 'default', {
-      'analytics_storage': 'denied',
-      'region': ['BE', 'BG', 'CZ', 'DK', 'DE', 'EE', 'IE', 'GR', 'ES', 'FR', 'HR', 'IT', 'CY', 'LV', 'LT', 'LU', 'HU', 'MT', 'NL', 'AT', 'PL', 'PT', 'RO', 'SI', 'SK', 'FI', 'SE']
-    });
-    gtag('consent', 'default', {
-      'ad_storage': 'denied'
-    });
-
-    gtag('js', new Date());
-    gtag('config', 'UA-75892425-1');
-
-    function consentGranted() {
-      gtag('consent', 'update', {
-        'analytics_storage': 'granted',
-        'region': ['BE', 'BG', 'CZ', 'DK', 'DE', 'EE', 'IE', 'GR', 'ES', 'FR', 'HR', 'IT', 'CY', 'LV', 'LT', 'LU', 'HU', 'MT', 'NL', 'AT', 'PL', 'PT', 'RO', 'SI', 'SK', 'FI', 'SE']
-      });
-    }
   </script>
   {%- endif %}
 </head>
