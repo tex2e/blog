@@ -5,10 +5,13 @@ type:          Concept
 description:   "QUICの暗号化を定義するdraft-ietf-quic-tls（RFC 9001）について、TLS 1.3メッセージの運搬方法や鍵スケジュール、パケット保護の仕組みをまとめています。"
 tags:          [protocol, quic, tls13, rfc9001]
 status:        stable
-stale_after:   2024-08-16T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2019-11-16T08:31:19Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:45:00Z
 sources:
   - id:        ref-1
     resource:  https://www.rfc-editor.org/rfc/rfc9001.html
@@ -26,6 +29,8 @@ published:     true
 # sitemap: false
 # draft:   true
 ---
+
+> **追記（2026年12月）**: 本稿で扱っている `draft-ietf-quic-tls` は 2021 年 5 月に正式版 **[RFC 9001](https://www.rfc-editor.org/rfc/rfc9001.html)** として標準化されました。最新の規定は RFC 9001 を参照してください。
 
 [Using TLS to Secure QUIC](https://www.rfc-editor.org/rfc/rfc9001.html) を読んで要点だけをまとめた自分用の資料です。
 読んでいる時点では draft-24 です。

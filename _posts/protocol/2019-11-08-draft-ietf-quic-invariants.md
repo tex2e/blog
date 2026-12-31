@@ -5,10 +5,13 @@ type:          Concept
 description:   "QUICのバージョンに依存しない特性を定めるdraft-ietf-quic-invariants（RFC 8999）について、ヘッダ形式や接続ID、バージョン交渉の要点をまとめています。"
 tags:          [protocol, quic, rfc8999, networking]
 status:        stable
-stale_after:   2024-08-16T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2019-11-08T08:41:57Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:45:00Z
 sources:
   - id:        ref-1
     resource:  https://www.rfc-editor.org/rfc/rfc8999.html
@@ -26,6 +29,8 @@ published:     true
 # sitemap: false
 # draft:   true
 ---
+
+> **追記（2026年12月）**: 本稿で扱っている `draft-ietf-quic-invariants` は 2021 年 5 月に正式版 **[RFC 8999](https://www.rfc-editor.org/rfc/rfc8999.html)** として標準化されました。最新の規定は RFC 8999 を参照してください。
 
 [Version-Independent Properties of QUIC](https://www.rfc-editor.org/rfc/rfc8999.html) を読んで要点だけをまとめた自分用の資料です。
 読んでいる時点では draft-07 です。

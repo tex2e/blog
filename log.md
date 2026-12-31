@@ -4,6 +4,10 @@
 記事の新規作成・更新・鮮度検証・非推奨化を行った際は、`ruby scripts/okf.rb log` または手動追記で記録してください。
 
 ## 2026-12-31
+- **Update**: [_posts/protocol/2019-12-11-quic-tls.md](./_posts/protocol/2019-12-11-quic-tls.md) — RFC 9001（2021年5月標準化）およびdraft版差異の注記を追加し再検証 (`antigravity/gemini`)
+- **Update**: [_posts/protocol/2019-11-16-draft-ietf-quic-tls.md](./_posts/protocol/2019-11-16-draft-ietf-quic-tls.md) — RFC 9001（2021年5月標準化）への注記を追加し再検証 (`antigravity/gemini`)
+- **Update**: [_posts/protocol/2019-11-13-draft-ietf-quic-transport.md](./_posts/protocol/2019-11-13-draft-ietf-quic-transport.md) — RFC 9000（2021年5月標準化）への注記を追加し再検証 (`antigravity/gemini`)
+- **Update**: [_posts/protocol/2019-11-08-draft-ietf-quic-invariants.md](./_posts/protocol/2019-11-08-draft-ietf-quic-invariants.md) — RFC 8999（2021年5月標準化）への注記を追加し再検証 (`antigravity/gemini`)
 - **Verification**: [_posts/misc/2026-01-25-ai-conference.md](./_posts/misc/2026-01-25-ai-conference.md) — 60日以内に期限到来する記事（ai-conference, regex-lookahead-lookbehind, personal-info-protection-law-2021, personal-identification-code）を再検証しstale_afterを更新 (`antigravity/gemini`)
 - **Update**: [_posts/linux/2021-05-22-useradd-usermod.md](./_posts/linux/2021-05-22-useradd-usermod.md) — グループ所属変更の再ログイン/newgrp反映注記を追記し再検証 (`antigravity/gemini`)
 - **Update**: [_posts/powershell/2022-04-12-Select-String.md](./_posts/powershell/2022-04-12-Select-String.md) — 誤記修正、PowerShell 7+/5.1の既定文字コード注記、Microsoft Learn URL更新を実施 (`antigravity/gemini`)

@@ -34,8 +34,8 @@ Parent: [All Categories](../index.md)
 - [マイナンバーカードとAPDUで通信して署名データ作成](./2021-01-16-jpki-mynumbercard-with-apdu.md) (`How-To | stable | stale_after: 2026-09-29`) — マイナンバーカードとAPDUコマンドで通信し、証明書の取得やDigestInfoを用いた秘密鍵署名、OpenSSL検証、個人番号等の読み取り手順を解説します。
 - [ASN.1 でのオブジェクトID (OID) とバイト列の表記](./2021-01-11-oids.md) (`Reference | stable | stale_after: 2025-09-30`) — ASN.1におけるオブジェクトID（OID）のドット表記とDERバイト列の相互変換ルールおよびPython実装、主要アルゴリズムのOID一覧をまとめています。
 - [SMTPの応答コードの一覧](./2020-03-16-smtp-reply-code.md) (`Reference | stable | stale_after: 2023-03-16`) — RFC 5321で定義されているSMTPの3桁の応答コード一覧と、2桁目の数字が示す応答カテゴリ（構文・情報・接続・メールシステム）の意味をまとめています。
-- [QUIC のパケット暗号化プロセス](./2019-12-11-quic-tls.md) (`Concept | stable | stale_after: 2024-09-10`) — QUICとTLS 1.3の連携関係および、鍵導出からペイロード暗号化、暗号化サンプルをマスクに用いるヘッダ保護までの暗号化プロセスを解説します。
-- [draft-ietf-quic-tls の概要](./2019-11-16-draft-ietf-quic-tls.md) (`Concept | stable | stale_after: 2024-08-16`) — QUICの暗号化を定義するdraft-ietf-quic-tls（RFC 9001）について、TLS 1.3メッセージの運搬方法や鍵スケジュール、パケット保護の仕組みをまとめています。
-- [draft-ietf-quic-transport の概要](./2019-11-13-draft-ietf-quic-transport.md) (`Concept | stable | stale_after: 2024-08-16`) — QUICトランスポート仕様draft-ietf-quic-transport（RFC 9000）について、ストリーム多重化や接続管理、フロー制御、パケット構造の要点をまとめています。
-- [draft-ietf-quic-invariants の概要](./2019-11-08-draft-ietf-quic-invariants.md) (`Concept | stable | stale_after: 2024-08-16`) — QUICのバージョンに依存しない特性を定めるdraft-ietf-quic-invariants（RFC 8999）について、ヘッダ形式や接続ID、バージョン交渉の要点をまとめています。
+- [QUIC のパケット暗号化プロセス](./2019-12-11-quic-tls.md) (`Concept | stable | stale_after: 2029-12-31`) — QUICとTLS 1.3の連携関係および、鍵導出からペイロード暗号化、暗号化サンプルをマスクに用いるヘッダ保護までの暗号化プロセスを解説します。
+- [draft-ietf-quic-tls の概要](./2019-11-16-draft-ietf-quic-tls.md) (`Concept | stable | stale_after: 2029-12-31`) — QUICの暗号化を定義するdraft-ietf-quic-tls（RFC 9001）について、TLS 1.3メッセージの運搬方法や鍵スケジュール、パケット保護の仕組みをまとめています。
+- [draft-ietf-quic-transport の概要](./2019-11-13-draft-ietf-quic-transport.md) (`Concept | stable | stale_after: 2029-12-31`) — QUICトランスポート仕様draft-ietf-quic-transport（RFC 9000）について、ストリーム多重化や接続管理、フロー制御、パケット構造の要点をまとめています。
+- [draft-ietf-quic-invariants の概要](./2019-11-08-draft-ietf-quic-invariants.md) (`Concept | stable | stale_after: 2029-12-31`) — QUICのバージョンに依存しない特性を定めるdraft-ietf-quic-invariants（RFC 8999）について、ヘッダ形式や接続ID、バージョン交渉の要点をまとめています。
 - [nroffマクロを使ったRFCの作成](./2019-03-20-rfc2223-instructions-to-rfc-authors.md) (`How-To | stable | stale_after: 2024-03-21`) — RFC 2223に基づき、nroffのmsマクロと改ページ調整用のPerlスクリプトfix.plを使ってRFC形式の文書を作成する方法を解説します。

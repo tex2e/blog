@@ -5,10 +5,13 @@ type:          Concept
 description:   "QUICトランスポート仕様draft-ietf-quic-transport（RFC 9000）について、ストリーム多重化や接続管理、フロー制御、パケット構造の要点をまとめています。"
 tags:          [protocol, quic, rfc9000, transport]
 status:        stable
-stale_after:   2024-08-16T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2019-11-13T08:15:16Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:45:00Z
 sources:
   - id:        ref-1
     resource:  https://www.rfc-editor.org/rfc/rfc9000.html
@@ -35,6 +38,8 @@ published:     true
 # sitemap: false
 # draft:   true
 ---
+
+> **追記（2026年12月）**: 本稿で扱っている `draft-ietf-quic-transport` は 2021 年 5 月に正式版 **[RFC 9000](https://www.rfc-editor.org/rfc/rfc9000.html)** として標準化されました。最新の規定は RFC 9000 を参照してください。
 
 [QUIC: A UDP-Based Multiplexed and Secure Transport](https://www.rfc-editor.org/rfc/rfc9000.html) を読んで要点だけをまとめた自分用の資料です。
 読んでいる時点では draft-24 です。
