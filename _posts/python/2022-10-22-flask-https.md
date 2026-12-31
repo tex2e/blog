@@ -5,10 +5,13 @@ type:          How-To
 description:   "Flaskのapp.runにssl_contextとして証明書と秘密鍵を指定し、HTTPSサーバを起動してcurlで疎通確認する方法。"
 tags:          [python, flask, https, tls]
 status:        stable
-stale_after:   2023-10-23T00:00:00Z
+stale_after:   2027-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2022-10-22T05:53:16Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:20:00Z
 date:          2022-10-22
 category:      Python
 cover:         /assets/cover14.jpg
@@ -20,6 +23,8 @@ photoswipe:    false
 # sitemap: false
 # feed:    false
 ---
+
+> **注記（2026年12月）**: Flask 組み込みの `app.run(ssl_context=...)` は開発・検証用です。本番環境では Nginx / Envoy 等のリバースプロキシや WSGI / ASGI サーバ側で TLS を終端してください。
 
 証明書と秘密鍵を使ってFlaskでHTTPSサーバを起動させる方法について説明します。
 まず、証明書の作成は [サーバ名がIPアドレスの場合の証明書作成](../protocol/certificate-with-ip-addr) などを参考に作成してください。

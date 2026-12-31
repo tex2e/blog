@@ -5,10 +5,13 @@ type:          How-To
 description:   "Windows環境でSony PaSoRi RC-S380とpyscardを使い、APDUのGET DATAコマンドでICカードのIDmを取得する方法。"
 tags:          [python, windows, ic-card, pyscard]
 status:        stable
-stale_after:   2023-03-13T00:00:00Z
+stale_after:   2027-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-01-24T13:31:19Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:20:00Z
 sources:
   - id:        ref-1
     resource:  https://www.sony.co.jp/Products/felica/consumer/download/felicaportsoftware.html

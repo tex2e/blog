@@ -5,10 +5,13 @@ type:          How-To
 description:   "PythonとSeleniumのヘッドレスFirefoxを使い、Google翻訳のWebページからCSSセレクタで翻訳結果を自動取得する方法。"
 tags:          [python, selenium, web-scraping, translation]
 status:        stable
-stale_after:   2025-07-30T00:00:00Z
+stale_after:   2027-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2019-12-17T10:42:37Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:20:00Z
 sources:
   - id:        ref-1
     resource:  https://github.com/ssut/py-googletrans
@@ -22,6 +25,8 @@ published:     true
 # sitemap: false
 # draft:   true
 ---
+
+> **注記（2026年12月）**: Google 翻訳の Web 画面の DOM / CSS セレクタ（`span[jsname='W297wb']` 等）は仕様変更により動作しなくなることがあります。本番用途では公式の翻訳 API を利用してください。
 
 日本語を英語に翻訳する作業を Selenium と Python3 で行うプログラム例を示します。
 なお、翻訳には Google 翻訳を利用しています。
@@ -57,7 +62,7 @@ class Translator:
         time.sleep(wait_time)
 
         # 翻訳結果を抽出する
-        ja = browser.find_element_by(By.CSS_SELECTOR, "span[jsname='W297wb']")
+        ja = browser.find_element(By.CSS_SELECTOR, "span[jsname='W297wb']")
         return ja.text
 
     def quit(self):

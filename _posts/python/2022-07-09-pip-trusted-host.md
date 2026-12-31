@@ -5,10 +5,13 @@ type:          Troubleshooting
 description:   "SSLインスペクション環境でpip install時にCERTIFICATE_VERIFY_FAILEDが出る原因と、trusted-host指定での対処法。"
 tags:          [python, pip, ssl, troubleshooting]
 status:        stable
-stale_after:   2023-10-14T00:00:00Z
+stale_after:   2027-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2022-07-09T08:02:06Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:20:00Z
 date:          2022-07-09
 category:      Python
 cover:         /assets/cover14.jpg
@@ -20,6 +23,8 @@ photoswipe:    false
 # sitemap: false
 # feed:    false
 ---
+
+> **セキュリティ上の注意（2026年12月）**: `--trusted-host` は該当ホストへの TLS 証明書検証を無効化します。社内の SSL インスペクション環境では、可能な限り社内ルート CA 証明書を `--cert /path/to/corp-ca.pem` で指定するか、OS 標準の証明書ストアを使う **`pip --use-feature=truststore`**（pip 22.2+ / 24.2+）を優先して使用してください。
 
 社内LANなどのSSLインスペクションが有効になっている環境で、全てのHTTPS通信が傍受されている場合、pip install が証明書エラーで失敗する場合があります。
 その場合、接続先を信頼する（証明書エラーを無視する）ことで、pipインストールできるようになります。

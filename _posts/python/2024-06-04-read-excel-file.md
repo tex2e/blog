@@ -5,10 +5,13 @@ type:          How-To
 description:   "PythonのopenpyxlライブラリでExcelファイルを読み込み、シートや行列番号・coordinate_to_tupleでセル値を取得する方法。"
 tags:          [python, openpyxl, excel]
 status:        stable
-stale_after:   2025-08-07T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2024-06-05T13:44:37Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:20:00Z
 sources:
   - id:        ref-1
     resource:  "https://openpyxl.readthedocs.io/en/stable/tutorial.html#loading-from-a-file"

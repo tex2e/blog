@@ -5,10 +5,13 @@ type:          How-To
 description:   "Python3のcChardetライブラリを用いてShift_JISやUTF-8のバイト列から文字コードを自動判定しデコードする方法。"
 tags:          [python, cchardet, encoding, shift-jis]
 status:        stable
-stale_after:   2025-08-07T00:00:00Z
+stale_after:   2027-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2020-01-13T13:48:18Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:20:00Z
 sources:
   - id:        ref-1
     resource:  https://github.com/PyYoshi/cChardet
@@ -22,6 +25,8 @@ published:     true
 # sitemap: false
 # draft:   true
 ---
+
+> **注記（2026年12月）**: `cChardet`（`PyYoshi/cChardet`）はメンテナンスが停止しており、Python 3.11 以降の環境ではビルドエラーになる場合があります。現在の Python では、Pure Python 製で継続メンテナンスされている **`charset-normalizer`**（`pip install charset-normalizer`、`requests` の内部でも採用）の利用を推奨します。
 
 Python3でバイト文字列の文字コードを判定して、適切に文字列に変換するための方法について説明します。
 

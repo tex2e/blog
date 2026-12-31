@@ -4,6 +4,11 @@
 記事の新規作成・更新・鮮度検証・非推奨化を行った際は、`ruby scripts/okf.rb log` または手動追記で記録してください。
 
 ## 2026-12-31
+- **Verification**: [_posts/python/2023-01-29-json-dumps-ensure-ascii-false.md](./_posts/python/2023-01-29-json-dumps-ensure-ascii-false.md) — pythonカテゴリ残り期限切れ7記事（get-idm-from-scard, apdu-return-status-msg, auto-SushiDA, word-based-language-model, read-excel-file, defaultdict, json-dumps-ensure-ascii-false）を再検証しstale_afterを更新 (`antigravity/gemini`)
+- **Update**: [_posts/python/2019-12-17-selenium-google-translate.md](./_posts/python/2019-12-17-selenium-google-translate.md) — find_element_by修正・DOM変更注意およびselenium-screenshot/flask-https/mtls補足追記 (`antigravity/gemini`)
+- **Update**: [_posts/python/2020-01-14-tf-idf.md](./_posts/python/2020-01-14-tf-idf.md) — scikit-learn 1.2+で削除されたget_feature_names()をget_feature_names_out()へ更新（docs-similarity含む） (`antigravity/gemini`)
+- **Update**: [_posts/python/2022-07-09-pip-trusted-host.md](./_posts/python/2022-07-09-pip-trusted-host.md) — --trusted-hostのTLS検証無効化注意と--cert/truststore推奨注記を追記 (`antigravity/gemini`)
+- **Update**: [_posts/python/2020-01-12-decode-cchardet.md](./_posts/python/2020-01-12-decode-cchardet.md) — cChardetメンテナンス停止・Python 3.11+互換課題に伴うcharset-normalizer推奨注記を追記 (`antigravity/gemini`)
 - **Verification**: [_posts/security/2021-07-04-osint.md](./_posts/security/2021-07-04-osint.md) — securityカテゴリ残り期限切れ6記事（htb-easy-lame, htb-easy-devel, htb-easy-legacy, rfc3227-evidence-collection, assembly-language, osint）を再検証しstale_afterを更新 (`antigravity/gemini`)
 - **Update**: [_posts/security/2021-04-26-comptia-security-sy0-501.md](./_posts/security/2021-04-26-comptia-security-sy0-501.md) — 旧試験SY0-501注記と後継SY0-601/701の案内を追記し再検証 (`antigravity/gemini`)
 - **Update**: [_posts/security/2021-06-16-comptia-pentest-pt0-001.md](./_posts/security/2021-06-16-comptia-pentest-pt0-001.md) — 旧試験PT0-001注記と現行PT0-003の案内を追記し再検証 (`antigravity/gemini`)

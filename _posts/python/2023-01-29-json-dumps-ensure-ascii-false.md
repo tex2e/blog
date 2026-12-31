@@ -5,10 +5,13 @@ type:          Troubleshooting
 description:   "Pythonのjson.dumpsで日本語が\\uXXXX形式にエスケープされる原因と、引数ensure_ascii=Falseを指定する対処法。"
 tags:          [python, json, unicode, troubleshooting]
 status:        stable
-stale_after:   2026-01-29T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2023-01-29T06:23:08Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:20:00Z
 date:          2023-01-29
 category:      Python
 cover:         /assets/cover14.jpg

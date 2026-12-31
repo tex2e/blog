@@ -5,10 +5,13 @@ type:          Concept
 description:   "PyAutoGUIの画像認識とTesseract（PyOCR）の2値化前処理を組み合わせてタイピングゲーム「寿司打」を自動化した構成と工夫。"
 tags:          [python, pyautogui, ocr, rpa]
 status:        stable
-stale_after:   2025-07-21T00:00:00Z
+stale_after:   2027-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2019-02-12T03:38:41Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:20:00Z
 sources:
   - id:        ref-1
     resource:  https://github.com/tesseract-ocr/tesseract

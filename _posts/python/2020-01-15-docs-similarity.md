@@ -5,10 +5,13 @@ type:          How-To
 description:   "コサイン類似度の定義式と、Pythonのscikit-learnでTF-IDFベクトルから文書間の類似度行列を計算する方法。"
 tags:          [python, scikit-learn, cosine-similarity, tf-idf]
 status:        stable
-stale_after:   2025-08-07T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2020-01-15T09:27:19Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:20:00Z
 date:          2020-01-15
 category:      Python
 cover:         /assets/cover14.jpg
@@ -73,7 +76,7 @@ docs = [
 vectorizer = TfidfVectorizer(max_df=0.9) # tf-idfの計算
 #                            ^ 文書全体の90%以上で出現する単語は無視する
 X = vectorizer.fit_transform(docs)
-print('feature_names:', vectorizer.get_feature_names())
+print('feature_names:', vectorizer.get_feature_names_out())  # scikit-learn 1.2+（旧 get_feature_names()）
 print('X:')
 print(X.toarray())
 sim = cosine_similarity(X) # 類似度行列の作成

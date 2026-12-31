@@ -5,10 +5,13 @@ type:          How-To
 description:   "PythonとSelenium（Firefox）でWebページの連続スクリーンショットを撮影し、ImageMagickのconvertで切り抜き・PDF化する手順。"
 tags:          [python, selenium, imagemagick, pdf]
 status:        stable
-stale_after:   2025-07-30T00:00:00Z
+stale_after:   2027-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-12-10T14:02:24Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:20:00Z
 date:          2021-12-16
 category:      Python
 cover:         /assets/cover14.jpg
@@ -21,7 +24,9 @@ photoswipe:    false
 # feed:    false
 ---
 
-全てのページのスクリーンショットを撮ってPDFにまとめるために、SeleniumとImageMagicを使って情報収集・保存した時の覚書です。
+全てのページのスクリーンショットを撮ってPDFにまとめるために、SeleniumとImageMagickを使って情報収集・保存した時の覚書です。
+
+> **補足（2026年12月）**: Selenium 4.6 以降は Selenium Manager が `geckodriver` を自動管理するため、通常は別途インストール不要です。また ImageMagick 7 では `convert` の代わりに `magick` コマンドを使用します。
 
 この記事では Python + Selenium で実施します。MacOSの場合、追加でインストールが必要なものは以下の通りです。
 ```bash
