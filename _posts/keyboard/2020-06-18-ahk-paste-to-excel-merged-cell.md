@@ -5,10 +5,13 @@ type:          How-To
 description:   "Excelの複数行にわたる結合セルに対して複数行テキストを1行ずつ順次に貼り付けるAutoHotkeyスクリプトの実装方法。"
 tags:          [keyboard, autohotkey, excel, windows]
 status:        stable
-stale_after:   2023-06-18T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2020-06-18T13:00:00Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:45:00Z
 date:          2020-06-18
 category:      Keyboard
 cover:         /assets/cover14.jpg
@@ -19,6 +22,8 @@ latex:         false
 # sitemap: false
 # feed:    false
 ---
+
+> **注記（2026年12月）**: この記事は **AutoHotkey v1.1** の構文を対象としています。現在の **AutoHotkey v2**（[公式ドキュメント](https://www.autohotkey.com/docs/v2/)）では構文に非互換な変更があるため、v2 環境では適宜読み替えてください。
 
 横に結合しているセルが複数行にわたってある状況で、複数行の文字列をペーストしたときに、それぞれの行をそれぞれの結合セルに貼り付けたいので、これをAutoHotKeyでできるようにします。
 

@@ -5,10 +5,13 @@ type:          How-To
 description:   "クリップボード退避を利用して選択中のテキストをダブルクオーテーションや丸括弧で囲むAutoHotkeyマクロの実装方法。"
 tags:          [keyboard, autohotkey, windows]
 status:        stable
-stale_after:   2023-06-18T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2020-06-18T13:00:25Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:45:00Z
 sources:
   - id:        ref-1
     resource:  https://stackoverflow.com/questions/9909713/autohotkey-to-put-the-selected-text-in-smart-quotes
@@ -26,6 +29,8 @@ latex:         false
 # sitemap: false
 # feed:    false
 ---
+
+> **注記（2026年12月）**: この記事は **AutoHotkey v1.1** の構文を対象としています。現在の **AutoHotkey v2**（[公式ドキュメント](https://www.autohotkey.com/docs/v2/)）では構文に非互換な変更があるため、v2 環境では適宜読み替えてください。
 
 最近のエディタなら範囲選択して「"」を押すとダブルクオーテーションで囲まれたり、「(」を押すと丸括弧で囲まれたりしますが、古いエディタやIDEにはこのような機能がないので、AutoHotKeyでこの機能を作ります。
 

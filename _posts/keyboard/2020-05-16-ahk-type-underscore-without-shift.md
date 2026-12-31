@@ -5,10 +5,13 @@ type:          How-To
 description:   "Windows上でAutoHotkeyを使いShiftキーを押さずにアンダースコアを入力するためのキー割り当て設定とバージョン別の記述法。"
 tags:          [keyboard, autohotkey, windows]
 status:        stable
-stale_after:   2023-05-17T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2020-05-17T06:49:46Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:45:00Z
 sources:
   - id:        ref-1
     resource:  https://qiita.com/totto357/items/5d86ee80a654dd9ec95f
@@ -26,6 +29,8 @@ latex:         false
 # sitemap: false
 # feed:    false
 ---
+
+> **注記（2026年12月）**: この記事は **AutoHotkey v1.1** の構文を対象としています。現在の **AutoHotkey v2**（[公式ドキュメント](https://www.autohotkey.com/docs/v2/)）では構文に非互換な変更があるため、v2 環境では適宜読み替えてください。
 
 プログラミングなどではアンダースコアを入力することが多いですが、
 Macのキーボードのように、Windowsでアンダースコア `_` をShiftなしで入力するための AutoHotKey の設定について説明します。

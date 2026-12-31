@@ -5,10 +5,13 @@ type:          How-To
 description:   "Windows上でマウスポインタを画面四隅に移動した際にアクションを実行するMac風ホットコーナーをAutoHotkeyで実装する手順。"
 tags:          [keyboard, autohotkey, windows]
 status:        stable
-stale_after:   2025-03-13T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2020-07-18T02:15:41Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:45:00Z
 date:          2020-07-18
 category:      Keyboard
 cover:         /assets/cover14.jpg
@@ -20,6 +23,8 @@ photoswipe:    false
 # sitemap: false
 # feed:    false
 ---
+
+> **注記（2026年12月）**: この記事は **AutoHotkey v1.1** の構文を対象としています。現在の **AutoHotkey v2**（[公式ドキュメント](https://www.autohotkey.com/docs/v2/)）では構文に非互換な変更があるため、v2 環境では適宜読み替えてください。
 
 Macのホットコーナーは非常に便利ですがWindowsにはありません。そこでAutoHotkeyを使ってホットコーナー機能を実現させたいと思います。AutoHotkeyを使っている人向けの説明となります。
 

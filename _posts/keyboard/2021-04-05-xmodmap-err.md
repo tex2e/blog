@@ -6,10 +6,13 @@ type:          Troubleshooting
 description:   "Kali LinuxやWSL環境でxmodmap実行時にunable to open displayエラーが出る問題を環境変数LIBGL_ALWAYS_INDIRECT=1で解決する方法。"
 tags:          [keyboard, xmodmap, linux, x11]
 status:        stable
-stale_after:   2025-03-13T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-04-07T12:35:16Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:45:00Z
 sources:
   - id:        ref-1
     resource:  https://qiita.com/Engr_Coal33/items/6aabb6932b53bd43b843
@@ -25,6 +28,8 @@ photoswipe:    false
 # sitemap: false
 # feed:    false
 ---
+
+> **注記（2026年12月）**: `xmodmap` は **X11** 環境向けです。Wayland 環境では動作しないため、デスクトップ環境の設定や `keyd` / `xremap` 等のツールを利用してください。
 
 Kali LinuxでXmodmapの設定を適用するために `xmodmap ~/.Xmodmap` と実行したら、「xmodmap:  unable to open display 'localhost:0.0'」というエラーが出たので、そのときの対処法について説明します。
 

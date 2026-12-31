@@ -5,10 +5,13 @@ type:          How-To
 description:   "WindowsレジストリのScancode Mapを書き換えるregファイルを作成してCapsLockキーをF13キーに変更・復元する手順。"
 tags:          [keyboard, windows, registry, keymap]
 status:        stable
-stale_after:   2025-03-13T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2020-07-11T11:06:06Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:45:00Z
 sources:
   - id:        ref-1
     resource:  https://gist.github.com/zkxs/2d570350489596145d956eeb55fe0562

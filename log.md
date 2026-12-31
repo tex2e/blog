@@ -4,6 +4,9 @@
 記事の新規作成・更新・鮮度検証・非推奨化を行った際は、`ruby scripts/okf.rb log` または手動追記で記録してください。
 
 ## 2026-12-31
+- **Update**: [_posts/keyboard/2021-07-05-xmodmap.md](./_posts/keyboard/2021-07-05-xmodmap.md) — xmodmap記事2件にX11前提・Wayland代替注記を追記し、keyboardカテゴリ残り記事（win-keymap-caps-to-ctrl, keyboard-layout-jp）を再検証 (`antigravity/gemini`)
+- **Update**: [_posts/keyboard/2020-05-16-ahk-type-underscore-without-shift.md](./_posts/keyboard/2020-05-16-ahk-type-underscore-without-shift.md) — AutoHotkey v1.1対象およびv2非互換の注記をAHK記事8件へ追記し再検証 (`antigravity/gemini`)
+- **Deprecation**: [_posts/keyboard/2020-08-29-ahk-hot-corner-trayclock.md](./_posts/keyboard/2020-08-29-ahk-hot-corner-trayclock.md) — Windows 10 EOL・Windows 11のタスクバー構造変更・AHK v1.1前提のためdeprecated化 (`antigravity/gemini`)
 - **Update**: [_posts/selinux/2021-12-13-install-semanage.md](./_posts/selinux/2021-12-13-install-semanage.md) — CentOS 7 EOLとRHEL 9/Rocky Linux 9/AlmaLinux 9のdnfコマンド注記を追記し再検証 (`antigravity/gemini`)
 - **Deprecation**: [_posts/selinux/2021-11-24-selinux-minimal-install.md](./_posts/selinux/2021-11-24-selinux-minimal-install.md) — CentOS 7 EOLに伴いdeprecated化し、RHEL 9互換OSでのdnf install policycoreutils-python-utilsを追記 (`antigravity/gemini`)
 - **Deprecation**: [_posts/linux/2019-07-12-virtual-box-centos.md](./_posts/linux/2019-07-12-virtual-box-centos.md) — CentOS 7 EOLに伴いdeprecated化し、AlmaLinux/Rocky Linux 9+の利用案内を追記 (`antigravity/gemini`)

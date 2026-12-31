@@ -5,10 +5,13 @@ type:          How-To
 description:   "Windows上でAutoHotkeyを使い変換・無変換でのIME切替やCtrlカーソル移動などMac風のキー操作を実現する設定方法。"
 tags:          [keyboard, autohotkey, macos, windows]
 status:        stable
-stale_after:   2023-05-17T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2020-05-17T08:54:39Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:45:00Z
 date:          2020-05-18
 category:      Keyboard
 cover:         /assets/cover14.jpg
@@ -19,6 +22,8 @@ latex:         false
 # sitemap: false
 # feed:    false
 ---
+
+> **注記（2026年12月）**: この記事は **AutoHotkey v1.1** の構文を対象としています。現在の **AutoHotkey v2**（[公式ドキュメント](https://www.autohotkey.com/docs/v2/)）では構文に非互換な変更があるため、v2 環境では適宜読み替えてください。
 
 MacOS使用者がWindowsでも快適にキーボードを使えるようにするためのAutoHotKeyの設定一覧
 

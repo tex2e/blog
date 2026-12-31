@@ -5,10 +5,13 @@ type:          How-To
 description:   "AutoHotkeyでF13などのカスタム修飾キーを含む3キー同時押しのショートカットをGetKeyState関数で判定し実装する方法。"
 tags:          [keyboard, autohotkey, windows]
 status:        stable
-stale_after:   2025-03-13T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2020-07-11T11:05:54Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:45:00Z
 sources:
   - id:        ref-1
     resource:  https://www.autohotkey.com/docs/commands/GetKeyState.htm
@@ -24,6 +27,8 @@ photoswipe:    false
 # sitemap: false
 # feed:    false
 ---
+
+> **注記（2026年12月）**: この記事は **AutoHotkey v1.1** の構文を対象としています。現在の **AutoHotkey v2**（[公式ドキュメント](https://www.autohotkey.com/docs/v2/)）では構文に非互換な変更があるため、v2 環境では適宜読み替えてください。
 
 3つのキーを同時入力するとき、例えば Ctrl + Shift + N は `^+n` ですが、CapsLock を Ctrl キーとしてF13に割り当てて使うとき `F13 & +n` と書くとコンパイルエラーになるので、これを回避する方法について説明します。
 

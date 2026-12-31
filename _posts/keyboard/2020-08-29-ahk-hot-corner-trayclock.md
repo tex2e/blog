@@ -4,11 +4,13 @@ title:         "AutoHotkeyで通知領域のカレンダーを表示する"
 type:          How-To
 description:   "Windows 10でマウスを画面右下に移動した際に通知領域の時計(TrayClockWClass1)をクリックしてカレンダーを開くAHK設定。"
 tags:          [keyboard, autohotkey, windows]
-status:        stable
-stale_after:   2025-03-13T00:00:00Z
+status:        deprecated
 generated:
   by:          human:tex2e
   at:          2020-08-29T07:29:27Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:45:00Z
 date:          2020-08-29
 category:      Keyboard
 cover:         /assets/cover14.jpg
@@ -20,6 +22,8 @@ photoswipe:    false
 # sitemap: false
 # feed:    false
 ---
+
+> **追記（2026年12月）**: Windows 10 は 2025年10月にサポート終了（EOL）を迎えており、Windows 11 ではタスクバーの構造変更により `TrayClockWClass1` による制御が動作しません。また本記事は旧 **AutoHotkey v1.1** 構文のため、参考記録として残しています。
 
 Window 10 + AutoHotkey でマウスが画面右下に来た時に、通知領域のカレンダーを表示する方法について説明します。
 

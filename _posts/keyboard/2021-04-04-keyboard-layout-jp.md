@@ -5,10 +5,13 @@ type:          Troubleshooting
 description:   "Kali LinuxでGUI設定を日本語にしても記号が英字配列のままになる事象をlocalectlや関連パッケージ設定で解決する方法。"
 tags:          [keyboard, kali-linux, linux, keymap]
 status:        stable
-stale_after:   2025-03-13T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-04-07T12:33:58Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:45:00Z
 sources:
   - id:        ref-1
     resource:  https://teratail.com/questions/273602
