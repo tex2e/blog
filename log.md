@@ -4,6 +4,10 @@
 記事の新規作成・更新・鮮度検証・非推奨化を行った際は、`ruby scripts/okf.rb log` または手動追記で記録してください。
 
 ## 2026-12-31
+- **Verification**: [_posts/security/2021-07-04-osint.md](./_posts/security/2021-07-04-osint.md) — securityカテゴリ残り期限切れ6記事（htb-easy-lame, htb-easy-devel, htb-easy-legacy, rfc3227-evidence-collection, assembly-language, osint）を再検証しstale_afterを更新 (`antigravity/gemini`)
+- **Update**: [_posts/security/2021-04-26-comptia-security-sy0-501.md](./_posts/security/2021-04-26-comptia-security-sy0-501.md) — 旧試験SY0-501注記と後継SY0-601/701の案内を追記し再検証 (`antigravity/gemini`)
+- **Update**: [_posts/security/2021-06-16-comptia-pentest-pt0-001.md](./_posts/security/2021-06-16-comptia-pentest-pt0-001.md) — 旧試験PT0-001注記と現行PT0-003の案内を追記し再検証 (`antigravity/gemini`)
+- **Update**: [_posts/security/2021-04-28-shred-dev-sda.md](./_posts/security/2021-04-28-shred-dev-sda.md) — FireVault誤記をFileVaultに修正しSSD/NVMe消去手段（Secure Erase/暗号学的消去）の補足を追記 (`antigravity/gemini`)
 - **Verification**: [_posts/infra/2025-03-14-aws-solution-architect-professional.md](./_posts/infra/2025-03-14-aws-solution-architect-professional.md) — infraカテゴリ残り期限切れ7記事（aws-billing-console, aws-ec2-running-instances, aws-iam-deactivate-mfa, aws-s3api-createbucket, aws-developer-notes, aws-solution-architect-professional, router-rtx1000）を再検証しstale_afterを更新 (`antigravity/gemini`)
 - **Update**: [_posts/infra/2021-05-23-docker-privilege-escalation.md](./_posts/infra/2021-05-23-docker-privilege-escalation.md) — Rootless Docker/Podmanによる対策補足を追記し再検証 (`antigravity/gemini`)
 - **Update**: [_posts/infra/2022-10-25-aws-stop-ec2.md](./_posts/infra/2022-10-25-aws-stop-ec2.md) — AWS CLI v2推奨の補足を追記し再検証 (`antigravity/gemini`)

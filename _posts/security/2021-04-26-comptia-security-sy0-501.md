@@ -5,10 +5,13 @@ type:          Book Chapter
 description:   "CompTIA Security+（SY0-501）の出題範囲に基づき、マルウェアや攻撃手法、ペネトレーションテスト、ツール等のセキュリティ用語を整理。"
 tags:          [security, comptia, security-plus, glossary]
 status:        stable
-stale_after:   2025-06-26T00:00:00Z
+stale_after:   2027-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-05-16T03:07:13Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:20:00Z
 sources:
   - id:        ref-1
     resource:  https://www.soumu.go.jp/main_content/000519240.pdf
@@ -24,6 +27,8 @@ photoswipe:    false
 # sitemap: false
 # feed:    false
 ---
+
+> **注記（2026年12月）**: 本記事は旧試験バージョン **`SY0-501`** に基づく用語集です（後継は `SY0-601` / `SY0-701`）。基本的なセキュリティ用語は引き続き参考になりますが、受験時は最新の公式出題範囲をご確認ください。
 
 CompTIA Security+の出題範囲に現れる用語の一覧とその用語の説明です。
 試験の出題範囲の詳細は「SY0-501 出題範囲 (pdf)」をご確認ください。

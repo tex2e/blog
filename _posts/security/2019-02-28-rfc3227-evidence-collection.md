@@ -6,10 +6,13 @@ type:          Reference
 description:   "デジタルフォレンジックにおけるRFC 3227の証拠収集原則、揮発性の順番、法的要件、保全手順、使用ツールの要点を整理。"
 tags:          [security, forensics, rfc3227, incident-response]
 status:        stable
-stale_after:   2025-01-08T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2019-03-01T03:24:35Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:20:00Z
 sources:
   - id:        ref-1
     resource:  https://tools.ietf.org/html/rfc3227

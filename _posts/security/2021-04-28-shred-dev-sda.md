@@ -5,10 +5,13 @@ type:          How-To
 description:   "Ubuntuのブータブルメディアからfdiskとshredコマンドを実行してHDDのデータをゼロ塗り・完全消去する手順と注意点。"
 tags:          [security, linux, shred, hdd]
 status:        stable
-stale_after:   2025-03-13T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-05-05T09:42:17Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:20:00Z
 sources:
   - id:        ref-1
     resource:  https://www.mm2d.net/main/tech/linux/hdd_clear-01.html
@@ -40,10 +43,10 @@ HDDを処分する前に行う完全消去手順のメモです。
 
 #### 注意点
 - HDDの書き込み機能が壊れている場合、ランダムな文字列を書き込むことができないです
-- SSDの場合、ウェアレベリング機能によって上書きしてもデータが残留する可能性があります
+- SSDの場合、ウェアレベリング機能によって上書きしてもデータが残留する可能性があります。SSD / NVMe の消去には Secure Erase（`nvme format` / `hdparm`）や、フルディスク暗号化＋暗号鍵の破棄（暗号学的消去）を利用してください。
 
 #### 推奨事項
-- PCは、常にBitLockerやFireVaultなどでディスクを暗号化して使用しましょう
+- PCは、常にBitLockerやFileVaultなどでディスクを暗号化して使用しましょう
 - iPhoneの場合は、パスコードの入力に10回失敗するとデータが削除されるようにしましょう
 - デバイスの中にある情報の機密レベルが高い場合は、物理破壊を検討しましょう
 
