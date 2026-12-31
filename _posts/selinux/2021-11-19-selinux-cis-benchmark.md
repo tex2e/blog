@@ -85,7 +85,7 @@ libselinux-<version>
 ```
 修正方法：実行するファイルにSELinuxコンテキストの bin_t が割り当てられないように chcon や semanage fcontext で実行ファイルのタイプを修正する。
 
-bin_t や unconfined_service_t については、[SELinuxによるコマンドに対する制限を完全に無くす](http://localhost:4000/blog/linux/selinux-unrestricted-process) を参照してください。
+bin_t や unconfined_service_t については、[SELinuxによるコマンドに対する制限を完全に無くす](./selinux-unrestricted-process) を参照してください。
 
 #### SETroubleshootが未インストール
 SELinuxのトラブルシューティング機能。

@@ -4,6 +4,9 @@
 記事の新規作成・更新・鮮度検証・非推奨化を行った際は、`ruby scripts/okf.rb log` または手動追記で記録してください。
 
 ## 2026-12-31
+- **Update**: [_posts/selinux/2021-11-19-selinux-cis-benchmark.md](./_posts/selinux/2021-11-19-selinux-cis-benchmark.md) — ローカルプレビュー用URL（localhost:4000）を相対リンクに修正 (`antigravity/gemini`)
+- **Update**: [_posts/protocol/2021-10-10-quic-handshake-packet-decrypt.md](./_posts/protocol/2021-10-10-quic-handshake-packet-decrypt.md) — ローカルプレビュー用URL（localhost:4000）を相対リンクに修正 (`antigravity/gemini`)
+- **Update**: [_posts/java/2022-01-23-tomcat-security-manager.md](./_posts/java/2022-01-23-tomcat-security-manager.md) — ローカルプレビュー用URL（localhost:4000）を相対リンクに修正 (`antigravity/gemini`)
 - **Update**: [_posts/git/2016-09-23-git-command.md](./_posts/git/2016-09-23-git-command.md) — 目次の並び順・見出し階層・誤記を修正し、強調太字を解消したほか、revertのマージコミット注意点とcheckoutからの誘導を追記 (`antigravity/gemini`)
 - **Update**: [_posts/git/2016-05-21-check-if-inside-git-repo.md](./_posts/git/2016-05-21-check-if-inside-git-repo.md) — .git・ベアリポジトリを含むリポジトリ判定オプション（--is-inside-git-dir, --git-dir）の補足を追記 (`antigravity/gemini`)
 

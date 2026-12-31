@@ -80,7 +80,7 @@ TLS 1.3 の鍵スケジュールは
 <figcaption>QUICのハンドシェイク鍵導出プロセス</figcaption>
 </figure>
 
-Key、IV、HP Key の3つを使ってパケットを復号する手順は前の記事「[QUIC の Initial Packet を復号する](http://localhost:4000/blog/protocol/quic-initial-packet-decrypt)」で説明していますが、簡単に説明すると、
+Key、IV、HP Key の3つを使ってパケットを復号する手順は前の記事「[QUIC の Initial Packet を復号する](./quic-initial-packet-decrypt)」で説明していますが、簡単に説明すると、
 QUICパケットを復号するには (1) HP Key を使ってヘッダー保護を解除して、(2) Key、IV を使ってペイロードの暗号化を解除します。
 
 ### QUIC 上でDiffie-Hellman鍵交換

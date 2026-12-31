@@ -46,7 +46,7 @@ Get-Content のエイリアスは cat です。
 ```ps1
 PS> Get-Content パス
 ```
-- [PowerShellでhead, tail (Get-Content) を使う](http://localhost:4000/blog/powershell/Get-Content-TotalCount-Tail)
+- [PowerShellでhead, tail (Get-Content) を使う](./Get-Content-TotalCount-Tail)
 
 #### &gt; (ファイルに内容を書き込む)
 ```ps1

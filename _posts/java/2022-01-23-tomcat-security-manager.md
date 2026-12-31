@@ -67,7 +67,7 @@ tomcat   14572  0.7  7.7 1426120 79028 ?       Ssl  12:00   0:11 java -Dlog4j.co
 
 以上です。
 
-- 前回の記事：[Log4j2の脆弱性がSELinuxで防げるかを検証する](http://localhost:4000/blog/java/log4j2-vuln-and-selinux)
+- 前回の記事：[Log4j2の脆弱性がSELinuxで防げるかを検証する](./log4j2-vuln-and-selinux)
 
 
 #### 参考文献
