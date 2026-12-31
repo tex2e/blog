@@ -5,10 +5,13 @@ type:          How-To
 description:   "CentOS上のTomcatでLog4j2脆弱性の検証環境を構築しSELinuxのtomcat_tドメインによる緩和効果を調査した手順。"
 tags:          [java, log4j2, tomcat, selinux, security]
 status:        stable
-stale_after:   2025-07-21T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2022-01-08T08:44:31Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:10:00Z
 sources:
   - id:        ref-1
     resource:  https://github.com/dbgee/log4j2_rce
@@ -39,6 +42,8 @@ photoswipe:    false
 # sitemap: false
 # feed:    false
 ---
+
+> **注記（2026年12月）**: 本記事は 2022 年当時の CentOS 7 / OpenJDK 7（いずれも EOL）環境での検証記録です。現行の RHEL 9 / Rocky Linux 9 / AlmaLinux 9 および最新 JDK・Tomcat 環境では、まず Log4j 2 本体のアップデート（`2.17.1` 以降）が必須となりますが、SELinux（`tomcat_t` / `sesearch`）による多層防御の考え方は引き続き有効です。
 
 CentOS に Tomcat をインストールし、Log4j2を使ったWebアプリで脆弱性を確認します。
 実際のPoCでLog4j2経由でRCEを実行することはしていません。
