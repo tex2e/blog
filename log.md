@@ -34,6 +34,7 @@
 ## 2026-12-28
 - **Update**: [_posts/git/2016-09-23-git-command.md](./_posts/git/2016-09-23-git-command.md) — 目的別早見表とswitch・restore・revertの例を追加し、resetの比較とreflogからの復旧手順を修正 (`codex/gpt-6`)
 - **Update**: [_posts/git/2016-05-21-check-if-inside-git-repo.md](./_posts/git/2016-05-21-check-if-inside-git-repo.md) — 作業ツリー判定を標準出力の比較に修正し、.git・ベアリポジトリでの挙動と速度の実測を追加 (`codex/gpt-6`)
+- **Update**: [_posts/crypto/2024-03-04-secure-password-storage.md](./_posts/crypto/2024-03-04-secure-password-storage.md) — ソルト・パスワードハッシュの効果を明確化し、独自HMAC認証をOPAQUEの説明に置換 (`chatgpt/dot`)
 
 ## 2026-12-26
 - **Creation**: [_posts/misc/2026-12-26-looking-back-2026.md](./_posts/misc/2026-12-26-looking-back-2026.md) — 2026年の仕事（次期プロダクト開発の学びと暗号分野への転職決定）・プライベート（連載「暗号のひみつ」・Mac mini M6購入・AI活用）を振り返る記事を追加 (`antigravity/gemini`)
