@@ -4,6 +4,7 @@
 記事の新規作成・更新・鮮度検証・非推奨化を行った際は、`ruby scripts/okf.rb log` または手動追記で記録してください。
 
 ## 2026-12-31
+- **Update**: [_posts/vb.net/2022-06-08-webrequest-proxy.md](./_posts/vb.net/2022-06-08-webrequest-proxy.md) — .NET 6+でのSYSLIB0014（HttpWebRequest旧形式化）およびHttpClient/HttpClientHandler移行注記とMicrosoft Learn出典を追記 (`antigravity/gemini`)
 - **Update**: [_posts/windowsbatch/2020-11-23-batch-vs-bash.md](./_posts/windowsbatch/2020-11-23-batch-vs-bash.md) — 比較表にicacls/tar/where/schtasks/curlを反映しWindows 10+/11同梱コマンドの注記を追記 (`antigravity/gemini`)
 - **Update**: [_posts/java/2022-01-07-log4j2-vuln-and-selinux.md](./_posts/java/2022-01-07-log4j2-vuln-and-selinux.md) — CentOS 7/OpenJDK 7 EOL注記とLog4j 2.17.1+アップデート前提の補足を追記し再検証 (`antigravity/gemini`)
 - **Update**: [_posts/keyboard/2021-07-05-xmodmap.md](./_posts/keyboard/2021-07-05-xmodmap.md) — xmodmap記事2件にX11前提・Wayland代替注記を追記し、keyboardカテゴリ残り記事（win-keymap-caps-to-ctrl, keyboard-layout-jp）を再検証 (`antigravity/gemini`)

@@ -5,14 +5,20 @@ type:          How-To
 description:   "VB.NETのHttpWebRequestとWebProxyでプロキシ経由のPOST送信を行う実装例と、設定順序やlocalhostバイパス回避の注意点を解説。"
 tags:          [vb-net, dotnet, http, proxy]
 status:        stable
-stale_after:   2025-10-30T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2022-06-08T14:14:13Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:10:00Z
 sources:
   - id:        ref-1
     resource:  https://docs.microsoft.com/ja-jp/dotnet/api/system.net.httpwebrequest.proxy?view=netframework-3.5
     title:     "https://docs.microsoft.com/ja-jp/dotnet/api/system.net.httpwebrequest.proxy?view=netframework-3.5"
+  - id:        syslib0014
+    resource:  https://learn.microsoft.com/ja-jp/dotnet/fundamentals/syslib-diagnostics/syslib0014
+    title:     "SYSLIB0014: WebRequest、HttpWebRequest、ServicePoint、および WebClient は旧形式です - .NET | Microsoft Learn"
 date:          2022-06-08
 category:      VB.NET
 cover:         /assets/cover14.jpg
@@ -24,6 +30,8 @@ photoswipe:    false
 # sitemap: false
 # feed:    false
 ---
+
+> **注記（2026年12月）**: 本記事は .NET Framework 3.5 環境向けの `HttpWebRequest` 実装例です。**.NET 6 以降**では `WebRequest` / `HttpWebRequest` は旧形式（警告 **`SYSLIB0014`**）とされているため、新規実装・移行時は `System.Net.Http.HttpClient` と `HttpClientHandler`（`Proxy = New WebProxy(...)`）を利用してください（[SYSLIB0014 - Microsoft Learn](https://learn.microsoft.com/ja-jp/dotnet/fundamentals/syslib-diagnostics/syslib0014)）。
 
 VB.NETでProxyを経由してPOSTリクエストを送信する方法について説明します。
 検証環境は .NET Framework 3.5 です。
@@ -82,4 +90,5 @@ GetRequestStream() 後にWebProxyオブジェクトを設定すると、「Syste
 
 <!-- markdown-link-check-disable -->
 [^1]: [https://docs.microsoft.com/ja-jp/dotnet/api/system.net.httpwebrequest.proxy?view=netframework-3.5](https://docs.microsoft.com/ja-jp/dotnet/api/system.net.httpwebrequest.proxy?view=netframework-3.5)
+[^2]: [SYSLIB0014: WebRequest、HttpWebRequest、ServicePoint、および WebClient は旧形式です - Microsoft Learn](https://learn.microsoft.com/ja-jp/dotnet/fundamentals/syslib-diagnostics/syslib0014)
 <!-- markdown-link-check-enable-->

@@ -5,7 +5,7 @@ Parent: [All Categories](../index.md)
 ## Articles (13)
 
 - [[VB.NET] 無名関数の使い方](./2022-12-15-anonymous-function.md) (`How-To | stable | stale_after: 2027-07-22`) — VB.NETでFunc(Of ...)やAction(Of ...)を用いてFunction・Subの無名関数を定義・呼び出しし、高階関数へ渡す使い方を解説。
-- [[VB.NET] Proxy経由でPOSTリクエストを送信する](./2022-06-08-webrequest-proxy.md) (`How-To | stable | stale_after: 2025-10-30`) — VB.NETのHttpWebRequestとWebProxyでプロキシ経由のPOST送信を行う実装例と、設定順序やlocalhostバイパス回避の注意点を解説。
+- [[VB.NET] Proxy経由でPOSTリクエストを送信する](./2022-06-08-webrequest-proxy.md) (`How-To | stable | stale_after: 2029-12-31`) — VB.NETのHttpWebRequestとWebProxyでプロキシ経由のPOST送信を行う実装例と、設定順序やlocalhostバイパス回避の注意点を解説。
 - [[VB.NET] 文字列を指定のバイト数で切り取る](./2021-03-10-cut-str-byte-length.md) (`How-To | stable | stale_after: 2027-07-22`) — VB.NETのShift_JISエンコーディングで漢字の途中分断を回避しつつ、文字列を指定バイト数以内に切り取る関数の実装を解説。
 - [[ASP.NET] コンパイルとDLL読み込みを高速化する](./2020-08-09-webconfig-compilation.md) (`How-To | stable | stale_after: 2027-07-22`) — ASP.NETのweb.configでoptimizeCompilationsやbatchを設定し、開発時の再コンパイルとDLL読み込みを高速化する方法を解説。
 - [[VB.NET] ImportRowしたときのRowStateの変化](./2020-07-07-datatable-importrow-rowstate.md) (`Concept | stable | stale_after: 2027-07-22`) — VB.NETでDataTableのImportRowを実行した際、コピー元DataRowのRowStateがそのまま引き継がれる仕様を検証例付きで解説。
