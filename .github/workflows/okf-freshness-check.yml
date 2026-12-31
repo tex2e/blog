@@ -7,6 +7,11 @@ on:
       - main
     paths:
       - '_posts/**'
+      - '_includes/**'
+      - '_layouts/**'
+      - '_sass/**'
+      - 'css/**'
+      - '_config.yml'
       - 'index.md'
       - 'log.md'
       - 'scripts/okf.rb'
@@ -14,6 +19,11 @@ on:
   pull_request:
     paths:
       - '_posts/**'
+      - '_includes/**'
+      - '_layouts/**'
+      - '_sass/**'
+      - 'css/**'
+      - '_config.yml'
       - 'index.md'
       - 'log.md'
       - 'scripts/okf.rb'
@@ -35,7 +45,19 @@ jobs:
         with:
           ruby-version: '3.3'
       - name: Validate OKF v0.2 metadata and index.md sync
-        run: ruby scripts/okf.rb validate
+        run: ruby scripts/okf.rb validate --strict
+
+  jekyll-build:
+    if: github.event_name == 'push' || github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+          bundler-cache: true
+      - name: Build Jekyll site
+        run: bundle exec jekyll build --future
 
   freshness-report:
     needs: validate
