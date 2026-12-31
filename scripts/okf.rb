@@ -106,13 +106,14 @@ module OKF
 
     posts.each do |abs_path|
       rel_path = abs_path.sub("#{ROOT}/", "")
-      data, fm_str, _body, parse_err = parse_frontmatter(abs_path)
+      data, fm_str, body, parse_err = parse_frontmatter(abs_path)
       if parse_err
         errors << { file: rel_path, message: parse_err }
         next
       end
 
       validate_post_frontmatter(rel_path, data, fm_str, strict, errors, warnings)
+      validate_post_body(rel_path, data, body, errors, warnings)
     end
 
     if json_out
@@ -201,8 +202,12 @@ module OKF
       strict ? errors << { file: rel_path, message: msg } : warnings << { file: rel_path, message: msg }
     end
 
-    if data["title"].to_s.strip.empty?
+    title = data["title"].to_s
+    if title.strip.empty?
       errors << { file: rel_path, message: "Missing title" }
+    elsif title.match?(/<[a-zA-Z\/][^>]*>/)
+      msg = "title contains raw HTML tags"
+      strict ? errors << { file: rel_path, message: msg } : warnings << { file: rel_path, message: msg }
     end
 
     desc = data["description"]
@@ -259,6 +264,48 @@ module OKF
         end
       else
         errors << { file: rel_path, message: "sources must be a list" }
+      end
+    end
+  end
+
+  def strip_fenced_code_and_comments(body)
+    lines = []
+    in_fence = false
+    fence_char = nil
+    fence_len = 0
+
+    body.each_line do |line|
+      if in_fence
+        if line.match?(/^[ ]{0,3}#{Regexp.escape(fence_char)}{#{fence_len},}\s*$/)
+          in_fence = false
+          fence_char = nil
+          fence_len = 0
+        end
+        next
+      end
+
+      if (m = line.match(/^[ ]{0,3}(`{3,}|~{3,})/))
+        in_fence = true
+        fence_char = m[1][0]
+        fence_len = m[1].length
+        next
+      end
+
+      lines << line
+    end
+
+    lines.join.gsub(/<!--.*?-->/m, "")
+  end
+
+  def validate_post_body(rel_path, data, body, errors, warnings)
+    cleaned = strip_fenced_code_and_comments(body.to_s)
+    matches = cleaned.scan(/\]\((https?:\/\/(?:localhost|127\.0\.0\.1):4000[^)]*)\)/).flatten.uniq
+    matches.each do |url|
+      msg = "body contains localhost preview link: #{url}"
+      if data["status"] == "stable"
+        errors << { file: rel_path, message: msg }
+      else
+        warnings << { file: rel_path, message: msg }
       end
     end
   end
