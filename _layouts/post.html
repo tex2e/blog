@@ -10,10 +10,21 @@ layout: default
         <time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: "%b %-d, %Y" }}</time>
         on
         <a href="{{ site.baseurl }}/#{{ page.category | uri_escape | downcase | slugify }}">{{ page.category }}</a>
+        {%- if page.verified and page.verified.size > 0 %}
+        {%- assign last_verified = page.verified | last %}
+        {%- if last_verified.at %}
+        <span class="post-verified"> · Verified <time datetime="{{ last_verified.at | date_to_xmlschema }}" itemprop="dateModified">{{ last_verified.at | date: "%b %-d, %Y" }}</time></span>
+        {%- endif %}
+        {%- endif %}
       </section>
     </header>
 
     <section class="post-content short-diver" itemprop="articleBody">
+      {%- if page.status == "deprecated" %}
+      <div class="post-deprecated-notice" role="note">
+        <strong>注意（非推奨・旧環境向け）:</strong> この記事はサポート終了（EOL）または非推奨となった技術・環境を対象としており、参考記録として残しています。最新の環境では後継手段をご利用ください。
+      </div>
+      {%- endif %}
       {{content}}
     </section>
 
