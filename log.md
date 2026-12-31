@@ -3,6 +3,10 @@
 このファイルは [Open Knowledge Format (OKF v0.2)](./index.md) に基づくブログ記事およびメタ情報の変更履歴（逆時系列）です。
 記事の新規作成・更新・鮮度検証・非推奨化を行った際は、`ruby scripts/okf.rb log` または手動追記で記録してください。
 
+## 2026-12-28
+- **Update**: [_posts/git/2016-09-23-git-command.md](./_posts/git/2016-09-23-git-command.md) — 目的別早見表とswitch・restore・revertの例を追加し、resetの比較とreflogからの復旧手順を修正 (`codex/gpt-6`)
+- **Update**: [_posts/git/2016-05-21-check-if-inside-git-repo.md](./_posts/git/2016-05-21-check-if-inside-git-repo.md) — 作業ツリー判定を標準出力の比較に修正し、.git・ベアリポジトリでの挙動と速度の実測を追加 (`codex/gpt-6`)
+
 ## 2026-12-26
 - **Creation**: [_posts/misc/2026-12-26-looking-back-2026.md](./_posts/misc/2026-12-26-looking-back-2026.md) — 2026年の仕事（次期プロダクト開発の学びと暗号分野への転職決定）・プライベート（連載「暗号のひみつ」・Mac mini M6購入・AI活用）を振り返る記事を追加 (`antigravity/gemini`)
 - **Update**: [_posts/crypto/hsm-book/2026-12-23-5-aws-cloudhsm.md](./_posts/crypto/hsm-book/2026-12-23-5-aws-cloudhsm.md) — LunaのCU権限と比較表のYubiHSM 2の保管上限を訂正 (`codex/gpt-6`)

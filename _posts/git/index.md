@@ -13,5 +13,5 @@ Parent: [All Categories](../index.md)
 - [Gitの履歴内のコミットしたユーザ名を全て変更する](./2019-06-22-rewrite-author.md) (`How-To | stable | stale_after: 2022-06-23`) — git filter-branchの--env-filterを使い、過去すべてのコミットに含まれるAuthorとCommitterのユーザ名を一括変更する方法。
 - [Gitの履歴からファイルを完全に削除する](./2019-06-10-filter-branch.md) (`How-To | stable | stale_after: 2022-06-10`) — git filter-branchの--index-filterとgit rmを使い、指定したファイルを過去の全コミット履歴から完全に削除する方法。
 - [GitサーバとGitWebをCentOS 7で構築する](./2017-12-29-git-server-and-gitweb-on-centos7.md) (`How-To | stable | stale_after: 2022-03-06`) — CentOS 7上にベアリポジトリを用いたGitサーバとGitWebを構築し、post-updateフックでWebサイトを自動更新する手順。
-- [Gitの使い方（コマンド）](./2016-09-23-git-command.md) (`Reference | stable | stale_after: 2019-12-05`) — Gitの基本的な作業フローに沿ってinit、clone、commit、push、branch、mergeなど主要コマンドの書式と例を整理。
-- [Gitレポジトリの中にいるか確認する方法](./2016-05-21-check-if-inside-git-repo.md) (`How-To | stable | stale_after: 2019-12-05`) — シェルスクリプトやコマンドラインで現在位置がGitリポジトリ内かをgit rev-parseで判定する方法と関数化例を解説。
+- [Gitの使い方（コマンド）](./2016-09-23-git-command.md) (`Reference | stable | stale_after: 2029-12-28`) — Gitの基本コマンドを目的別に整理し、switchとrestoreの使い方、resetの3モードとrevertの違い、reflogからコミットを救出する手順を紹介します。
+- [Gitレポジトリの中にいるか確認する方法](./2016-05-21-check-if-inside-git-repo.md) (`How-To | stable | stale_after: 2029-12-28`) — シェルでGitの作業ツリー内かを判定する方法と、.gitやベアリポジトリで終了コードだけを見ると誤判定する理由を実測例で解説します。

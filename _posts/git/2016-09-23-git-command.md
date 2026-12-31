@@ -2,13 +2,32 @@
 layout:        post
 title:         "Gitの使い方（コマンド）"
 type:          Reference
-description:   "Gitの基本的な作業フローに沿ってinit、clone、commit、push、branch、mergeなど主要コマンドの書式と例を整理。"
+description:   "Gitの基本コマンドを目的別に整理し、switchとrestoreの使い方、resetの3モードとrevertの違い、reflogからコミットを救出する手順を紹介します。"
 tags:          [git, cli, version-control]
 status:        stable
-stale_after:   2019-12-05T00:00:00Z
+stale_after:   2029-12-28T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2016-12-05T14:01:50Z
+verified:
+  - by: codex/gpt-6
+    at: 2026-12-28T10:06:25Z
+sources:
+  - id: git-switch
+    resource: https://git-scm.com/docs/git-switch
+    title: "Git - git-switch Documentation"
+  - id: git-restore
+    resource: https://git-scm.com/docs/git-restore
+    title: "Git - git-restore Documentation"
+  - id: git-reset
+    resource: https://git-scm.com/docs/git-reset
+    title: "Git - git-reset Documentation"
+  - id: git-revert
+    resource: https://git-scm.com/docs/git-revert
+    title: "Git - git-revert Documentation"
+  - id: git-reflog
+    resource: https://git-scm.com/docs/git-reflog
+    title: "Git - git-reflog Documentation"
 date:          2016-09-23
 category:      Git
 author:        tex2e
@@ -18,7 +37,23 @@ comments:      false
 published:     true
 ---
 
-ここではGitの基本的な部分の説明しかしませんので、あしからず
+Git で「元に戻す」といっても、`git add` を取り消す場合と、すでに共有したコミットを取り消す場合では、使うコマンドが違います。
+まず、よく使う操作を目的別にまとめました。各コマンドの書式と実行例は目次の下にあります。
+
+## 目的別早見表
+
+| やりたいこと | コマンド |
+|---|---|
+| 変更したファイルを確認する | [`git status`](#status) |
+| ステージしていない変更を見る | [`git diff`](#diff) |
+| 次のコミットに入る変更を見る | [`git diff --cached`](#diff) |
+| ブランチを作って切り替える | [`git switch -c topic`](#switch) |
+| ファイルの編集内容を残して add を取り消す | [`git restore --staged -- test.txt`](#restore) |
+| 直前の未共有コミットを取り消し、ステージしたままにする | [`git reset --soft HEAD~1`](#reset) |
+| 共有済みの通常のコミットを打ち消す | [`git revert <commit>`](#revert) |
+| 誤って reset する前のコミットを探す | [`git reflog`](#reflog) |
+
+2026年12月28日に macOS 27.2、Git 2.54.0（Apple Git-157）で、switch、restore、reset、revert と reflog を使った復旧を確認しました。
 
 目次
 -------------
@@ -36,8 +71,11 @@ published:     true
     - [リモートに変更を送る (push)](#push)
     - [リモートの変更を取得してマージする (pull)](#pull)
     - [リモートの変更を取得する (fetch)](#fetch)
+    - [ファイルの変更やステージを取り消す (restore)](#restore)
     - [コミットのリセット (reset)](#reset)
+    - [共有済みの変更を打ち消す (revert)](#revert)
   - ブランチ操作
+    - [ブランチを切り替える (switch)](#switch)
     - [ブランチを操作する (branch)](#branch)
     - [作業ブランチを切り替える (checkout)](#checkout)
     - [他のブランチの変更内容をマージする (merge)](#merge)
@@ -439,46 +477,77 @@ $ git diff HEAD..FETCH_HEAD   # 現在のブランチのHEADから、フェッ�
 $ git merge FETCH_HEAD        # 確認後、現在のブランチにマージする
 ~~~
 
+<a name="restore"></a>
+
+#### ファイルの変更やステージを取り消す (restore)
+
+`test.txt` を編集して `git add` したあと、さらに同じファイルを編集したとします。
+このとき、次のコミットに入る内容（インデックス）と、手元のファイル（作業ツリー）の内容は異なります。
+
+~~~bash
+$ git diff --cached -- test.txt  # HEAD とインデックスの差分
+$ git diff -- test.txt           # インデックスと作業ツリーの差分
+~~~
+
+ここで、どちらの変更を取り消したいかによってコマンドを選びます。
+
+| 目的 | コマンド | 結果 |
+|---|---|---|
+| add だけ取り消す | `git restore --staged -- test.txt` | インデックスを HEAD に戻し、手元の編集はすべて残す |
+| add 後の編集だけ捨てる | `git restore -- test.txt` | 手元のファイルをインデックスの内容に戻す |
+
+**この2つを続けて実行すると、追跡中のファイルでは add 前の編集も失われます。**
+後者を実行する前に `git diff -- test.txt` で捨てる内容を確認してください。
+
 <a name="reset"></a>
 
 #### コミットのリセット (reset)
 
-ブランチの様子
+まだ他の人と共有していないコミットをやり直すときに使います。
+例えば、ブランチの先端が C のときに `git reset HEAD~1` を実行すると、先端は親の B に移ります。
 
 ~~~
-                     reset
-A---B---C---D          =>     A---B---C
-            ∧                         ∧
-          * master                  * master
+A---B---C  (実行前の HEAD)
+    ↑
+    実行後の HEAD
 ~~~
 
-書式
+では、C で編集したファイルはどうなるでしょうか。
+B で `test.txt` に「B」と書き、C で「C」に書き換えてコミットしました。
+未コミットの変更がない状態から、それぞれのコマンドを別々に試した結果です。
 
-`git reset [--mixed | --hard | --soft] <commit>`
+| コマンド | HEAD の内容 | インデックス | 作業ツリー |
+|---|---|---|---|
+| `git reset --soft HEAD~1` | B | C | C |
+| `git reset --mixed HEAD~1` | B | B | C |
+| `git reset --hard HEAD~1` | B | B | B |
 
-説明
+- `--soft` では変更がステージ済みなので、そのままコミットし直せます。
+- `--mixed` では変更がステージされていないので、`git add` からやり直せます。オプションを省略した場合もこの動作です。
+- `--hard` では追跡中のファイルも指定したコミットの内容に戻ります。
 
-- --mixed : インデックスの登録を取り消す。引数がファイル名の場合はこのモードになる
-- --hard : 作業ディレクトリもインデックスも破棄して、指定したコミットまで戻す
-- --soft : コミットだけを取り消す。作業ディレクトリとインデックスはそのまま
-- commit : commit番号（7桁の英数字）または、HEADからの相対参照
+**`--hard` は未コミットの変更も破棄します。** 書き戻すファイルと同じ場所にある未追跡ファイルも上書きされることがあります。
+必要な変更は先にコミットするか、別の場所に退避してください。
+
+なお、`git reset -- test.txt` のようにパスを指定した場合はブランチの先端は移動しません。
+`git restore --staged -- test.txt` と同様に、このファイルのステージだけを取り消します。
+
+<a name="revert"></a>
+
+#### 共有済みの変更を打ち消す (revert)
+
+すでに他の人が取り込んだコミットを取り消す場合は、元の履歴を残したまま、変更を打ち消すコミットを追加します。
+例えば、直前の通常のコミット C を取り消すには、作業ツリーとインデックスに未コミットの変更がないことを確認して、次のように実行します。
 
 ~~~bash
-$ # ファイルをインデックスから外す
-$ git reset test.txt
-$ # または
-$ git reset --mixed test.txt
-
-$ # 直近から1つのコミットを取り消す
-$ git reset HEAD^
-$ # または
-$ git reset --soft HEAD^
-
-$ # 2つ前のコミットまで、作業を巻き戻す
-$ git reset --hard HEAD~2
+$ git status
+$ git revert HEAD
 ~~~
 
-
+エディタでコミットメッセージを保存して終了すると、履歴は `A → B → C → D` となります。
+D が C の変更を打ち消すので、この例では D のファイルの内容は B と同じです。
+過去のコミットを指定する場合は `HEAD` の代わりに `git log --oneline` で調べたコミット ID を使います。
+競合して取り消し操作を中止したいときは `git revert --abort` を使います。
 
 -----
 
@@ -601,6 +670,20 @@ $ git branch
   new-branch
   set-start-branch
 ~~~
+
+<a name="switch"></a>
+
+#### ブランチを切り替える (switch)
+
+~~~bash
+$ git switch -c topic  # 現在のコミットから topic を作って切り替える
+$ git switch -         # 直前のブランチに戻る
+$ git switch topic     # 既存の topic に切り替える
+~~~
+
+`checkout` はブランチの切り替えにもファイルの復元にも使えます。
+用途ごとに覚えるなら、ブランチには `switch`、ファイルには [restore](#restore) を使うと分かりやすいです。
+切り替え先の内容で手元の変更が上書きされる場合、切り替えは中断されます。必要な変更をコミットするか、退避してから切り替えます。
 
 <a name="checkout"></a>
 
@@ -1012,30 +1095,29 @@ $ git show -3
 
 #### リポジトリの操作履歴の確認 (reflog)
 
-`git reflog`
-
-説明
-
-リポジトリの操作履歴の確認
+誤って `git reset --hard HEAD~1` を実行し、直前のコミットが `git log` から消えたとします。
+手元の HEAD がどのコミットを指していたかは、`git reflog` で確認できます。
 
 ~~~bash
-$ # コミットログを確認
-$ git log --oneline
-41963e2 third commit
-63fc109 second commit
-a178120 first commit
-$ # 2つ前のコミットまで戻す
-$ git reset HEAD~2
-$ # 操作履歴の確認
-$ git reflog
-f287e54 HEAD@{1}: reset: moving to HEAD~2
-41963e2 HEAD@{2}: commit: third commit
-63fc109 HEAD@{3}: commit: second commit
-a178120 HEAD@{4}: commit: first commit
-...
-$ # 先ほどのresetを取り消す
-$ git reset HEAD@{2}
+$ git reflog -2
+b0daf08 HEAD@{0}: reset: moving to HEAD~1
+ebef916 HEAD@{1}: checkout: moving from mixed to hard
 ~~~
+
+この例では、テスト用のブランチ `hard` に切り替えたあとで reset しました。
+先頭の `b0daf08` は reset **後** の位置です。その1行下の `ebef916` が探しているコミットです。
+ほかの操作を挟むと番号がずれるので、自分の出力で該当する reset の直前の行を探してください。
+
+~~~bash
+$ git show ebef916          # 変更内容を確認
+$ git branch rescue ebef916 # 見つけたコミットにブランチ名を付ける
+$ git log -1 --oneline rescue
+~~~
+
+これで現在のブランチや手元のファイルを変更せずに、元のコミットを確保できました。
+作業ツリーの状態を確認してから `git switch rescue` で切り替えられます。
+
+reflog の記録には保存期限があります。また、コミットしていなかった編集内容は、この方法では復元できません。
 
 <a name="help"></a>
 
@@ -1053,3 +1135,11 @@ $ git help checkout
 ~~~
 
 -----
+
+### 参考資料
+
+- [git switch](https://git-scm.com/docs/git-switch)
+- [git restore](https://git-scm.com/docs/git-restore)
+- [git reset](https://git-scm.com/docs/git-reset)
+- [git revert](https://git-scm.com/docs/git-revert)
+- [git reflog](https://git-scm.com/docs/git-reflog)
