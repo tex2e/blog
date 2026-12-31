@@ -5,7 +5,7 @@ Parent: [All Categories](../index.md)
 ## Articles (13)
 
 - [Xmodmapでキーボードのマッピング](./2021-07-05-xmodmap.md) (`How-To | stable | stale_after: 2025-03-13`) — Linuxでxevによりキーコードを調べxmodmapの設定ファイル.Xmodmapを作成して起動時にキー割り当てを適用する手順。
-- [Xmodmap実行時にunable to open display<br>がでたときの解決方法](./2021-04-05-xmodmap-err.md) (`Troubleshooting | stable | stale_after: 2025-03-13`) — Kali LinuxやWSL環境でxmodmap実行時にunable to open displayエラーが出る問題を環境変数LIBGL_ALWAYS_INDIRECT=1で解決する方法。
+- [Xmodmap実行時にunable to open displayがでたときの解決方法](./2021-04-05-xmodmap-err.md) (`Troubleshooting | stable | stale_after: 2025-03-13`) — Kali LinuxやWSL環境でxmodmap実行時にunable to open displayエラーが出る問題を環境変数LIBGL_ALWAYS_INDIRECT=1で解決する方法。
 - [Kali Linuxでキーボード配列を日本語にする](./2021-04-04-keyboard-layout-jp.md) (`Troubleshooting | stable | stale_after: 2025-03-13`) — Kali LinuxでGUI設定を日本語にしても記号が英字配列のままになる事象をlocalectlや関連パッケージ設定で解決する方法。
 - [AHKプログラミングでつまづきやすい点](./2020-09-12-ahk-tips.md) (`Concept | stable | stale_after: 2025-03-13`) — AutoHotkeyスクリプト作成時に躓きやすい2種類の代入演算子、If文の括弧有無による挙動差、%演算子の評価仕様を解説。
 - [AutoHotkeyで通知領域のカレンダーを表示する](./2020-08-29-ahk-hot-corner-trayclock.md) (`How-To | stable | stale_after: 2025-03-13`) — Windows 10でマウスを画面右下に移動した際に通知領域の時計(TrayClockWClass1)をクリックしてカレンダーを開くAHK設定。

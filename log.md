@@ -4,6 +4,10 @@
 記事の新規作成・更新・鮮度検証・非推奨化を行った際は、`ruby scripts/okf.rb log` または手動追記で記録してください。
 
 ## 2026-12-31
+- **Update**: [_posts/git/2016-05-21-check-if-inside-git-repo.md](./_posts/git/2016-05-21-check-if-inside-git-repo.md) — タイトル表記を「レポジトリ」から「リポジトリ」に統一 (`antigravity/gemini`)
+- **Update**: [_posts/keyboard/2021-04-05-xmodmap-err.md](./_posts/keyboard/2021-04-05-xmodmap-err.md) — タイトル内のHTML改行タグ（<br>）を削除 (`antigravity/gemini`)
+- **Update**: [_posts/selinux/2021-10-20-selinux-and-php-backdoor.md](./_posts/selinux/2021-10-20-selinux-and-php-backdoor.md) — タイトル内のHTML改行タグ（<br>）を削除 (`antigravity/gemini`)
+- **Update**: [_posts/shell/2023-04-09-remove-utf8-bom.md](./_posts/shell/2023-04-09-remove-utf8-bom.md) — タイトル・本文・ファイル名のDOM誤記をBOMに修正（旧URLのredirect_fromを追加）、GNU sed前提とmacOS向け注記を追記 (`antigravity/gemini`)
 - **Update**: [_posts/selinux/2021-11-19-selinux-cis-benchmark.md](./_posts/selinux/2021-11-19-selinux-cis-benchmark.md) — ローカルプレビュー用URL（localhost:4000）を相対リンクに修正 (`antigravity/gemini`)
 - **Update**: [_posts/protocol/2021-10-10-quic-handshake-packet-decrypt.md](./_posts/protocol/2021-10-10-quic-handshake-packet-decrypt.md) — ローカルプレビュー用URL（localhost:4000）を相対リンクに修正 (`antigravity/gemini`)
 - **Update**: [_posts/java/2022-01-23-tomcat-security-manager.md](./_posts/java/2022-01-23-tomcat-security-manager.md) — ローカルプレビュー用URL（localhost:4000）を相対リンクに修正 (`antigravity/gemini`)

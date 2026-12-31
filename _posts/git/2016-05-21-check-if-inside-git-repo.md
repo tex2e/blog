@@ -1,6 +1,6 @@
 ---
 layout:        post
-title:         "Gitレポジトリの中にいるか確認する方法"
+title:         "Gitリポジトリの中にいるか確認する方法"
 type:          How-To
 description:   "シェルでGitの作業ツリー内かを判定する方法と、.gitやベアリポジトリで終了コードだけを見ると誤判定する理由を実測例で解説します。"
 tags:          [git, shell, cli]

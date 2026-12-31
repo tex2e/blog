@@ -1,6 +1,6 @@
 ---
 layout:        post
-title:         "Xmodmap実行時にunable to open display<br>がでたときの解決方法"
+title:         "Xmodmap実行時にunable to open displayがでたときの解決方法"
 titlemenu:     "Xmodmap実行時にunable to open displayがでたときの解決方法"
 type:          Troubleshooting
 description:   "Kali LinuxやWSL環境でxmodmap実行時にunable to open displayエラーが出る問題を環境変数LIBGL_ALWAYS_INDIRECT=1で解決する方法。"

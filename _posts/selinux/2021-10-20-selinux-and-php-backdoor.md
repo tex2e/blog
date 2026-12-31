@@ -1,6 +1,6 @@
 ---
 layout:        post
-title:         "SELinuxによるPHPバックドア(WebShell)の<br>OSコマンド実行拒否と例外ルール作成"
+title:         "SELinuxによるPHPバックドア(WebShell)のOSコマンド実行拒否と例外ルール作成"
 type:          How-To
 description:   "SELinux環境下でPHP製WebShellによるcurl実行が拒否される挙動を検証し、audit2allowやブール値で例外ルールを作成する手順を解説します。"
 tags:          [selinux, linux, httpd, audit2allow, webshell]

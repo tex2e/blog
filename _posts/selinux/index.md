@@ -47,5 +47,5 @@ Parent: [All Categories](../index.md)
 - [永続的にSELinuxコンテキストを変更する (semanage fcontext)](./2021-10-23-semanage-fcontext.md) (`How-To | stable | stale_after: 2025-10-23`) — semanage fcontextコマンドでファイルやディレクトリのSELinuxコンテキストルールを永続的に追加・削除し、restoreconで反映する手順を解説します。
 - [一時的にSELinuxコンテキストを変更する (chcon)](./2021-10-22-selinux-chcon.md) (`How-To | stable | stale_after: 2025-10-23`) — chconコマンドを用いてファイルやディレクトリのSELinuxコンテキストを一時的に変更する方法と、restoreconによる復元方法を解説します。
 - [ApacheとNginxプロセスのSELinuxコンテキスト](./2021-10-21-selinux-httpd_t-apache-nginx.md) (`Concept | stable | stale_after: 2025-10-23`) — ApacheとNginxはどちらもSELinux上で同じhttpd_tドメインで動作し、http_port_tや関連ブール値が共通適用されることをps -eZで確認します。
-- [SELinuxによるPHPバックドア(WebShell)の<br>OSコマンド実行拒否と例外ルール作成](./2021-10-20-selinux-and-php-backdoor.md) (`How-To | stable | stale_after: 2025-10-23`) — SELinux環境下でPHP製WebShellによるcurl実行が拒否される挙動を検証し、audit2allowやブール値で例外ルールを作成する手順を解説します。
+- [SELinuxによるPHPバックドア(WebShell)のOSコマンド実行拒否と例外ルール作成](./2021-10-20-selinux-and-php-backdoor.md) (`How-To | stable | stale_after: 2025-10-23`) — SELinux環境下でPHP製WebShellによるcurl実行が拒否される挙動を検証し、audit2allowやブール値で例外ルールを作成する手順を解説します。
 - [SELinuxを有効化する](./2021-10-19-enable-selinux.md) (`How-To | stable | stale_after: 2025-10-23`) — ブートローダーのgrub設定確認から/etc/selinux/configの編集、setenforceによるSELinuxの有効化手順を解説します。
