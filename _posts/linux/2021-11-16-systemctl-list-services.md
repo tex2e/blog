@@ -5,10 +5,13 @@ type:          How-To
 description:   "systemctl list-unit-filesとgrepを組み合わせて、起動時に有効化または無効化されているサービス一覧を表示する方法を説明します。"
 tags:          [linux, systemd, systemctl]
 status:        stable
-stale_after:   2026-09-17T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-11-12T23:47:50Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:25:00Z
 sources:
   - id:        ref-1
     resource:  https://amzn.to/3rkScj9

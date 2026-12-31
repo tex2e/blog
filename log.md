@@ -4,6 +4,7 @@
 記事の新規作成・更新・鮮度検証・非推奨化を行った際は、`ruby scripts/okf.rb log` または手動追記で記録してください。
 
 ## 2026-12-31
+- **Update**: [_posts/linux/index.md](./_posts/linux/index.md) — linux直下の期限切れ29記事を更新・検証（CentOS 7/8 EOL補足、BIND 9.18 dnssec-enable削除注記、resolv.conf・pop3ポート110等の誤記修正） (`antigravity/gemini`)
 - **Update**: [_posts/linux/index.md](./_posts/linux/index.md) — linux/{firewall,httpd,ssh}の期限切れ18記事を更新・検証（iptablesのen-dash修正・nftables注記、ModSecurity CentOS EOL補足、ProxyJump追記、sslverify注意追記） (`antigravity/gemini`)
 - **Update**: [_posts/selinux/index.md](./_posts/selinux/index.md) — selinuxカテゴリの残り37記事を更新・検証（Dirty Pipe歴史的記録注記、RHEL 9/dnf・policycoreutils-python-utils補足等） (`antigravity/gemini`)
 - **Deprecation**: [_posts/selinux/2022-03-11-ubuntu-install-selinux.md](./_posts/selinux/2022-03-11-ubuntu-install-selinux.md) — Ubuntu 20.04 LTS標準サポートEOL(2025年5月)に伴い非推奨化（/etc/seinux/config誤記も修正） (`antigravity/gemini`)

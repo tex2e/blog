@@ -5,10 +5,13 @@ type:          How-To
 description:   "DNS増幅攻撃対策としてBINDのnamed.confでrecursion noを設定し、再帰問い合わせを無効化する手順と動作の違いを解説します。"
 tags:          [linux, bind, dns, security]
 status:        stable
-stale_after:   2025-03-13T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-10-28T14:45:43Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:25:00Z
 date:          2021-11-06
 category:      Linux
 cover:         /assets/cover14.jpg
@@ -28,7 +31,7 @@ DNSキャッシュサーバとしてBINDを運用する場合は、再帰問い�
 ここでは、再帰問い合わせが有効のときと、無効のときの動作の違いを比較します。
 
 ### 再帰問い合わせが有効のとき
-まず、BINDをインストールします。
+まず、BINDをインストールします（RHEL 8/9・Rocky Linux・AlmaLinux では `dnf install bind bind-utils` を使用します）。
 ```bash
 ~]# yum install bind bind-utils
 ```
@@ -105,7 +108,7 @@ example.local.          86400   IN      NS      server01.example.local.
 ;; ANSWER SECTION:
 example.com.            82406   IN      A       93.184.216.34
 ```
-example.com のIPアドレスは 93.184.216.34 であることがわかり、recurseve yes; だと再帰問い合わせが可能であることが確認できました。
+example.com のIPアドレスは 93.184.216.34 であることがわかり、`recursion yes;` だと再帰問い合わせが可能であることが確認できました。
 
 ### 再帰問い合わせが無効のとき
 
@@ -138,7 +141,7 @@ server01.example.local. 86400   IN      A       192.168.56.101
 ;; AUTHORITY SECTION:
 example.local.          86400   IN      NS      server01.example.local.
 ```
-一方、自身のゾーンに対して問い合わせしても、再帰問い合わせが発生しないため、正引きできません。
+一方、自身のゾーン以外に対して問い合わせしても、再帰問い合わせが発生しないため、正引きできません。
 出力結果に status: REFUSED とあり、問い合わせが拒否されたことが確認できます。
 ```bash
 ~]# dig @192.168.56.102 example.com
@@ -155,7 +158,7 @@ example.local.          86400   IN      NS      server01.example.local.
 ;example.com.                   IN      A
 ```
 
-DNSキャッシュサーバとしてBINDを運用する場合は、recursion no; に設定して、再帰問い合わせを無効しましょう。
+DNSキャッシュサーバとしてBINDを運用する場合は、recursion no; に設定して、再帰問い合わせを無効化しましょう。
 
 以上です。
 

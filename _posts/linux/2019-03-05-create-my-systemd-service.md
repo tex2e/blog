@@ -5,10 +5,13 @@ type:          How-To
 description:   "CentOSでUnit・Service・Installセクションの構造を解説しつつ自作サービス用のsystemdユニットファイルを作成し起動する手順。"
 tags:          [linux, systemd, centos]
 status:        stable
-stale_after:   2026-09-17T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2019-03-05T08:05:14Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:25:00Z
 sources:
   - id:        ref-1
     resource:  https://amzn.to/3rkScj9

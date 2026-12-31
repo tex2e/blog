@@ -5,10 +5,13 @@ type:          How-To
 description:   "Ubuntu 22.04のNetplan設定YAMLを編集し、固定IPアドレス・DNSサーバ・デフォルトゲートウェイを設定して適用する手順を解説します。"
 tags:          [linux, ubuntu, netplan, networking]
 status:        stable
-stale_after:   2026-05-01T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2023-05-01T14:28:39Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:25:00Z
 date:          2023-05-01
 category:      Linux
 cover:         /assets/cover14.jpg
@@ -22,7 +25,7 @@ photoswipe:    false
 ---
 
 Netplan とは Linux のネットワーク設定を YAML ファイルで定義する仕組みです。
-Ubuntu 18.04 以降で採用された Netplan を使う場合、/etc/network/interfaces や /etc/resolve.conf を直接書き換えるのは禁止されています。
+Ubuntu 18.04 以降で採用された Netplan を使う場合、`/etc/network/interfaces` や `/etc/resolv.conf` を直接書き換えるのは禁止されています。
 
 Netplan を使うことで、静的IPや接続先のDNSの一覧、デフォルトゲートウェイの設定を行うことができます。
 設定ファイルは /etc/netplan/ の中に格納されています。
@@ -55,6 +58,8 @@ network:
 ```bash
 sudo netplan apply
 ```
+
+> **補足（Ubuntu 22.04 / 24.04）**: 設定ファイルのパーミッションが広すぎる場合に警告が出るため、`sudo chmod 600 /etc/netplan/*.yaml` の設定を推奨します。また、適用前に `sudo netplan try` を使うと、疎通確認できない場合に自動でロールバックされるため安全です。
 
 自分自身の静的IPは `ip a` コマンドで確認できます。また、デフォルトゲートウェイは `ip route` コマンドの default 行で確認できます。
 DNSは `curl google.com` で名前解決できるかで確認できます。上手くできない場合は、`dig @DNSサーバのIP google.com` でDNSサーバが生きているかを確認してください。

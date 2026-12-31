@@ -6,10 +6,13 @@ type:          How-To
 description:   "Red Hat系Linuxでyumのdownloadonlyプラグインを用いてRPMパッケージを取得しrpmコマンドで導入・更新・確認・削除する方法。"
 tags:          [linux, rpm, yum, centos]
 status:        stable
-stale_after:   2025-01-12T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2019-03-07T00:40:43Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:25:00Z
 date:          2019-03-07
 category:      Linux
 author:        tex2e
@@ -18,6 +21,8 @@ redirect_from: /shell/rpm-tutorial
 comments:      true
 published:     true
 ---
+
+> **補足（CentOS 7 EOL / dnf）**: CentOS 7 は 2024年6月に EOL を迎えました。RHEL 8/9・Rocky Linux・AlmaLinux 環境では `yum` の代わりに `dnf download <package>`（`dnf-plugins-core` パッケージ）または `dnf install --downloadonly --downloaddir=./ <package>` を使用します。
 
 Red Hat系では rpm（Red hat Package Manager）を使うことによってパッケージをインストールすることができます。
 基本的には yum を使う方が、依存関係のパッケージも一緒にインストールしてくれるので、yum 一択という人もいますが、プロダクトとして提供するときはバージョンを固定しておきたい場合もあります。

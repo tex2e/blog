@@ -5,10 +5,13 @@ type:          How-To
 description:   "systemdのtmp.mountユニット設定にnoexecオプションを追加し、/tmpディレクトリ配下でのファイル実行を禁止する手順を解説します。"
 tags:          [linux, systemd, noexec, hardening]
 status:        stable
-stale_after:   2025-03-13T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-11-12T23:48:07Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:25:00Z
 sources:
   - id:        ref-1
     resource:  "https://downloads.cisecurity.org/#/"

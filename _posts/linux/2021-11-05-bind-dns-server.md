@@ -5,10 +5,13 @@ type:          How-To
 description:   "CentOSでBINDを用いたDNSサーバを構築し、正引き・逆引きゾーンの設定とdigやnslookupでの動作確認を行う手順を解説します。"
 tags:          [linux, centos, bind, dns]
 status:        stable
-stale_after:   2025-03-13T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-10-28T14:45:33Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:25:00Z
 date:          2021-11-05
 category:      Linux
 cover:         /assets/cover14.jpg
@@ -28,6 +31,7 @@ CentOSでBINDでDNSサーバを立てて、正引きと逆引きと設定と、d
 ~]# yum install bind
 ~]# systemctl start named
 ```
+> **補足（BIND 9.18 以降 / RHEL 8・9）**: RHEL 8/9・Rocky Linux・AlmaLinux では `dnf install bind` を使用します。また、**BIND 9.18 以降**では `dnssec-enable` オプションが完全に削除されました（DNSSEC 応答は常時有効）。BIND 9.18 以降で起動エラーになる場合は `named.conf` から `dnssec-enable yes;` を削除し、検証の有効・無効は `dnssec-validation` で制御してください。
 次に設定ファイルを修正して、待ち受けIPアドレス (listen-on) と問い合わせ可能IPアドレス (allow-query) を設定します。
 また、ここではテストで example.local というゾーンを定義します。
 

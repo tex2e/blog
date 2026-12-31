@@ -5,10 +5,13 @@ type:          How-To
 description:   "CentOS 8で仮想ディスク拡張後にfdisk・pvcreate・vgextend・lvextend・xfs_growfsを用いてLVM領域を拡張する手順を解説します。"
 tags:          [linux, centos, lvm, xfs, storage]
 status:        stable
-stale_after:   2025-11-05T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2022-11-05T08:18:39Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:25:00Z
 sources:
   - id:        ref-1
     resource:  https://genchan.net/it/server/13181/
@@ -24,6 +27,8 @@ photoswipe:    false
 # sitemap: false
 # feed:    false
 ---
+
+> **補足（CentOS 8 EOL）**: CentOS Linux 8 は 2021年12月に EOL を迎えましたが、本記事の `fdisk` / `pvcreate` / `vgextend` / `lvextend` / `xfs_growfs` 手順は Rocky Linux / AlmaLinux / RHEL 8・9 でも同様に利用できます（出力中のボリュームグループ `rl` は Rocky Linux のデフォルト名です）。
 
 CentOS8でのハードディスク(HDD)拡張は以下の手順で行います。
 

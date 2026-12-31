@@ -6,10 +6,13 @@ type:          How-To
 description:   "CentOS環境にPostfixとDovecotをインストールしてMaildir形式を用いたSMTPおよびPOP3メールサーバを構築・疎通確認する手順。"
 tags:          [linux, postfix, dovecot, mail-server, centos]
 status:        stable
-stale_after:   2024-10-30T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2019-03-09T05:05:36Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:25:00Z
 sources:
   - id:        ref-1
     resource:  https://qiita.com/d-ebi/items/0809dd1aaed763b7eb66
@@ -22,6 +25,8 @@ redirect_from: /shell/centos-install-postfix-dovecot
 comments:      true
 published:     true
 ---
+
+> **補足（CentOS 7 EOL）**: CentOS 7 は 2024年6月に EOL を迎えました。RHEL 8/9・Rocky Linux・AlmaLinux 環境では `yum install postfix dovecot` の代わりに `dnf install postfix dovecot` を使用してください。
 
 CentOS で Postfix と Dovecot を使って smtp と pop3 サーバを構築する方法について説明します。
 
@@ -155,7 +160,7 @@ hello, foobar
 quit
 ```
 
-続いて、pop3 は 100 番を使うので同様にポートフォーワードして、ホスト側から telnet を使って受信します。
+続いて、pop3 は 110 番を使うので同様にポートフォーワードして、ホスト側から telnet を使って受信します。
 pass では test ユーザのパスワードを入力します（平文認証が許可されているので、パスワードは平文になります）。
 
 ```bash

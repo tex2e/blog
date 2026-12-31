@@ -5,10 +5,13 @@ type:          How-To
 description:   "Ubuntuでapt upgradeの代わりにunattended-upgradeを使い、ドライランで確認しつつセキュリティ更新のみを適用する方法を説明します。"
 tags:          [linux, ubuntu, apt, security-update]
 status:        stable
-stale_after:   2025-09-04T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-05-23T13:37:31Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:25:00Z
 sources:
   - id:        ref-1
     resource:  https://askubuntu.com/questions/194/how-can-i-install-just-security-updates-from-the-command-line
@@ -68,6 +71,8 @@ $ sudo unattended-upgrade
 
 $
 ```
+
+> **補足**: 本記事の `unattended-upgrade` の使い方は Ubuntu 22.04 / 24.04 LTS でも同様です（Ubuntu 20.04 LTS は 2025年5月に標準サポート EOL）。
 
 以上です。
 

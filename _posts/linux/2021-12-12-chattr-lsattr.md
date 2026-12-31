@@ -5,10 +5,13 @@ type:          How-To
 description:   "extファイルシステムでchattrコマンドによりファイルやディレクトリへ不変属性を付与・解除し、lsattrで確認する方法を説明します。"
 tags:          [linux, chattr, filesystem, hardening]
 status:        stable
-stale_after:   2026-11-05T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-12-03T11:01:51Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:25:00Z
 sources:
   - id:        ref-1
     resource:  https://qiita.com/riekure/items/6def7f813ebe03dd5850

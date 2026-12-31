@@ -5,10 +5,13 @@ type:          How-To
 description:   "権限昇格の踏み台になり得るSUIDやSGIDビット付きファイルをfindコマンドで検出し、不要なフラグを精査する方法を説明します。"
 tags:          [linux, find, suid, hardening]
 status:        stable
-stale_after:   2025-03-13T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-11-10T14:04:21Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:25:00Z
 date:          2021-11-13
 category:      Linux
 cover:         /assets/cover14.jpg

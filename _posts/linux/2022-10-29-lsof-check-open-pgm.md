@@ -5,10 +5,13 @@ type:          How-To
 description:   "lsofコマンドを使って指定ファイルやディレクトリ・PID・ソケットを開いているプロセスを特定する方法とssとの使い分けを説明します。"
 tags:          [linux, lsof, ss, troubleshooting]
 status:        stable
-stale_after:   2025-10-30T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2022-10-30T04:14:10Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:25:00Z
 sources:
   - id:        ref-1
     resource:  https://atmarkit.itmedia.co.jp/ait/articles/1904/18/news033.html

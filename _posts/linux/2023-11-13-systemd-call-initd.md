@@ -5,10 +5,13 @@ type:          Concept
 description:   "起動時にsystemd-sysv-generatorが/etc/rc?.d配下のinit.dスクリプトをユニットへ変換しsystemctlから制御可能にする仕組みを解説します。"
 tags:          [linux, systemd, initd]
 status:        stable
-stale_after:   2026-11-12T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2023-11-12T01:23:11Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:25:00Z
 sources:
   - id:        ref-1
     resource:  https://unix.stackexchange.com/questions/233468/how-does-systemd-use-etc-init-d-scripts

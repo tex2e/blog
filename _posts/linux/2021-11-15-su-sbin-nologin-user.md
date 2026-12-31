@@ -6,10 +6,13 @@ type:          How-To
 description:   "ログインシェルが/sbin/nologinに設定されたユーザに対し、suコマンドの--shell=/bin/bashオプションでログインする方法を説明します。"
 tags:          [linux, su, nologin, user-management]
 status:        stable
-stale_after:   2025-07-16T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-11-11T14:44:49Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:25:00Z
 sources:
   - id:        ref-1
     resource:  https://qiita.com/riekure/items/27e07258a5a3ac4bd3fa

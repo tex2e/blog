@@ -6,10 +6,13 @@ type:          How-To
 description:   "passwd・shadow・group・PATH配下・cron・SSH秘密鍵といった重要ファイルの権限を確認・修正する堅牢化手順を解説します。"
 tags:          [linux, permissions, hardening, security]
 status:        stable
-stale_after:   2025-03-13T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-11-18T12:44:12Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:25:00Z
 date:          2021-11-28
 category:      Linux
 cover:         /assets/cover14.jpg

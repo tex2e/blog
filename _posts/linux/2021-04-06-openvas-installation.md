@@ -5,10 +5,13 @@ type:          How-To
 description:   "Kali LinuxにOpenVAS(GVM)をインストールして初期セットアップ、ユーザ作成、脆弱性スキャンの実行までを行う手順を解説。"
 tags:          [linux, openvas, kali-linux, security]
 status:        stable
-stale_after:   2025-03-13T00:00:00Z
+stale_after:   2027-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-04-07T12:55:01Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:25:00Z
 sources:
   - id:        ref-1
     resource:  https://kifarunix.com/how-to-add-and-scan-a-target-for-vulnerabilities-on-openvas/
@@ -33,6 +36,7 @@ OpenVASは脆弱性スキャンをするためのツールです。
 sudo apt install openvas
 sudo gvm-setup
 ```
+> **補足（最新の Kali Linux）**: 現在は `sudo apt update && sudo apt install gvm` で導入し、セットアップ確認には `sudo gvm-check-setup` を使用するのが一般的です。
 
 gvm-setupが正常終了するとadminユーザのパスワードが表示されるので、念のためメモします。
 

@@ -6,10 +6,13 @@ type:          How-To
 description:   "aptの--download-onlyオプションでdebパッケージのみを取得し、dpkg-deb -cで展開先パスと収録ファイルを確認する方法を説明します。"
 tags:          [linux, ubuntu, apt, dpkg]
 status:        stable
-stale_after:   2025-03-13T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2022-01-12T13:40:15Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:25:00Z
 date:          2022-01-12
 category:      Linux
 cover:         /assets/cover14.jpg
