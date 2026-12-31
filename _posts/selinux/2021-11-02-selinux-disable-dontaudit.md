@@ -6,10 +6,13 @@ type:          How-To
 description:   "トラブルシューティング時にすべての拒否ログを記録するため、semodule -DBでdontauditのサイレント拒否を無効化および再有効化する方法を解説します。"
 tags:          [selinux, linux, semodule, dontaudit]
 status:        stable
-stale_after:   2025-10-23T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-10-27T10:51:03Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:15:00Z
 date:          2021-11-02
 category:      SELinux
 cover:         /assets/cover6.jpg

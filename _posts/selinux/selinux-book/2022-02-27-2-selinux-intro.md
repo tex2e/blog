@@ -6,10 +6,13 @@ type:          Book Chapter
 description:   "SELinux入門第2章。DACとMACの評価順、ドメイン遷移・タイプ遷移、ファイルやポートのラベリング、Booleanとセキュリティコンテキスト確認を解説します。"
 tags:          [selinux, linux, mac, domain-transition]
 status:        stable
-stale_after:   2025-10-23T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2022-02-19T04:09:36Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:15:00Z
 sources:
   - id:        ref-1
     resource:  https://gtfobins.github.io/

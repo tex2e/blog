@@ -6,10 +6,13 @@ type:          Book Chapter
 description:   "SELinux入門第3章。SELinux有効化手順からhttpdのファイル書き込み・CGI実行許可、Python簡易Webサーバのドメイン設定、ポリシー修正を実践します。"
 tags:          [selinux, linux, configuration, enforcing]
 status:        stable
-stale_after:   2025-10-23T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2022-02-19T04:09:36Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:15:00Z
 date:          2022-02-27
 category:      SELinux
 cover:         /assets/cover14.jpg

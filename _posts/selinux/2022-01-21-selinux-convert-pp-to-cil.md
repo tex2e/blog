@@ -5,10 +5,13 @@ type:          How-To
 description:   "バイナリ形式のSELinuxポリシーパッケージ(.pp)を/usr/libexec/selinux/hll/ppコマンドで可読なCIL形式に変換し、内容を確認する方法を解説します。"
 tags:          [selinux, linux, cil, policy-package]
 status:        stable
-stale_after:   2025-10-23T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2022-01-23T13:32:00Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:15:00Z
 sources:
   - id:        ref-1
     resource:  https://github.com/SELinuxProject/selinux-notebook

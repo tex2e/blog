@@ -5,10 +5,13 @@ type:          How-To
 description:   "SELinuxのstaff_uで権限昇格を制限したSSHユーザを作成し、auditdのexecve監視ルールで実行コマンドをすべて記録する手順と検証ログを解説します。"
 tags:          [selinux, auditd, honeypot, linux]
 status:        stable
-stale_after:   2025-10-23T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-12-12T01:55:39Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:15:00Z
 sources:
   - id:        ref-1
     resource:  "https://access.redhat.com/documentation/ja-jp/red_hat_enterprise_linux/8/html-single/security_hardening/index#auditing-the-system_security-hardening"

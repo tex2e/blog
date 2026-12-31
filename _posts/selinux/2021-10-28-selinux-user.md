@@ -6,10 +6,13 @@ type:          Concept
 description:   "sysadm_uやstaff_u、user_uなどSELinuxユーザごとの権限一覧と、suやsudoの制限による権限昇格対策の仕組みを検証とともに解説します。"
 tags:          [selinux, linux, privilege-escalation, semanage]
 status:        stable
-stale_after:   2025-10-23T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-10-25T11:52:26Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:15:00Z
 sources:
   - id:        ref-1
     resource:  https://gtfobins.github.io/

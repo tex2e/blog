@@ -5,10 +5,13 @@ type:          How-To
 description:   "CIS Benchmarkに基づき、SELinuxの有効化やブートローダー設定、Enforceモード、不要パッケージ削除の確認・修正方法を解説します。"
 tags:          [selinux, cis-benchmark, centos, hardening]
 status:        stable
-stale_after:   2025-10-23T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-11-13T12:11:17Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:15:00Z
 sources:
   - id:        ref-1
     resource:  "https://downloads.cisecurity.org/#/"
@@ -32,6 +35,8 @@ CIS BenchmarkとはCISが開発した情報システムを安全に構成する�
 ここでは CIS_CentOS_Linux_8_Benchmark_v1.0.1.pdf を参考に、SELinuxの設定の確認と修正について説明します。
 
 PDFは [CIS Benchmark Downloads](https://downloads.cisecurity.org/#/) からダウンロードできます。
+
+> **補足（RHEL 9 / Rocky Linux 9 / AlmaLinux 9 以降）**: CentOS 6/7/8 はいずれも EOL です。RHEL 9 互換環境でカーネルパラメータから `selinux=0` や `enforcing=0` を削除する場合は `grubby --update-kernel=ALL --remove-args="selinux=0 enforcing=0"` を利用でき、最新の CIS Benchmark を参照してください。
 
 以下、SELinuxの設定についてです。
 

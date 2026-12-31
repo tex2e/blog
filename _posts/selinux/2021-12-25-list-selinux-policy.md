@@ -6,10 +6,13 @@ type:          How-To
 description:   "setools-consoleのsesearchコマンドを使ってSELinuxのAccess Vectorポリシーを検索・表示する方法と、出力フォーマットの読み方を解説します。"
 tags:          [selinux, linux, sesearch, policy]
 status:        stable
-stale_after:   2025-10-23T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-12-25T09:17:52Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:15:00Z
 date:          2021-12-25
 category:      SELinux
 cover:         /assets/cover6.jpg
@@ -42,7 +45,7 @@ rule_name source_type target_type : class perm_set; [ boolean ]:True
 
 - **boolean** : SELinuxのブール値。setsebool コマンドでOn/Offを切り替える
 
-以下は httpd_t ドメインで許可されているアクセス（allow と allowxperm のルール）を表示したときの例です。
+以下は httpd_t ドメインで許可されているアクセス（allow と allowxperm のルール）を表示したときの例です（RHEL 8/9・Rocky Linux・AlmaLinux では `dnf install setools-console` を使用します）。
 
 ```bash
 ~]# yum install setools-console

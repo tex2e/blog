@@ -5,10 +5,13 @@ type:          How-To
 description:   "Linuxカーネルの脆弱性Dirty Pipe(CVE-2022-0847)に対し、SELinuxユーザの制限ドメインを用いてPoCによる権限昇格を緩和する検証と対策を解説します。"
 tags:          [selinux, cve-2022-0847, dirty-pipe, privilege-escalation, linux]
 status:        stable
-stale_after:   2023-10-23T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2022-03-15T14:15:30Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:15:00Z
 sources:
   - id:        ref-1
     resource:  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2022-0847
@@ -39,6 +42,8 @@ photoswipe:    false
 # sitemap: false
 # feed:    false
 ---
+
+> **補足（歴史的検証記録）**: CVE-2022-0847（Dirty Pipe）は Linux Kernel 5.16.11 / 5.15.25 / 5.10.102 以降および各ディストリビューションの修正カーネルで解消済みです。本記事は 2022年時点の Ubuntu 20.04（Kernel 5.11.0）上で SELinux 制限ドメインによる緩和効果を検証した記録です。
 
 Dirty Pipe の脆弱性を SELinux を使って制限されたドメイン下で実行した際に攻撃を緩和する方法について説明します。
 

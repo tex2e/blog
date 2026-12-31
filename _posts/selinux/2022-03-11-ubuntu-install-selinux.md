@@ -4,11 +4,13 @@ title:         "Ubuntu 20.04でSELinuxを有効化する"
 type:          How-To
 description:   "Ubuntu 20.04環境で標準のAppArmorを無効化・削除し、selinux-basicsなどを導入してselinux-activateでSELinuxを有効化する手順を解説します。"
 tags:          [selinux, ubuntu, apparmor, linux]
-status:        stable
-stale_after:   2025-10-23T00:00:00Z
+status:        deprecated
 generated:
   by:          human:tex2e
   at:          2022-03-12T14:26:24Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:15:00Z
 sources:
   - id:        ref-1
     resource:  https://www.linode.com/docs/guides/how-to-install-selinux-on-debian-10/
@@ -24,6 +26,8 @@ photoswipe:    false
 # sitemap: false
 # feed:    false
 ---
+
+> **非推奨（EOL）**: 本記事が対象とする **Ubuntu 20.04 LTS** は 2025年5月に標準サポートが終了（EOL）しました。Ubuntu は標準で AppArmor を採用しているため、SELinux を前提とした検証・本番運用には RHEL / Rocky Linux / AlmaLinux / Fedora の利用を推奨します。
 
 Ubuntuには標準で AppArmor という SELinux に似たMACのアクセス制御システムがあります。
 AppArmor と SELinux はどちらもプロセスの動作を制御する仕組みです。
@@ -93,7 +97,7 @@ Memory protection checking:     requested (insecure)
 Max kernel policy version:      33
 ```
 
-まず、`sudo setenforce 1` で問題なく動作することを確認したら、/etc/seinux/config を編集して `SELINUX=enforcing` に書き換えて再起動すると、強制モード (Enforcing) になります。
+まず、`sudo setenforce 1` で問題なく動作することを確認したら、`/etc/selinux/config` を編集して `SELINUX=enforcing` に書き換えて再起動すると、強制モード (Enforcing) になります。
 
 以上です。
 

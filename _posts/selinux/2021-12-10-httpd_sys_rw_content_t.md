@@ -6,10 +6,13 @@ type:          How-To
 description:   "Apache(httpd)が特定ディレクトリへ書き込めるように、対象のSELinuxコンテキストをhttpd_sys_rw_content_tへ変更し動作検証する手順を解説します。"
 tags:          [selinux, httpd, apache, chcon]
 status:        stable
-stale_after:   2025-10-23T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-12-02T14:08:43Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:15:00Z
 date:          2021-12-10
 category:      SELinux
 cover:         /assets/cover6.jpg

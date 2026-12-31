@@ -6,10 +6,13 @@ type:          Book Chapter
 description:   "SELinux入門第1章。情報資産のCIA3要素からアクセス制御の基本、DAC（任意アクセス制御）とMAC（強制アクセス制御）の違いを解説します。"
 tags:          [selinux, linux, access-control, mac, dac]
 status:        stable
-stale_after:   2025-10-23T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2022-02-19T04:09:36Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:15:00Z
 date:          2022-02-27
 category:      SELinux
 cover:         /assets/cover6.jpg

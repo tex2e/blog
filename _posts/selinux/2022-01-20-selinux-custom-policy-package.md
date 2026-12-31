@@ -5,10 +5,13 @@ type:          How-To
 description:   "teファイルの作成からcheckmodule・semodule_packageでのコンパイル、semoduleによるカーネルへの適用・無効化・削除までの手順を解説します。"
 tags:          [selinux, linux, semodule, custom-policy]
 status:        stable
-stale_after:   2025-10-23T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2022-01-21T23:13:36Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:15:00Z
 sources:
   - id:        ref-1
     resource:  https://github.com/SELinuxProject/selinux-notebook/blob/main/src/avc_rules.md
@@ -38,6 +41,7 @@ SELinuxでカスタムポリシーパッケージを作成・適用する方法�
 ```bash
 $ sudo yum install checkpolicy policycoreutils-python
 ```
+> **補足（RHEL 8/9・Rocky Linux・AlmaLinux）**: `policycoreutils-python` は `policycoreutils-python-utils` に名称変更されています。`sudo dnf install checkpolicy policycoreutils-python-utils` を実行してください。
 カスタムポリシーパッケージを作成と適用する手順は次のように、.te ファイルを作成したら、checkmoduleコマンドで .mod ファイル（モジュール）を作成し、semodule_packageコマンドで .pp ファイル（ポリシーパッケージ）を作成します。
 ```bash
 # モジュールのコンパイル
