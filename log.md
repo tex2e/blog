@@ -3,6 +3,10 @@
 このファイルは [Open Knowledge Format (OKF v0.2)](./index.md) に基づくブログ記事およびメタ情報の変更履歴（逆時系列）です。
 記事の新規作成・更新・鮮度検証・非推奨化を行った際は、`ruby scripts/okf.rb log` または手動追記で記録してください。
 
+## 2026-12-31
+- **Update**: [_posts/git/2016-09-23-git-command.md](./_posts/git/2016-09-23-git-command.md) — 目次の並び順・見出し階層・誤記を修正し、強調太字を解消したほか、revertのマージコミット注意点とcheckoutからの誘導を追記 (`antigravity/gemini`)
+- **Update**: [_posts/git/2016-05-21-check-if-inside-git-repo.md](./_posts/git/2016-05-21-check-if-inside-git-repo.md) — .git・ベアリポジトリを含むリポジトリ判定オプション（--is-inside-git-dir, --git-dir）の補足を追記 (`antigravity/gemini`)
+
 ## 2026-12-28
 - **Update**: [_posts/git/2016-09-23-git-command.md](./_posts/git/2016-09-23-git-command.md) — 目的別早見表とswitch・restore・revertの例を追加し、resetの比較とreflogからの復旧手順を修正 (`codex/gpt-6`)
 - **Update**: [_posts/git/2016-05-21-check-if-inside-git-repo.md](./_posts/git/2016-05-21-check-if-inside-git-repo.md) — 作業ツリー判定を標準出力の比較に修正し、.git・ベアリポジトリでの挙動と速度の実測を追加 (`codex/gpt-6`)
