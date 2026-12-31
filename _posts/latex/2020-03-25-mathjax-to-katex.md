@@ -5,10 +5,13 @@ type:          How-To
 description:   "JekyllやGitHub Pagesで数式描画をMathJaxからKaTeXへ移行するための導入手順とkramdown設定・記法の注意点を解説。"
 tags:          [latex, katex, mathjax, jekyll, github-pages]
 status:        stable
-stale_after:   2022-03-21T00:00:00Z
+stale_after:   2027-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2020-03-25T11:52:35Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:10:00Z
 sources:
   - id:        ref-1
     resource:  https://katex.org/docs/support_table.html
@@ -32,6 +35,8 @@ latex:         true
 # sitemap: false
 # draft:   true
 ---
+
+> **注記（2026年12月）**: 記事内の CDN スニペットは 2020 年当時の KaTeX `0.11.1` です。本ブログでは現在 KaTeX **`0.19.6`** を使用しています（最新の導入スニペットは [KaTeX Browser Documentation](https://katex.org/docs/browser) を参照）。また現在の GitHub Pages では、カスタム GitHub Actions ワークフローを使うことで従来の `github-pages` gem 制約なしにビルド・公開することも可能です。
 
 今まで MathJax というエンジンを使って $\LaTeX$ の数式を表示していましたが、記事を書いている最中に Jekyll + MathJax は非常にレスポンスが遅いので、数式のレンダリング速度を向上させるために $\KaTeX$ に移行しました。MathJax は SVG に対して、KaTeX は HTML と CSS だけで構成されているので、KaTeX の方が単純に描画速度が速いです。
 以下の数式を右クリックから検証してみると、すべての要素が span で構成されていることが確認できます。

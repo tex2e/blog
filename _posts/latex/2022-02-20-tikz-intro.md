@@ -5,10 +5,13 @@ type:          How-To
 description:   "LaTeXとTikZパッケージを用いてPDFやPNG形式の画像を生成し直線やベジェ曲線、円などの図形を描画する方法を解説。"
 tags:          [latex, tikz, graphics]
 status:        stable
-stale_after:   2025-03-13T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2022-02-20T06:56:32Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:10:00Z
 date:          2022-02-20
 category:      LaTeX
 cover:         /assets/cover14.jpg

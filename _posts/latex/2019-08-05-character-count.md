@@ -5,10 +5,13 @@ type:          How-To
 description:   "LaTeXの@tforコマンドと一時カウンタを使い入力テキストの文字数を数えて末尾に表示する自作マクロの実装と使い方。"
 tags:          [latex, tex, macro]
 status:        stable
-stale_after:   2024-09-13T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2019-08-05T08:19:18Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:10:00Z
 sources:
   - id:        ref-1
     resource:  http://kuroworks.hatenadiary.jp/entry/2018/02/11/200753
