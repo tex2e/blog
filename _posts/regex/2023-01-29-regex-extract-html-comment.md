@@ -5,10 +5,13 @@ type:          How-To
 description:   "改行を含むHTMLコメントを抽出する正規表現について、控えめな量指定子を使う記法と使えない環境向けの基本記法を解説。"
 tags:          [regex, html, programming]
 status:        stable
-stale_after:   2026-02-19T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2023-01-29T06:23:44Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:10:00Z
 sources:
   - id:        ref-1
     resource:  https://amzn.to/3IxSBV4
@@ -30,7 +33,7 @@ photoswipe:    false
 
 HTMLのコメントとは `<!--` から始まり、`-->` で終わる改行などの空白を含めた文字列です。
 HTMLのコメントを抽出するための正規表現は、`<!--([^-]*|-(?=[^-])|--(?=[^>]))-->` となります。
-プログラミング言語の正規表現エンジンにて、控えめな量指定子が使える場合は、`<!--(.*?)-->` となります。
+プログラミング言語の正規表現エンジンにて、控えめな量指定子が使える場合は、`<!--(.*?)-->` となります（ただし `.` は既定で改行にマッチしないため、複数行コメントを対象にする場合は JavaScript なら `/<!--(.*?)-->/gs` のように `s`（dotAll）フラグを付与してください）。
 
 ```js
 let text = `

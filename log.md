@@ -4,6 +4,9 @@
 記事の新規作成・更新・鮮度検証・非推奨化を行った際は、`ruby scripts/okf.rb log` または手動追記で記録してください。
 
 ## 2026-12-31
+- **Verification**: [_posts/regex/2016-09-23-regex-extract-inside-quotation.md](./_posts/regex/2016-09-23-regex-extract-inside-quotation.md) — 正規表現パターン（regex-extract-inside-quotation, regex-perl-replace-matched-text）を再検証しstale_afterを更新 (`antigravity/gemini`)
+- **Update**: [_posts/regex/2023-01-29-regex-extract-html-comment.md](./_posts/regex/2023-01-29-regex-extract-html-comment.md) — 複数行コメント抽出におけるdotAll（sフラグ）の注記を追記し再検証 (`antigravity/gemini`)
+- **Update**: [_posts/regex/2017-02-19-regex-perl6.md](./_posts/regex/2017-02-19-regex-perl6.md) — Perl 6のRaku改称（2019年10月）注記を追記し再検証 (`antigravity/gemini`)
 - **Update**: [_posts/ruby/2025-05-03-register-windows-service.md](./_posts/ruby/2025-05-03-register-windows-service.md) — sourcesのRedmine URL末尾の閉じ括弧欠落を修正し再検証 (`antigravity/gemini`)
 - **Update**: [_posts/ruby/2016-09-24-rake-guide.md](./_posts/ruby/2016-09-24-rake-guide.md) — bundled gem同梱・bundle exec rake実行の補足を追記し再検証 (`antigravity/gemini`)
 - **Update**: [_posts/ruby/2016-04-12-rails-on-heroku.md](./_posts/ruby/2016-04-12-rails-on-heroku.md) — detabase誤記修正およびHerokuのephemeral FS・DATABASE_URL補足を追記し再検証 (`antigravity/gemini`)

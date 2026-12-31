@@ -5,10 +5,13 @@ type:          How-To
 description:   "Perlの正規表現置換s///にeオプションを付与し、キャプチャした文字列を式や関数で動的に加工して置換する方法を解説。"
 tags:          [regex, perl, programming]
 status:        stable
-stale_after:   2026-02-19T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-09-03T10:14:18Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:10:00Z
 sources:
   - id:        ref-1
     resource:  https://amzn.to/3IxSBV4

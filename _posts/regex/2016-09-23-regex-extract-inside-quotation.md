@@ -5,10 +5,13 @@ type:          How-To
 description:   "正規表現でダブルクオート内の文字列を抽出する方法を、控えめな量指定子や否定文字集合、エスケープ考慮パターンに分けて解説。"
 tags:          [regex, programming, string-matching]
 status:        stable
-stale_after:   2026-02-19T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2016-12-05T14:01:50Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:10:00Z
 sources:
   - id:        ref-1
     resource:  https://amzn.to/3IxSBV4
