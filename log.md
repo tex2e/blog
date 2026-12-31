@@ -4,6 +4,10 @@
 記事の新規作成・更新・鮮度検証・非推奨化を行った際は、`ruby scripts/okf.rb log` または手動追記で記録してください。
 
 ## 2026-12-31
+- **Deprecation**: [_posts/git/2017-12-29-git-server-and-gitweb-on-centos7.md](./_posts/git/2017-12-29-git-server-and-gitweb-on-centos7.md) — CentOS 7 EOLに伴いdeprecated化し、AlmaLinux/Rocky LinuxやForgejo/Gitea/GitLab等の代替案・権限設定の注意を追記 (`antigravity/gemini`)
+- **Update**: [_posts/git/2020-07-19-github-dmca-takedown-notice.md](./_posts/git/2020-07-19-github-dmca-takedown-notice.md) — GitHub公式Docs URLを更新し、git filter-repo推奨とタグ強制pushの注記を追記 (`antigravity/gemini`)
+- **Update**: [_posts/git/2019-06-22-rewrite-author.md](./_posts/git/2019-06-22-rewrite-author.md) — 推奨ツールgit filter-repo --mailmapによるAuthor/Committer一括変更手順を追記し、旧filter-branch手順を非推奨表記に整理 (`antigravity/gemini`)
+- **Update**: [_posts/git/2019-06-10-filter-branch.md](./_posts/git/2019-06-10-filter-branch.md) — 推奨ツールgit filter-repo（--invert-paths）による履歴削除手順を追記し、旧filter-branch手順を非推奨表記に整理 (`antigravity/gemini`)
 - **Deprecation**: [_posts/java/2022-01-23-tomcat-security-manager.md](./_posts/java/2022-01-23-tomcat-security-manager.md) — JDK 24（JEP 486）でのSecurity Manager恒久的無効化およびTomcat 10.1/11でのサポート削除に伴いdeprecated化し、OS/コンテナ分離への誘導を追記 (`antigravity/gemini`)
 - **Update**: [_posts/git/2016-05-21-check-if-inside-git-repo.md](./_posts/git/2016-05-21-check-if-inside-git-repo.md) — タイトル表記を「レポジトリ」から「リポジトリ」に統一 (`antigravity/gemini`)
 - **Update**: [_posts/keyboard/2021-04-05-xmodmap-err.md](./_posts/keyboard/2021-04-05-xmodmap-err.md) — タイトル内のHTML改行タグ（<br>）を削除 (`antigravity/gemini`)

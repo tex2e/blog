@@ -5,13 +5,16 @@ type:          How-To
 description:   "GitHubからDMCAテイクダウン通知を受けた際に該当ファイルを履歴から削除し、.gitignore追加や強制push、返信を行う手順。"
 tags:          [git, github, dmca, history]
 status:        stable
-stale_after:   2025-03-13T00:00:00Z
+stale_after:   2027-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2020-07-19T02:19:34Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:20:00Z
 sources:
   - id:        ref-1
-    resource:  https://docs.github.com/en/github/authenticating-to-github/removing-sensitive-data-from-a-repository
+    resource:  https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository
     title:     "Removing sensitive data from a repository - GitHub Docs"
 date:          2020-07-19
 category:      Git
@@ -53,10 +56,12 @@ Once you've made changes, please reply to this message and let us know. If you d
 ```
 
 注意点として、著作権侵害しているファイルをレポジトリから削除するだけではダメで、コミット履歴からも削除する必要があります。
-レポジトリから情報を完全に削除する手順は[Removing sensitive data from a repository - GitHub Docs](https://docs.github.com/en/github/authenticating-to-github/removing-sensitive-data-from-a-repository)に書かれていますが、ここでは私が行った内容について説明します。
+レポジトリから情報を完全に削除する手順は[Removing sensitive data from a repository - GitHub Docs](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository)に書かれていますが、ここでは私が行った内容について説明します。
 
 
 #### 1. コミット履歴から削除する
+
+> **追記（2026年12月）**: 2020 年当時は `git filter-branch` を使いましたが、現在の GitHub 公式ドキュメントでは非推奨となった `git filter-branch` ではなく **`git filter-repo --invert-paths --path <ファイルのパス>`** の利用が推奨されています（手順の詳細は [Gitの履歴からファイルを完全に削除する](./filter-branch) を参照してください）。
 
 コミット履歴から特定のファイルの情報を削除するには、git filter-branch を使います。
 filter-branch は全てのコミットに対して指定した処理を行うコマンドです。
@@ -81,6 +86,7 @@ $ git filter-branch --force --index-filter \
 
 ```bash
 $ git push origin --force --all
+$ git push origin --force --tags  # タグがある場合はこちらも強制push
 ```
 
 レポジトリの全ての履歴を更新するため、pushが終わるまでに時間がかかりますが、気長に待ちましょう。

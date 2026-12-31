@@ -4,11 +4,13 @@ title:         "GitサーバとGitWebをCentOS 7で構築する"
 type:          How-To
 description:   "CentOS 7上にベアリポジトリを用いたGitサーバとGitWebを構築し、post-updateフックでWebサイトを自動更新する手順。"
 tags:          [git, centos, gitweb, linux, server]
-status:        stable
-stale_after:   2022-03-06T00:00:00Z
+status:        deprecated
 generated:
   by:          human:tex2e
   at:          2017-12-30T07:12:19Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:20:00Z
 date:          2017-12-31
 category:      Git
 author:        tex2e
@@ -17,6 +19,8 @@ redirect_from:
 comments:      true
 published:     true
 ---
+
+> **追記（2026年12月）**: CentOS 7 は 2024年6月30日に EOL（サポート終了）を迎えています。新規で構築する場合は、AlmaLinux / Rocky Linux などの現行 RHEL 互換 OS（パッケージ管理は `dnf`）や、Forgejo / Gitea / GitLab といったセルフホスト型 Git プラットフォームの利用を推奨します。また、本番運用では記事内の `chmod 777` や `SELINUX=disabled` は避け、グループ権限（`--shared=group`）と適切な SELinux ポリシーを設定してください。以下は 2017 年当時の構築記録です。
 
 主な内容は以下の通り。
 
