@@ -5,10 +5,13 @@ type:          How-To
 description:   "httpd.confのUser・Groupディレクティブを確認し、Apacheがroot権限ではなくapacheユーザで起動しているか検証・修正する方法を説明します。"
 tags:          [linux, apache, httpd, hardening]
 status:        stable
-stale_after:   2025-03-13T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-11-14T01:46:13Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:20:00Z
 sources:
   - id:        ref-1
     resource:  "https://downloads.cisecurity.org/#/"

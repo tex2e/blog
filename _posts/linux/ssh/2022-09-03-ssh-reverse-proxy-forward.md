@@ -5,10 +5,13 @@ type:          How-To
 description:   "SSHの-Rリモートフォワードを使い、インターネット非接続のLinuxサーバからローカルPCのプロキシ経由でyum/aptを実行する手順を解説します。"
 tags:          [linux, ssh, port-forwarding, proxy]
 status:        stable
-stale_after:   2025-09-17T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2022-09-03T13:14:13Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:20:00Z
 date:          2022-09-03
 category:      Linux
 cover:         /assets/cover14.jpg
@@ -101,6 +104,7 @@ proxy=http://127.0.0.1:3128
 ~]# ls /etc/yum.repos.d
 ~]# sed -i 's/^sslverify=1/sslverify=0/g' /etc/yum.repos.d/*.repo
 ```
+> **セキュリティ上の注意**: `sslverify=0` は Fiddler のようなローカル TLS 復号プロキシを使う検証時の一時的な対処に限定し、作業後は必ず `sslverify=1` に戻してください。Squid などの通常の HTTP CONNECT プロキシ経由であれば、証明書検証を無効化せずに利用できます。
 最後にyum/dnf updateを実行します。
 ```bash
 ~]# dnf update

@@ -5,10 +5,13 @@ type:          How-To
 description:   "Nginxでupstreamとproxy_passによる同一サーバ内リバースプロキシを設定し、SELinux有効時のhttpd_can_network_relay許可も解説します。"
 tags:          [linux, nginx, reverse-proxy, selinux]
 status:        stable
-stale_after:   2025-03-13T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-11-07T23:30:19Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:20:00Z
 sources:
   - id:        ref-1
     resource:  https://www.nedia.ne.jp/blog/tech/2016/08/04/7938

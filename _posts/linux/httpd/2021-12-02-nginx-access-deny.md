@@ -5,10 +5,13 @@ type:          How-To
 description:   "Nginxのlocationディレクティブで正規表現とdeny allやallowを組み合わせ、特定のパスやファイルへのアクセスを制限する方法を解説します。"
 tags:          [linux, nginx, access-control, security]
 status:        stable
-stale_after:   2025-03-13T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-11-18T12:44:26Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:20:00Z
 date:          2021-12-02
 category:      Linux
 cover:         /assets/cover14.jpg

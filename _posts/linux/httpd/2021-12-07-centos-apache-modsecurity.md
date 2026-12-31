@@ -5,10 +5,13 @@ type:          How-To
 description:   "CentOSのApacheへオンラインまたはオフラインでModSecurityとCRSを導入し、WAFを有効化してSQLインジェクション遮断を検証する手順を解説します。"
 tags:          [linux, centos, apache, modsecurity, waf]
 status:        stable
-stale_after:   2025-03-13T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-11-28T07:46:21Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:20:00Z
 date:          2021-12-07
 category:      Linux
 cover:         /assets/cover14.jpg
@@ -20,6 +23,8 @@ photoswipe:    false
 # sitemap: false
 # feed:    false
 ---
+
+> **補足（CentOS EOL）**: CentOS Linux 7/8 はいずれも EOL です。RHEL 9 / Rocky Linux 9 / AlmaLinux 9 環境では `yum` の代わりに `dnf`（EPEL の `mod_security` / CRS パッケージ）を使用し、ルールセットは OWASP CRS v4 等の最新バージョンを利用してください。
 
 CentOSにmod_securityをインストールして、ApacheのWAFとして動作させるための方法について説明します。
 

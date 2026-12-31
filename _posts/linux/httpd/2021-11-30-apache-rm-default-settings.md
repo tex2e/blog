@@ -5,10 +5,13 @@ type:          How-To
 description:   "Apacheのautoindexやwelcome・userdir・WebDAV・CGIの不要な設定ファイルをリネームして無効化し、セキュリティを強化する手順を解説します。"
 tags:          [linux, apache, httpd, hardening]
 status:        stable
-stale_after:   2025-03-13T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-11-18T12:44:26Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:20:00Z
 date:          2021-11-30
 category:      Linux
 cover:         /assets/cover14.jpg

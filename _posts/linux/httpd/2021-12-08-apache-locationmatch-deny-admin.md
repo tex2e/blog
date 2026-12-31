@@ -5,10 +5,13 @@ type:          How-To
 description:   "ApacheのLocationMatchディレクティブを使い、URLにadminを含むCMS管理画面へのアクセスを許可IPのみに制限する設定と検証手順を解説します。"
 tags:          [linux, apache, httpd, access-control]
 status:        stable
-stale_after:   2025-03-13T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-11-28T07:46:37Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:20:00Z
 sources:
   - id:        ref-1
     resource:  "https://httpd.apache.org/docs/2.4/ja/mod/core.html#locationmatch"

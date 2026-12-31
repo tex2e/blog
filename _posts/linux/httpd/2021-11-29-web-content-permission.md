@@ -5,10 +5,13 @@ type:          How-To
 description:   "DocumentRoot配下のファイル所有者をrootへ統一し、その他ユーザに書き込み権限があるディレクトリをfindで検出・修正する方法を説明します。"
 tags:          [linux, web-security, permissions, hardening]
 status:        stable
-stale_after:   2025-03-13T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-11-18T12:44:12Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:20:00Z
 date:          2021-11-29
 category:      Linux
 cover:         /assets/cover14.jpg

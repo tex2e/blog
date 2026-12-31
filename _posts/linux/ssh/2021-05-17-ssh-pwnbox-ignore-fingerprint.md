@@ -5,10 +5,13 @@ type:          How-To
 description:   "Hack The BoxのPwnBox接続時に毎回発生するSSHホスト鍵確認を、~/.ssh/configのStrictHostKeyChecking等で抑止する方法を説明します。"
 tags:          [linux, ssh, hackthebox, ssh-config]
 status:        stable
-stale_after:   2025-03-13T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-05-17T10:19:16Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T08:20:00Z
 date:          2021-05-17
 category:      Linux
 cover:         /assets/cover14.jpg
