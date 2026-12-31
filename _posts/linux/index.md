@@ -42,7 +42,7 @@ Parent: [All Categories](../index.md)
 - [[Kali Linux] 起動時に自動ログインできるように設定する](./2021-04-22-autologin.md) (`How-To | stable | stale_after: 2027-07-28`) — Kali Linuxでlightdmやgdm3の設定ファイルを修正し、起動時にパスワード入力なしで自動ログインさせる手順を解説します。
 - [OpenVASをKali Linuxにインストール](./2021-04-06-openvas-installation.md) (`How-To | stable | stale_after: 2025-03-13`) — Kali LinuxにOpenVAS(GVM)をインストールして初期セットアップ、ユーザ作成、脆弱性スキャンの実行までを行う手順を解説。
 - [tmuxの使い方の概要](./2020-02-28-tmux-tutorial.md) (`Reference | stable | stale_after: 2027-07-28`) — ターミナルマルチプレクサtmuxのセッション復帰デモとセッション・ウィンドウ・ペイン操作のコマンドやショートカット一覧。
-- [技術検証用にCentOS7を仮想環境にインストールする](./2019-07-12-virtual-box-centos.md) (`How-To | stable | stale_after: 2023-11-28`) — VirtualBox上にCentOS 7をインストールしネットワーク設定やSSH公開鍵認証、クローンによる複数台検証環境を構築する手順。
+- [技術検証用にCentOS7を仮想環境にインストールする](./2019-07-12-virtual-box-centos.md) (`How-To | deprecated`) — VirtualBox上にCentOS 7をインストールしネットワーク設定やSSH公開鍵認証、クローンによる複数台検証環境を構築する手順。
 - [/tmp ディレクトリのパーミッション](./2019-06-23-tmp-directory-permission.md) (`How-To | stable | stale_after: 2022-06-23`) — 全ユーザが書込可能な/tmpディレクトリで誤削除を防ぐスティッキービットの仕組みとchmodによる設定・解除・確認方法を解説。
 - [Postfix & Dovecot のサーバ構築](./2019-03-09-centos-install-postfix-dovecot.md) (`How-To | stable | stale_after: 2024-10-30`) — CentOS環境にPostfixとDovecotをインストールしてMaildir形式を用いたSMTPおよびPOP3メールサーバを構築・疎通確認する手順。
 - [systemdでプロセス自動再起動](./2019-03-08-systemd-restart-config.md) (`How-To | stable | stale_after: 2026-09-17`) — systemdのUnitファイルにあるRestart設定値の意味とプロセス異常終了時に自動再起動させるための構成と動作確認手順を解説。

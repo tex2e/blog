@@ -5,11 +5,13 @@ menutitle:     "CentOS 7の最小インストールで使用可能なSELinuxコ�
 type:          Reference
 description:   "CentOS 7のMinimal環境で標準利用できるSELinuxコマンドとパッケージの対応表、およびオフライン環境へのrpm追加手順をまとめています。"
 tags:          [selinux, centos, commands, rpm]
-status:        stable
-stale_after:   2025-10-23T00:00:00Z
+status:        deprecated
 generated:
   by:          human:tex2e
   at:          2021-11-25T13:05:24Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:45:00Z
 date:          2021-11-24
 category:      SELinux
 cover:         /assets/cover6.jpg
@@ -22,6 +24,8 @@ photoswipe:    false
 # feed:    false
 ---
 
+
+> **追記（2026年12月）**: CentOS 7 は 2024年6月30日に EOL（サポート終了）を迎えています。現行の RHEL 9 / Rocky Linux 9 / AlmaLinux 9 では、`semanage` や `audit2allow` を含むパッケージは `dnf install policycoreutils-python-utils` でインストールします（[CentOSでsemanageコマンドをインストールする](./install-semanage) も参照）。以下は 2021 年当時の CentOS 7 調査記録です。
 
 CentOS 7をMinimalで最小インストールした場合に使用可能なSELinuxのコマンドを以下の表にまとめました（一部不足があります）。
 最小インストールで使用可能なコマンドは「Yes」、使用不可は「No」です。

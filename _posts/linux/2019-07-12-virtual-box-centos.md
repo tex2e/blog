@@ -4,11 +4,13 @@ title:         "技術検証用にCentOS7を仮想環境にインストールす
 type:          How-To
 description:   "VirtualBox上にCentOS 7をインストールしネットワーク設定やSSH公開鍵認証、クローンによる複数台検証環境を構築する手順。"
 tags:          [linux, centos, virtualbox, ssh]
-status:        stable
-stale_after:   2023-11-28T00:00:00Z
+status:        deprecated
 generated:
   by:          human:tex2e
   at:          2019-07-12T12:47:10Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:45:00Z
 sources:
   - id:        ref-1
     resource:  http://isoredirect.centos.org/centos/7/isos/x86_64/
@@ -21,6 +23,8 @@ redirect_from:
 comments:      true
 published:     true
 ---
+
+> **追記（2026年12月）**: CentOS 7 は 2024年6月30日に EOL（サポート終了）を迎えており、公式ミラーもアーカイブ（`vault.centos.org`）へ移行済みです。新規に検証環境を構築する場合は、AlmaLinux や Rocky Linux 9 以降などの現行サポート対象 OS を利用してください。以下は 2019 年当時の構築記録です。
 
 技術検証用にVirtualBoxの仮想環境でCentOS7をインストールして、3つのサーバを用意し、それぞれに公開鍵を登録してSSH公開鍵認証ができるようにするまでの環境構築メモです。
 

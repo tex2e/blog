@@ -21,11 +21,11 @@ Parent: [All Categories](../index.md)
 - [Hardening Projectで記録されたSELinuxによる拒否ログの一覧](./2021-12-18-hardening-project-auditlog.md) (`Essay | stable`) — Hardening Project競技中にSELinuxを有効化して観測したaudit.logの拒否ログをサーバ別に整理し、攻撃内容や対処を振り返ります。
 - [SELinuxとauditdでハニーポットもどきを作る](./2021-12-17-simple-honeypot.md) (`How-To | stable | stale_after: 2025-10-23`) — SELinuxのstaff_uで権限昇格を制限したSSHユーザを作成し、auditdのexecve監視ルールで実行コマンドをすべて記録する手順と検証ログを解説します。
 - [SELinuxのstaff_uがsudoできるコマンドを限定する (/etc/sudoers)](./2021-12-14-selinux-staff_u-sudo.md) (`How-To | stable | stale_after: 2025-10-23`) — SELinuxのstaff_uユーザに対し、/etc/sudoersでROLEとTYPEを指定してsudo実行可能なコマンドを限定する設定手順とロール追加方法を解説します。
-- [CentOSでsemanageコマンドをインストールする](./2021-12-13-install-semanage.md) (`How-To | stable | stale_after: 2025-10-23`) — CentOS 7およびCentOS 8/Stream 9の最小インストール環境で、yumやdnfを使ってsemanageやaudit2allowを含むパッケージを導入する手順を解説します。
+- [CentOSでsemanageコマンドをインストールする](./2021-12-13-install-semanage.md) (`How-To | stable | stale_after: 2029-12-31`) — CentOS 7およびCentOS 8/Stream 9の最小インストール環境で、yumやdnfを使ってsemanageやaudit2allowを含むパッケージを導入する手順を解説します。
 - [SELinux上でhttpdがファイルを実行可能にする](./2021-12-11-httpd_sys_script_exec_t.md) (`How-To | stable | stale_after: 2025-10-23`) — SELinux有効環境でhttpdがスクリプトを実行できるよう、実行ファイルのコンテキストをhttpd_sys_script_exec_tに変更して検証する手順を解説します。
 - [SELinux上でhttpdがファイル書き込み可能にする](./2021-12-10-httpd_sys_rw_content_t.md) (`How-To | stable | stale_after: 2025-10-23`) — Apache(httpd)が特定ディレクトリへ書き込めるように、対象のSELinuxコンテキストをhttpd_sys_rw_content_tへ変更し動作検証する手順を解説します。
 - [usermod -Z でSELinuxユーザを割り当てる](./2021-11-24-usermod-Z.md) (`How-To | stable | stale_after: 2025-10-23`) — semanageコマンドがない最小構成のCentOS環境でも利用できるusermod -Zを使い、LinuxユーザにSELinuxユーザを割り当てる方法を解説します。
-- [CentOS 7の最小インストールで使用可能なSELinuxコマンドの一覧](./2021-11-24-selinux-minimal-install.md) (`Reference | stable | stale_after: 2025-10-23`) — CentOS 7のMinimal環境で標準利用できるSELinuxコマンドとパッケージの対応表、およびオフライン環境へのrpm追加手順をまとめています。
+- [CentOS 7の最小インストールで使用可能なSELinuxコマンドの一覧](./2021-11-24-selinux-minimal-install.md) (`Reference | deprecated`) — CentOS 7のMinimal環境で標準利用できるSELinuxコマンドとパッケージの対応表、およびオフライン環境へのrpm追加手順をまとめています。
 - [SELinuxのアクセス拒否の監査ログ(audit.log)の読み方](./2021-11-24-selinux-denied-log.md) (`Reference | stable | stale_after: 2025-10-23`) — SELinuxのaudit.logに出力されるavc: deniedログのフォーマットと、operation・scontext・tcontext・tclassなど各項目の意味を解説します。
 - [SELinuxでユーザのファイル実行を制限する](./2021-11-23-selinux-noexec.md) (`How-To | stable | stale_after: 2025-10-23`) — SELinuxのsysadm_exec_contentなどのブール値を用いて、ユーザのホームディレクトリや/tmp配下のファイル実行を制限する設定と検証結果を解説します。
 - [CIS Benchmarkを元にSELinuxの設定をする](./2021-11-19-selinux-cis-benchmark.md) (`How-To | stable | stale_after: 2025-10-23`) — CIS Benchmarkに基づき、SELinuxの有効化やブートローダー設定、Enforceモード、不要パッケージ削除の確認・修正方法を解説します。
