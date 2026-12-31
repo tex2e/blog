@@ -13,7 +13,7 @@ Parent: [All Categories](../index.md)
 - [[Windows] 任意の階層にある全てのReleaseフォルダからexeを集めるコマンド](./2021-01-31-collect-exe-files-from-release-folder.md) (`How-To | stable | stale_after: 2027-07-28`) — Windowsバッチのfor /r /dループとxcopyを組み合わせ、任意階層下にある全てのReleaseフォルダからexeファイルを一括収集する方法を解説。
 - [[Windows] VSSからファイル取得を自動化する](./2021-01-30-vss-command-line.md) (`How-To | stable | stale_after: 2027-07-28`) — Visual SourceSafeの環境変数（SSUSER・SSPWD・SSDIR）を設定し、ss CP/GETコマンドをバッチやPowerShellで自動取得する手順。
 - [[Windows] VSSコマンドのオプション一覧](./2021-01-29-vss-command-options.md) (`Reference | stable | stale_after: 2027-07-28`) — Visual SourceSafe（VSS）のssコマンドで利用する-#・-C・-D・-E・-G・-I・-K・-L・-O・-V・-W等のオプション仕様一覧。
-- [cmd.exeとbashのコマンド比較表](./2020-11-23-batch-vs-bash.md) (`Reference | stable | stale_after: 2025-03-13`) — Windowsのcmd.exeコマンドとLinux/macOSのbashコマンドをファイル操作・プロセス管理・ネットワーク等の処理別に対比したリファレンス表。
+- [cmd.exeとbashのコマンド比較表](./2020-11-23-batch-vs-bash.md) (`Reference | stable | stale_after: 2029-12-31`) — Windowsのcmd.exeコマンドとLinux/macOSのbashコマンドをファイル操作・プロセス管理・ネットワーク等の処理別に対比したリファレンス表。
 - [[Windows] コマンドプロンプトでlsを使う](./2020-08-30-autorun.md) (`How-To | stable | stale_after: 2027-07-28`) — Windowsでdoskeyコマンドによりlsをdirへ割り当てるマクロを作成し、レジストリのAutoRun設定でコマンドプロンプト起動時に自動読込する手順。
 - [[Windows] WinSCPでファイルダウンロードを自動化する](./2020-08-13-winscp-cmd.md) (`How-To | stable | stale_after: 2027-07-28`) — WinSCP.exeの/console・/commandオプションとopen・get・putコマンドを使い、バッチからファイル転送を自動化する方法を解説。
 - [[Windows] TeraTermマクロでリモートログイン自動化](./2020-08-12-teraterm-auto-login.md) (`How-To | stable | stale_after: 2027-07-28`) — TeraTermマクロ（TTL）のstrconcat・connect・waitコマンドを使い、SSHリモートログインとパスワード入力を自動化する方法を解説。
