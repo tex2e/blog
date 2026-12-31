@@ -5,10 +5,13 @@ type:          How-To
 description:   "Emscriptenの導入からC言語の配列演算関数をWebAssemblyへコンパイルしJavaScriptのInt32Arrayで連携する手順。"
 tags:          [javascript, webassembly, c, emscripten]
 status:        stable
-stale_after:   2025-07-21T00:00:00Z
+stale_after:   2027-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2020-08-10T13:42:22Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:20:00Z
 sources:
   - id:        ref-1
     resource:  https://marcoselvatici.github.io/WASM_tutorial/

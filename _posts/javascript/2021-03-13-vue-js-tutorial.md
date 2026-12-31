@@ -5,10 +5,13 @@ type:          How-To
 description:   "Vue.jsの基本的な使い方としてデータ展開やv-bind・v-model・v-on・v-if・v-for・computedなどの主要ディレクティブを解説。"
 tags:          [javascript, vuejs, frontend, tutorial]
 status:        stable
-stale_after:   2025-07-21T00:00:00Z
+stale_after:   2027-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-03-14T12:30:57Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:20:00Z
 date:          2021-03-13
 category:      JavaScript
 cover:         /assets/cover14.jpg
@@ -20,6 +23,8 @@ photoswipe:    false
 # sitemap: false
 # feed:    false
 ---
+
+> **注記（2026年12月）**: 本記事のコード例は **Vue 2（`vue@2.6.12`）** を対象としています。Vue 2 は 2023 年 12 月 31 日に EOL（サポート終了）を迎えているため、新規プロジェクトでは **[Vue 3](https://vuejs.org/)** を利用してください。
 
 Vue.js の使い方についての説明兼、自分用の備忘録です。
 

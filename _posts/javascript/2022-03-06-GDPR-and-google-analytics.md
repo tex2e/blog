@@ -5,10 +5,13 @@ type:          How-To
 description:   "GDPR対応としてGoogle Analyticsのgtag.jsのconsentコマンドを使いEU域内アクセス時のCookie利用を制限する設定方法。"
 tags:          [javascript, google-analytics, gdpr, web]
 status:        stable
-stale_after:   2025-07-21T00:00:00Z
+stale_after:   2027-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2022-03-06T02:26:03Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:20:00Z
 sources:
   - id:        ref-1
     resource:  https://developers.google.com/tag-platform/devguides/consent
@@ -30,6 +33,8 @@ photoswipe:    false
 # sitemap: false
 # feed:    false
 ---
+
+> **注記（2026年12月）**: Universal Analytics（`UA-*`）は 2023〜2024 年に完全終了しており、現在は **GA4（`G-*`）** が標準です。また 2024 年 3 月以降、EEA / UK 向けには **Google Consent Mode v2** が必須となり、`ad_storage`・`analytics_storage` に加えて **`ad_user_data`** と **`ad_personalization`** の 2 パラメータの設定も必要です。
 
 GDPR において、Cookieは個人を識別するために使用できるため、個人情報になります。
 Google AnalyticsなどのファーストパーティCookie (サイト運営者が発行しているCookie) は米国に個人情報を移転しているため、GDPRに違反しているという判決が出ています。

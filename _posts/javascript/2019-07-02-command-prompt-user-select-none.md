@@ -5,10 +5,13 @@ type:          How-To
 description:   "CSSのuser-select: noneやPrism.jsのトークン定義を使ってWeb上のコマンド例からプロンプト記号のコピーを防ぐ方法。"
 tags:          [javascript, css, prismjs, web]
 status:        stable
-stale_after:   2025-07-21T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2019-07-02T10:08:49Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:20:00Z
 date:          2019-07-02
 category:      JavaScript
 author:        tex2e

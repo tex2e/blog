@@ -5,10 +5,13 @@ type:          How-To
 description:   "C言語で実装したAES暗号化処理をEmscriptenでWebAssembly化してブラウザから呼び出しCryptoJSと速度比較した記録。"
 tags:          [javascript, webassembly, aes, cryptojs, emscripten]
 status:        stable
-stale_after:   2025-07-21T00:00:00Z
+stale_after:   2027-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2020-08-10T13:42:41Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:20:00Z
 sources:
   - id:        ref-1
     resource:  https://marcoselvatici.github.io/WASM_tutorial/
@@ -30,6 +33,8 @@ photoswipe:    false
 # sitemap: false
 # feed:    false
 ---
+
+> **補足（2026年12月）**: 本記事は学習・実験用の検証です。本番環境でブラウザ上の AES 暗号化を行う場合は、ハードウェアアクセラレーション（AES-NI / ARMv8 等）が利用できサイドチャネルリスクも抑えられる標準の **Web Crypto API（`crypto.subtle`）** を使用してください。
 
 以前C言語で書いたAESの暗号化プログラムをWebAssemblyから呼び出す実験をしたので、その備忘録です。
 

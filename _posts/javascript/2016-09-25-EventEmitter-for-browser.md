@@ -4,11 +4,13 @@ title:         "[JavaScript] node.js の EventEmitter をブラウザでも使�
 type:          How-To
 description:   "browserifyとuglifyjsを用いてNode.js標準のEventEmitterをブラウザで利用可能なJSファイルとして切り出す手順。"
 tags:          [javascript, nodejs, eventemitter, browserify]
-status:        stable
-stale_after:   2025-07-21T00:00:00Z
+status:        deprecated
 generated:
   by:          human:tex2e
   at:          2016-12-05T14:01:50Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:20:00Z
 date:          2016-09-25
 category:      JavaScript
 author:        tex2e
@@ -17,6 +19,8 @@ redirect_from:
 comments:      false
 published:     true
 ---
+
+> **追記（2026年12月）**: 記事内で利用している `cdn.rawgit.com` は 2019 年 10 月にサービスを終了しており読み込めません。現在のブラウザでは標準 API の **`EventTarget` / `CustomEvent`** を利用してください（Node.js 互換の `EventEmitter` が必要な場合は Vite や esbuild 等のバンドラーで `events` パッケージをバンドルしてください）。以下は 2016 年当時の記録です。
 
 node.js の標準ライブラリの1つである EventEmitter をブラウザで使う方法。
 

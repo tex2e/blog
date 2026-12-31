@@ -5,10 +5,13 @@ type:          How-To
 description:   "macOSやLinux環境でsudo権限を使わずにnpmパッケージをグローバルインストールするためのディレクトリ設定とPATH設定手順。"
 tags:          [javascript, npm, nodejs, linux]
 status:        stable
-stale_after:   2025-07-21T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2017-04-26T03:07:49Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:20:00Z
 sources:
   - id:        ref-1
     resource:  https://docs.npmjs.com/getting-started/fixing-npm-permissions
@@ -21,6 +24,8 @@ redirect_from:
 comments:      false
 published:     true
 ---
+
+> **補足（2026年12月）**: 現在は `fnm`・`mise`・`nvm`・`volta` 等の Node.js バージョン管理ツールを使うことでも、`sudo` なしでユーザーごとに Node.js / npm を管理できます。
 
 npmパッケージをmacOSとLinuxでsudoなしでグローバルにインストールする方法について説明します。
 

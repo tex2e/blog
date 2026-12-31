@@ -4,6 +4,10 @@
 記事の新規作成・更新・鮮度検証・非推奨化を行った際は、`ruby scripts/okf.rb log` または手動追記で記録してください。
 
 ## 2026-12-31
+- **Update**: [_posts/javascript/2020-03-05-bookmarklet-for-links.md](./_posts/javascript/2020-03-05-bookmarklet-for-links.md) — javascriptカテゴリ残り6記事（npm-install-without-sudo, command-prompt-user-select-none, webassembly-int32array, webassembly-aes-encrypt, PWA, bookmarklet-for-links）に補足追記し再検証 (`antigravity/gemini`)
+- **Update**: [_posts/javascript/2022-03-06-GDPR-and-google-analytics.md](./_posts/javascript/2022-03-06-GDPR-and-google-analytics.md) — GA4およびGoogle Consent Mode v2（ad_user_data/ad_personalization）注記を追記し再検証 (`antigravity/gemini`)
+- **Update**: [_posts/javascript/2021-03-13-vue-js-tutorial.md](./_posts/javascript/2021-03-13-vue-js-tutorial.md) — Vue 2 EOLおよびVue 3移行注記を追記し再検証 (`antigravity/gemini`)
+- **Deprecation**: [_posts/javascript/2016-09-25-EventEmitter-for-browser.md](./_posts/javascript/2016-09-25-EventEmitter-for-browser.md) — cdn.rawgit.com終了に伴いdeprecated化しEventTarget/CustomEventとeventsバンドル代替案を追記 (`antigravity/gemini`)
 - **Verification**: [_posts/latex/2022-02-20-tikz-intro.md](./_posts/latex/2022-02-20-tikz-intro.md) — LaTeXカテゴリ残り記事（listing-predefined-languages, eps-boundingbox, input-external-commands, character-count, tikz-intro）を再検証しstale_afterを更新 (`antigravity/gemini`)
 - **Update**: [_posts/latex/2019-02-13-lifegame.md](./_posts/latex/2019-02-13-lifegame.md) — latex: trueを有効化して数式描画を修正し再検証 (`antigravity/gemini`)
 - **Update**: [_posts/latex/2020-03-25-mathjax-to-katex.md](./_posts/latex/2020-03-25-mathjax-to-katex.md) — 現行KaTeX 0.19.6とGitHub Pages Actionsビルドの注記を追記し再検証 (`antigravity/gemini`)

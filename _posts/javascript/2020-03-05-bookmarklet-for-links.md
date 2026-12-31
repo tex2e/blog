@@ -5,10 +5,13 @@ type:          How-To
 description:   "閲覧中ページのタイトルとURLからMarkdown・HTML・テキスト形式のリンクを生成してコピーするブックマークレットの作成手順。"
 tags:          [javascript, bookmarklet, markdown, browser]
 status:        stable
-stale_after:   2025-10-14T00:00:00Z
+stale_after:   2027-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2020-03-05T04:35:58Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:20:00Z
 sources:
   - id:        ref-1
     resource:  https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference
@@ -30,6 +33,8 @@ published:     true
 # sitemap: false
 # draft:   true
 ---
+
+> **補足（2026年12月）**: 記事内で使っている `document.execCommand("copy")` は現在非推奨です。HTTPS ページ上では、よりモダンな Clipboard API（`navigator.clipboard.writeText(...)`）の利用が推奨されます。
 
 ブックマークレット（bookmarklet）の追加方法は Chrome > 上部のブックマークを右クリック > ページを追加 > URLにjavascriptを書いて保存、の手順です。
 使用方法は、作成したブックマークレットをクリックすると、そのページのリンクを生成して、クリップボードにコピーされます。
