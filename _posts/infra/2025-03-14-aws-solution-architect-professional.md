@@ -5,10 +5,13 @@ type:          Book Chapter
 description:   "AWS Certified Solutions Architect - Professional (SAP-C02)試験に向けた設計戦略やAWSサービスの勉強ノート。"
 tags:          [infra, aws, certification, architecture]
 status:        stable
-stale_after:   2026-04-13T00:00:00Z
+stale_after:   2027-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2025-03-15T00:23:32Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:20:00Z
 sources:
   - id:        ref-1
     resource:  https://d1.awsstatic.com/ja_JP/training-and-certification/docs-sa-pro/AWS-Certified-Solutions-Architect-Professional_Exam-Guide.pdf

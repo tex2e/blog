@@ -4,6 +4,9 @@
 記事の新規作成・更新・鮮度検証・非推奨化を行った際は、`ruby scripts/okf.rb log` または手動追記で記録してください。
 
 ## 2026-12-31
+- **Verification**: [_posts/infra/2025-03-14-aws-solution-architect-professional.md](./_posts/infra/2025-03-14-aws-solution-architect-professional.md) — infraカテゴリ残り期限切れ7記事（aws-billing-console, aws-ec2-running-instances, aws-iam-deactivate-mfa, aws-s3api-createbucket, aws-developer-notes, aws-solution-architect-professional, router-rtx1000）を再検証しstale_afterを更新 (`antigravity/gemini`)
+- **Update**: [_posts/infra/2021-05-23-docker-privilege-escalation.md](./_posts/infra/2021-05-23-docker-privilege-escalation.md) — Rootless Docker/Podmanによる対策補足を追記し再検証 (`antigravity/gemini`)
+- **Update**: [_posts/infra/2022-10-25-aws-stop-ec2.md](./_posts/infra/2022-10-25-aws-stop-ec2.md) — AWS CLI v2推奨の補足を追記し再検証 (`antigravity/gemini`)
 - **Update**: [_posts/javascript/2020-03-05-bookmarklet-for-links.md](./_posts/javascript/2020-03-05-bookmarklet-for-links.md) — javascriptカテゴリ残り6記事（npm-install-without-sudo, command-prompt-user-select-none, webassembly-int32array, webassembly-aes-encrypt, PWA, bookmarklet-for-links）に補足追記し再検証 (`antigravity/gemini`)
 - **Update**: [_posts/javascript/2022-03-06-GDPR-and-google-analytics.md](./_posts/javascript/2022-03-06-GDPR-and-google-analytics.md) — GA4およびGoogle Consent Mode v2（ad_user_data/ad_personalization）注記を追記し再検証 (`antigravity/gemini`)
 - **Update**: [_posts/javascript/2021-03-13-vue-js-tutorial.md](./_posts/javascript/2021-03-13-vue-js-tutorial.md) — Vue 2 EOLおよびVue 3移行注記を追記し再検証 (`antigravity/gemini`)

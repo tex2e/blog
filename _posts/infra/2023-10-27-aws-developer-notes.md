@@ -5,10 +5,13 @@ type:          Book Chapter
 description:   "AWS Certified Developer Associate試験対策としてWell-ArchitectedやEC2などAWS主要サービスの要点をまとめた学習ノート。"
 tags:          [infra, aws, certification, study-notes]
 status:        stable
-stale_after:   2026-03-15T00:00:00Z
+stale_after:   2027-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2023-10-29T08:15:32Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:20:00Z
 sources:
   - id:        ref-1
     resource:  https://aws.amazon.com/jp/certification/certified-developer-associate/

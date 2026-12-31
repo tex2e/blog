@@ -5,10 +5,13 @@ type:          How-To
 description:   "dockerやlxdグループ権限を持つ非rootユーザが特権コンテナでホストのルートをマウントしroot権限を奪取する手法と対策。"
 tags:          [infra, docker, lxd, security, privilege-escalation]
 status:        stable
-stale_after:   2025-10-23T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-05-23T14:16:50Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:20:00Z
 sources:
   - id:        ref-1
     resource:  https://gtfobins.github.io/gtfobins/docker/
@@ -32,6 +35,8 @@ photoswipe:    false
 # sitemap: false
 # feed:    false
 ---
+
+> **対策の補足（2026年12月）**: 一般ユーザーへの `docker` / `lxd` グループ付与は事実上の root 権限付与に相当します。現代の環境では、Rootless Docker やルートレスの Podman を利用してデーモン権限を分離する構成が推奨されます。
 
 sudoを実行できないユーザでも、dockerグループに所属していれば、Dockerを使うことで権限昇格ができるようになります。
 LXDでも同様です。ここでは超軽量なAlpine Linuxを使ってroot権限に昇格する例を紹介します。

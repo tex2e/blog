@@ -5,10 +5,13 @@ type:          How-To
 description:   "AWS CLIのec2サブコマンドで起動中EC2インスタンスのID一覧をフィルタ取得し、インスタンスの起動と停止を行う方法。"
 tags:          [infra, aws, ec2, aws-cli]
 status:        stable
-stale_after:   2025-07-21T00:00:00Z
+stale_after:   2027-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2022-10-14T14:08:10Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:20:00Z
 sources:
   - id:        ref-1
     resource:  https://docs.aws.amazon.com/cli/latest/reference/ec2/

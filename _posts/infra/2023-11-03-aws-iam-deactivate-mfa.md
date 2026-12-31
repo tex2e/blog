@@ -5,10 +5,13 @@ type:          How-To
 description:   "AWS CLIでIAMユーザに紐づくMFAデバイスのARNを取得し、STS一時認証の有無それぞれで多要素認証を無効化する手順。"
 tags:          [infra, aws, iam, mfa, aws-cli]
 status:        stable
-stale_after:   2025-07-21T00:00:00Z
+stale_after:   2027-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2023-11-04T04:06:31Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:20:00Z
 sources:
   - id:        ref-1
     resource:  https://dev.classmethod.jp/articles/disable-iam-user-mfa-with-aws-cli/

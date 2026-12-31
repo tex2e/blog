@@ -6,10 +6,13 @@ type:          Troubleshooting
 description:   "AWSのIAMユーザで請求コンソールが表示されない問題に対し、ルートアカウントでのアクセス有効化と請求関連ポリシー付与手順を解説。"
 tags:          [infra, aws, iam, billing, troubleshooting]
 status:        stable
-stale_after:   2024-07-22T00:00:00Z
+stale_after:   2027-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2023-07-22T01:04:59Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:20:00Z
 sources:
   - id:        ref-1
     resource:  https://docs.aws.amazon.com/IAM/latest/UserGuide/tutorial_billing.html?icmpid=docs_iam_console
