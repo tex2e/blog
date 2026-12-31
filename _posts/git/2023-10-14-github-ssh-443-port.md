@@ -5,10 +5,13 @@ type:          Troubleshooting
 description:   "TCP/22番ポートが遮断された環境でssh.github.comの443番ポート経由でGitHubへSSH接続するための~/.ssh/config設定。"
 tags:          [git, github, ssh, network]
 status:        stable
-stale_after:   2026-10-14T00:00:00Z
+stale_after:   2027-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2023-10-14T04:14:48Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:20:00Z
 sources:
   - id:        ref-1
     resource:  https://docs.github.com/en/authentication/troubleshooting-ssh/using-ssh-over-the-https-port
@@ -42,7 +45,7 @@ GitHubでは22番ポートの代わりに443番ポートでもSSH接続するこ
 ssh -T -p 443 git@ssh.github.com
 ```
 
-接続できることを確認したら「~/.ssh/confg」に以下の設定を追加します（IdentityFileはGitHubのSSH公開鍵認証で使用している秘密鍵を指定してください）。
+接続できることを確認したら「~/.ssh/config」に以下の設定を追加します（IdentityFileはGitHubのSSH公開鍵認証で使用している秘密鍵を指定してください）。
 以下の設定を追加することで、github.com への通信が ssh.github.com に自動的に切り替わります。
 
 ```config
@@ -52,6 +55,8 @@ Host github.com
     IdentityFile ~/.ssh/id_ed25519
     User git
 ```
+
+Linux / macOS で設定ファイルを新規作成した場合は、パーミッションを `chmod 600 ~/.ssh/config` にしておきます（権限が広すぎると SSH が設定の読み込みを拒否します）。
 
 最後に、接続先を「github.com」にして通常通りSSH接続できればOKです。
 ```bash

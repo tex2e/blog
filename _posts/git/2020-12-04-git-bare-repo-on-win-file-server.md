@@ -1,14 +1,21 @@
 ---
 layout:        post
-title:         "Windows共有フォルダにGitベアレポジトリを作る"
+title:         "Windows共有フォルダにGitベアリポジトリを作る"
 type:          How-To
 description:   "新規サーバを立てずにWindowsのファイル共有フォルダ上にGitベアリポジトリを作成し、社内LANで共有運用する設定手順。"
 tags:          [git, windows, samba, bare-repository]
 status:        stable
-stale_after:   2025-03-13T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2020-12-09T12:00:42Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:20:00Z
+sources:
+  - id:        git-config-docs
+    resource:  https://git-scm.com/docs/git-config
+    title:     "Git - git-config Documentation"
 date:          2020-12-04
 category:      Git
 cover:         /assets/cover14.jpg
@@ -67,4 +74,16 @@ To //192.168.XX.XX/path/to/gitrepo
 
 GitHubやGitLabのようにブラウザで閲覧しながらMergeRequestを出すとかはできませんが、バージョン管理のバックアップ的な意味で作るのはありかもしれません。
 
+### 補足（Git 2.35.2 以降・デフォルトブランチ）
+
+- **所有者の不一致エラー（`detected dubious ownership`）**: Git 2.35.2 以降のセキュリティ強化により、Windows 共有フォルダ（SMB）上のリポジトリで `git` コマンドがエラーになることがあります。信頼できる社内共有リポジトリに限り、以下のコマンドで `safe.directory` に追加してください。
+  ```bash
+  git config --global --add safe.directory '//192.168.XX.XX/path/to/gitrepo'
+  ```
+- **デフォルトブランチ名**: 現在の Git の設定によっては初期ブランチが `main` になるため、`git push origin master` の部分は利用中のブランチ名（`main` または `master`）に読み替えてください。
+
 以上です。
+
+### 参考資料
+
+- [Git - git-config Documentation](https://git-scm.com/docs/git-config)

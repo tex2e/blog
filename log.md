@@ -4,6 +4,11 @@
 記事の新規作成・更新・鮮度検証・非推奨化を行った際は、`ruby scripts/okf.rb log` または手動追記で記録してください。
 
 ## 2026-12-31
+- **Update**: [_posts/git/2023-12-09-gitattributes.md](./_posts/git/2023-12-09-gitattributes.md) — タイトルを「リポジトリ」に統一し、core.attributesFile設定の補足を追記 (`antigravity/gemini`)
+- **Update**: [_posts/git/2023-10-14-github-ssh-443-port.md](./_posts/git/2023-10-14-github-ssh-443-port.md) — ~/.ssh/confgのタイポを修正し、chmod 600のパーミッション設定を追記 (`antigravity/gemini`)
+- **Update**: [_posts/git/2023-06-24-create-diff-zip.md](./_posts/git/2023-06-24-create-diff-zip.md) — 削除ファイル除外（--diff-filter=ACMR）、日本語ファイル名（core.quotepath=false）、スペース対策（-zとxargs -0）の注意点を追記 (`antigravity/gemini`)
+- **Verification**: [_posts/git/2023-04-01-ssh-known-hosts.md](./_posts/git/2023-04-01-ssh-known-hosts.md) — 2026年12月時点のGitHub公式SSHホスト鍵フィンガープリント（Ed25519/RSA/ECDSA）を再確認・追記 (`antigravity/gemini`)
+- **Update**: [_posts/git/2020-12-04-git-bare-repo-on-win-file-server.md](./_posts/git/2020-12-04-git-bare-repo-on-win-file-server.md) — タイトルを「ベアリポジトリ」に統一し、Git 2.35.2+のsafe.directory設定とmainブランチ補足を追記 (`antigravity/gemini`)
 - **Deprecation**: [_posts/git/2017-12-29-git-server-and-gitweb-on-centos7.md](./_posts/git/2017-12-29-git-server-and-gitweb-on-centos7.md) — CentOS 7 EOLに伴いdeprecated化し、AlmaLinux/Rocky LinuxやForgejo/Gitea/GitLab等の代替案・権限設定の注意を追記 (`antigravity/gemini`)
 - **Update**: [_posts/git/2020-07-19-github-dmca-takedown-notice.md](./_posts/git/2020-07-19-github-dmca-takedown-notice.md) — GitHub公式Docs URLを更新し、git filter-repo推奨とタグ強制pushの注記を追記 (`antigravity/gemini`)
 - **Update**: [_posts/git/2019-06-22-rewrite-author.md](./_posts/git/2019-06-22-rewrite-author.md) — 推奨ツールgit filter-repo --mailmapによるAuthor/Committer一括変更手順を追記し、旧filter-branch手順を非推奨表記に整理 (`antigravity/gemini`)

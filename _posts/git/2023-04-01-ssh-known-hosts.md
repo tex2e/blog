@@ -5,10 +5,13 @@ type:          Troubleshooting
 description:   "GitHubのSSHホスト鍵更新によりpullやpushでフィンガープリント不一致エラーが出た際のknown_hosts修正手順を解説。"
 tags:          [git, github, ssh, troubleshooting]
 status:        stable
-stale_after:   2026-04-02T00:00:00Z
+stale_after:   2027-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2023-04-01T02:25:12Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:20:00Z
 sources:
   - id:        ref-1
     resource:  https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/githubs-ssh-key-fingerprints
@@ -78,6 +81,12 @@ GitHubのSSH鍵のフィンガープリントは、GitHubの公式の以下の�
 [GitHub's SSH key fingerprints - GitHub Docs](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/githubs-ssh-key-fingerprints)
 
 2023年3月時点では、GitHubが対応している署名アルゴリズムは RSA、ECDSA、Ed25519 の3種類があります。
+（2026年12月時点でも GitHub 公式ドキュメントの SHA256 フィンガープリントは以下の通りです。変更されている可能性もあるため、`known_hosts` を編集する際は必ず最新の公式ページを確認してください。）
+
+- Ed25519: `SHA256:+DiY3wvvV6TuJJhbpZisF/zLDA0zPMSvHdkr4UvCOqU`
+- RSA: `SHA256:uNiVztksCsDhcc0u9e8BujQXVUpKZIDTMczCvj3tD2s`
+- ECDSA: `SHA256:p2QAMXNIC1TJYWeIOttrVc98/R1BUFWu3/LiyKgUfQM`
+
 そのため、以下の内容を ~/.ssh/known_hosts に貼り付けます。
 
 ```txt

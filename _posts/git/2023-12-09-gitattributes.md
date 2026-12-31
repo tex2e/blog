@@ -1,14 +1,17 @@
 ---
 layout:        post
-title:         "ローカルの全てのレポジトリに同じ.gitattributesを適用する方法"
+title:         "ローカルの全てのリポジトリに同じ.gitattributesを適用する方法"
 type:          How-To
 description:   "OS混在環境向けにCRLFやLFの改行コード設定を記した.gitattributesを全ローカルリポジトリへグローバル適用する方法。"
 tags:          [git, gitattributes, windows, linux]
 status:        stable
-stale_after:   2027-01-06T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2023-12-08T23:07:34Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:20:00Z
 sources:
   - id:        ref-1
     resource:  https://git-scm.com/docs/gitattributes
@@ -58,6 +61,8 @@ Windows端末で複数のOSで動くシステムを開発するときは、以�
     - `%userprofile%\.config\git\attributes`
 - Linux :
     - `$HOME/.config/git/attributes`
+
+別の場所に置きたい場合は、`git config --global core.attributesFile ~/.gitattributes` のように任意のパスを明示的に指定することもできます。
 
 以上です。
 
