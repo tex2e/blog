@@ -37,7 +37,7 @@ Parent: [All Categories](../index.md)
 - [BINDによるDNSサーバの構築](./2021-11-05-bind-dns-server.md) (`How-To | stable | stale_after: 2025-03-13`) — CentOSでBINDを用いたDNSサーバを構築し、正引き・逆引きゾーンの設定とdigやnslookupでの動作確認を行う手順を解説します。
 - [[Linux] タイムゾーンと時刻を手動で修正する](./2021-10-10-fix-date.md) (`How-To | stable | stale_after: 2027-07-28`) — NTPが使えないLinux環境においてtimedatectlとdate -sコマンドでタイムゾーンと現在時刻を手動設定する方法を解説します。
 - [Parallels 仮想環境のSSHサーバ設定](./2021-07-19-parallels-vms.md) (`How-To | stable | stale_after: 2025-03-13`) — macOSのParallels上でKali LinuxとFedoraにOpenSSHサーバとsudo権限付きユーザをセットアップする手順をまとめます。
-- [useradd, usermod によるLinuxグループへの追加](./2021-05-22-useradd-usermod.md) (`How-To | stable | stale_after: 2027-01-28`) — useradd -Gによる新規ユーザ作成時のグループ割り当てやusermod -aGによる既存ユーザへの追加方法と注意点を説明します。
+- [useradd, usermod によるLinuxグループへの追加](./2021-05-22-useradd-usermod.md) (`How-To | stable | stale_after: 2029-12-31`) — useradd -Gによる新規ユーザ作成時のグループ割り当てやusermod -aGによる既存ユーザへの追加方法と注意点を説明します。
 - [apt upgradeでセキュリティアップデートのみ適用する](./2021-05-21-install-only-security-updates.md) (`How-To | stable | stale_after: 2025-09-04`) — Ubuntuでapt upgradeの代わりにunattended-upgradeを使い、ドライランで確認しつつセキュリティ更新のみを適用する方法を説明します。
 - [[Kali Linux] 起動時に自動ログインできるように設定する](./2021-04-22-autologin.md) (`How-To | stable | stale_after: 2027-07-28`) — Kali Linuxでlightdmやgdm3の設定ファイルを修正し、起動時にパスワード入力なしで自動ログインさせる手順を解説します。
 - [OpenVASをKali Linuxにインストール](./2021-04-06-openvas-installation.md) (`How-To | stable | stale_after: 2025-03-13`) — Kali LinuxにOpenVAS(GVM)をインストールして初期セットアップ、ユーザ作成、脆弱性スキャンの実行までを行う手順を解説。

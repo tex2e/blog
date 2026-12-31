@@ -5,10 +5,13 @@ type:          How-To
 description:   "useradd -Gによる新規ユーザ作成時のグループ割り当てやusermod -aGによる既存ユーザへの追加方法と注意点を説明します。"
 tags:          [linux, user-management, useradd, usermod]
 status:        stable
-stale_after:   2027-01-28T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-05-23T13:39:25Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:45:00Z
 date:          2021-05-22
 category:      Linux
 cover:         /assets/cover14.jpg
@@ -46,6 +49,7 @@ sudo usermod -aG docker user1
 ```
 
 `cat /etc/group` で正しくユーザをグループに追加できたか確認できます。
+変更したグループ所属は、既存セッションには即座に反映されないため、再ログインするか `newgrp docker` 等を実行して反映させます。
 
 
 ### グループ所属確認

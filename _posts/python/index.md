@@ -5,7 +5,7 @@ Parent: [All Categories](../index.md)
 ## Articles (30)
 
 - [[Python] Irodori-TTSの音声生成速度とGPU](./2026-09-27-irodori-tts.md) (`How-To | stable | stale_after: 2027-09-27`) — 日本語音声合成モデルIrodori-TTSの導入手順とCPU・MPS・RTX 3060の合成速度比較、参照音声による声の統一方法を解説。
-- [[Python] LarkでMS-DOSコマンドの構文解析](./2025-11-22-msdoc-cmd-parser.md) (`Concept | stable | stale_after: 2027-01-13`) — PythonのパーサーライブラリLarkとEBNF文法定義grammar.larkを使い、MS-DOSコマンドを構文解析してASTを得る設計解説。
+- [[Python] LarkでMS-DOSコマンドの構文解析](./2025-11-22-msdoc-cmd-parser.md) (`Concept | stable | stale_after: 2027-12-31`) — PythonのパーサーライブラリLarkとEBNF文法定義grammar.larkを使い、MS-DOSコマンドを構文解析してASTを得る設計解説。
 - [[Python] argparseで引数名とプロパティ名を別名にする方法](./2025-09-22-argparse-add-argument-dest.md) (`How-To | stable | stale_after: 2028-09-23`) — Pythonのargparse.add_argumentでdest引数を指定し、コマンドライン引数名とNamespace上のプロパティ名を別名にする方法。
 - [[Python] サロゲートペアのバイト列を文字列に変換する方法](./2024-10-29-surrogate-pair.md) (`How-To | stable | stale_after: 2027-10-29`) — PythonでUTF-16のサロゲートペアを含む文字列やバイト列をencodeのsurrogatepass指定やdecodeで文字変換する方法。
 - [[Python] UTF8またはShiftJISでエンコードされたファイルの読み込み](./2024-06-21-read-file-sjis-or-utf8.md) (`How-To | stable | stale_after: 2027-06-22`) — UTF-8とShift-JISが混在するファイルをPythonで開く際に、UnicodeDecodeErrorの捕捉で文字コードを判別し読み込む方法。

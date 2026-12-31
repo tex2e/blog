@@ -5,10 +5,13 @@ type:          How-To
 description:   "findコマンドで特定ディレクトリを検索対象から除外するgrep -v、-not -path、-regex、-pruneの4通りの方法を解説。"
 tags:          [shell, bash, find, grep]
 status:        stable
-stale_after:   2027-01-03T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2023-08-22T12:29:02Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:45:00Z
 date:          2023-08-20
 category:      Shell
 cover:         /assets/cover14.jpg
@@ -39,7 +42,7 @@ find /path/to/dir/ -type f -not \( -path '/path/to/dir/backup/*' -o -path '/path
 ### find -regex
 複数のパスを除外する際に -o (OR演算子) で繋げると長くなりますが、正規表現でパスを指定できるとより簡潔にパスを除外できるようになります。
 -regex も -path と同様にパスを指定できますが、-regex は正規表現でパスを指定します。
-ただし、-regex を使うときは追加で -regextype で正規表現の種類を指定しないと意図しない正規表現になる可能性があります。
+ただし、-regex を使うときは追加で -regextype で正規表現の種類を指定しないと意図しない正規表現になる可能性があります（`-regextype` は GNU find のオプションです。macOS / BSD の `find` では `find -E` を使用します）。
 ```bash
 find /path/to/dir/ -type f -regextype egrep -not -regex '^/path/to/dir/(backup|error)/.*'
 ```

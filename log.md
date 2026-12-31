@@ -4,6 +4,11 @@
 記事の新規作成・更新・鮮度検証・非推奨化を行った際は、`ruby scripts/okf.rb log` または手動追記で記録してください。
 
 ## 2026-12-31
+- **Verification**: [_posts/misc/2026-01-25-ai-conference.md](./_posts/misc/2026-01-25-ai-conference.md) — 60日以内に期限到来する記事（ai-conference, regex-lookahead-lookbehind, personal-info-protection-law-2021, personal-identification-code）を再検証しstale_afterを更新 (`antigravity/gemini`)
+- **Update**: [_posts/linux/2021-05-22-useradd-usermod.md](./_posts/linux/2021-05-22-useradd-usermod.md) — グループ所属変更の再ログイン/newgrp反映注記を追記し再検証 (`antigravity/gemini`)
+- **Update**: [_posts/powershell/2022-04-12-Select-String.md](./_posts/powershell/2022-04-12-Select-String.md) — 誤記修正、PowerShell 7+/5.1の既定文字コード注記、Microsoft Learn URL更新を実施 (`antigravity/gemini`)
+- **Update**: [_posts/python/2025-11-22-msdoc-cmd-parser.md](./_posts/python/2025-11-22-msdoc-cmd-parser.md) — 冒頭の誤記「方法を概要を」を修正し再検証 (`antigravity/gemini`)
+- **Update**: [_posts/shell/2023-08-20-find-not-path.md](./_posts/shell/2023-08-20-find-not-path.md) — GNU find固有の-regextypeとmacOS/BSDのfind -E注記を追記し再検証 (`antigravity/gemini`)
 - **Update**: [_posts/security/2022-02-13-isc2-associate.md](./_posts/security/2022-02-13-isc2-associate.md) — 画像付き記事5件（isc2-associate, router-rtx1000, broaden-and-build-theory, multi-cursor-editing, nuget-cache-clear）でphotoswipeを有効化 (`antigravity/gemini`)
 - **Update**: [_posts/selinux/selinux-book/2022-02-27-1-access-control.md](./_posts/selinux/selinux-book/2022-02-27-1-access-control.md) — selinux-book全3章のdescriptionを充実化（45〜140文字目安に調整） (`antigravity/gemini`)
 - **Update**: [_posts/protocol/2019-11-13-draft-ietf-quic-transport.md](./_posts/protocol/2019-11-13-draft-ietf-quic-transport.md) — 7.3.1節のTODOをRFC 9000 Section 7.4.1の0-RTTトランスポートパラメータ要約で解消 (`antigravity/gemini`)

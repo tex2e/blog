@@ -11,7 +11,7 @@ Parent: [All Categories](../index.md)
 - [[Vim] 一括置換をする方法](./2023-11-17-vim-substitute.md) (`How-To | stable | stale_after: 2027-07-28`) — Vimのコマンドモードで:%s/による全行一括置換や末尾cフラグを用いた対話的確認付き置換を行うコマンド書式と各指定文字の意味を解説。
 - [同期元と同期先の両方にrsyncコマンドがないとエラーになる](./2023-11-14-rsync-on-remote-server.md) (`Troubleshooting | stable | stale_after: 2027-07-28`) — rsync実行時にcommand not foundエラーが出る原因はリモート側未導入であり、同期先へのインストールで解決できることを解説。
 - [シェルスクリプト実行で「無効なオプション」でエラー終了する時の対処法](./2023-11-12-bash-invalid-option.md) (`Troubleshooting | stable | stale_after: 2026-11-11`) — Windowsで作成したシェルスクリプト実行時にCRLF改行が原因で無効なオプションエラーが出る事象とLF変換による対処法を解説。
-- [findで特定パスを除外してファイル名を検索する方法](./2023-08-20-find-not-path.md) (`How-To | stable | stale_after: 2027-01-03`) — findコマンドで特定ディレクトリを検索対象から除外するgrep -v、-not -path、-regex、-pruneの4通りの方法を解説。
+- [findで特定パスを除外してファイル名を検索する方法](./2023-08-20-find-not-path.md) (`How-To | stable | stale_after: 2029-12-31`) — findコマンドで特定ディレクトリを検索対象から除外するgrep -v、-not -path、-regex、-pruneの4通りの方法を解説。
 - [sedでBOM付きUTF-8からBOMを削除する](./2023-04-09-remove-utf8-bom.md) (`How-To | stable | stale_after: 2029-12-31`) — sedコマンドで先頭のバイト列xEFxBBxBFを置換し、複数テキストファイルからUTF-8のBOMを一括削除する方法。
 - [iconvでエンコードをUTF16をUTF8に変換する](./2023-04-08-convert-utf16-to-utf8.md) (`How-To | stable | stale_after: 2026-04-09`) — fileコマンドでUTF-16LEを判定し、iconvを使って複数テキストファイルの文字コードをUTF-8へ一括変換する手順。
 - [awkでCSVのN番目の列だけを置換する](./2023-04-07-replace-nth-item-in-csv.md) (`How-To | stable | stale_after: 2026-04-09`) — awkコマンドの-F、OFS、gsubを使い、CSVやタブ区切りファイルで指定したN番目の列だけを置換する方法を解説。

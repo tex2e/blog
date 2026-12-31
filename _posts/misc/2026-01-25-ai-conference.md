@@ -5,10 +5,13 @@ type:          How-To
 description:   "GeminiのGem機能を使い、哲学や歴史、科学など多彩な専門家ペルソナに与えられたテーマを議論させるプロンプト作成例を紹介します。"
 tags:          [misc, ai, gemini, prompt-engineering]
 status:        stable
-stale_after:   2027-01-25T00:00:00Z
+stale_after:   2027-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2026-01-25T09:08:33Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:45:00Z
 sources:
   - id:        ref-1
     resource:  https://happiness-planet.org/service/fira/

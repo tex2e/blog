@@ -8,7 +8,7 @@ Parent: [All Categories](../index.md)
 - [Open Knowledge Format (OKF) の解説とブログへの導入](./2026-11-14-open-knowledge-format.md) (`Concept | stable | stale_after: 2027-11-14`) — Google CloudのOpen Knowledge Format (OKF v0.2)の仕組みと、600本以上の記事を持つ個人ブログをAIで自律保守できる知識ベースへ整備した経緯・設計を解説します。
 - [Claude Code・Codex・Antigravityでリポジトリのスキルを共有する](./2026-10-23-share-agent-skills.md) (`How-To | stable | stale_after: 2027-10-23`) — Claude Code、Codex、Antigravityで.agents/skillsとシンボリックリンクによりスキルを共有する手順を示します。
 - [AIと生きる：思考を止めるな、加速させよ](./2026-03-08-ai-accelerates-thinking.md) (`Essay | stable`) — 生成AIへの過度な依存による認知的負債を避け、批判的思考や望ましい困難を通じて思考を加速させるAIとの向き合い方を論じます。
-- [AIに「異能たちの会議」をさせる](./2026-01-25-ai-conference.md) (`How-To | stable | stale_after: 2027-01-25`) — GeminiのGem機能を使い、哲学や歴史、科学など多彩な専門家ペルソナに与えられたテーマを議論させるプロンプト作成例を紹介します。
+- [AIに「異能たちの会議」をさせる](./2026-01-25-ai-conference.md) (`How-To | stable | stale_after: 2027-12-31`) — GeminiのGem機能を使い、哲学や歴史、科学など多彩な専門家ペルソナに与えられたテーマを議論させるプロンプト作成例を紹介します。
 - [2025年振り返り](./2025-12-27-looking-back-2025.md) (`Essay | stable`) — 次期プロダクトのクラウド最適化開発やSoftware Designでの暗号連載、AI活用による原稿レビューなど2025年を振り返ります。
 - [AIが情報を要約する現代において私たちが記事を書く意味とは](./2025-11-03-blog-writing-and-ai.md) (`Essay | stable`) — AIが知識を即座に要約する現代において、実体験や感情、洞察に基づく人間らしい記事を技術ブログに書き続ける意義を考察します。
 - [2024年振り返り](./2024-12-28-looking-back-2024.md) (`Essay | stable`) — 3日かかった移行処理をバイナリ処理と並列化で3時間に短縮した開発やメンター活動など、2024年の仕事と私生活を振り返ります。

@@ -5,10 +5,13 @@ type:          Concept
 description:   "PythonのパーサーライブラリLarkとEBNF文法定義grammar.larkを使い、MS-DOSコマンドを構文解析してASTを得る設計解説。"
 tags:          [python, lark, parser, batch]
 status:        stable
-stale_after:   2027-01-13T00:00:00Z
+stale_after:   2027-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2025-11-22T03:51:25Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:45:00Z
 sources:
   - id:        ref-1
     resource:  https://github.com/tex2e/msdos-cmd-parser
@@ -27,7 +30,7 @@ photoswipe:    false
 
 一見単純に見えるMS-DOSのバッチファイル（CMDスクリプト）ですが、その裏側にはリダイレクト、変数展開、特殊文字のエスケープといった複雑なルールが隠されています。
 このような独自の文法を持つテキストをプログラムで正確に扱うには、構文解析が不可欠です。
-この記事では、Pythonの強力なパーサーライブラリ **Lark** を使い、MS-DOSコマンドの構文解析器（パーサー）をゼロから構築した方法を概要を説明します。
+この記事では、Pythonの強力なパーサーライブラリ **Lark** を使い、MS-DOSコマンドの構文解析器（パーサー）をゼロから構築した方法の概要を説明します。
 
 文法定義ファイル `grammar.lark` の書き方から、`if` や `for` といった制御構文、`set` や `echo` などの基本コマンド、さらには解析の難所である引数やリダイレクトの扱いまで、具体的なコード例と生成される構文木（AST）を交えながら説明していきます。
 

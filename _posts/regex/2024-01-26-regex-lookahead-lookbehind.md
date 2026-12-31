@@ -5,10 +5,13 @@ type:          Reference
 description:   "文字列を消費せず前後の条件を判定する正規表現の先読み・否定先読み・後読み・否定後読みの構文と具体例を一覧で解説。"
 tags:          [regex, lookaround, programming]
 status:        stable
-stale_after:   2027-01-27T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2024-01-27T07:48:06Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:45:00Z
 sources:
   - id:        ref-1
     resource:  https://amzn.to/3IxSBV4

@@ -5,10 +5,13 @@ type:          Concept
 description:   "個人情報保護法における匿名加工情報と仮名加工情報の定義、加工基準や加工手法、第三者提供などの規律の違いを解説します。"
 tags:          [security, privacy, appi, data-anonymization]
 status:        stable
-stale_after:   2027-02-04T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2022-10-30T14:16:12Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:45:00Z
 sources:
   - id:        ref-1
     resource:  https://elaws.e-gov.go.jp/document?lawid=415AC0000000057

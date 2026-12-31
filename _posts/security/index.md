@@ -4,8 +4,8 @@ Parent: [All Categories](../index.md)
 
 ## Articles (18)
 
-- [個人情報保護法における個人識別符号とは](./2024-02-04-personal-identification-code.md) (`Concept | stable | stale_after: 2027-02-04`) — 個人情報保護法における「特定」と「識別」の違いを整理し、個人識別符号の定義や該当例、判断基準について解説します。
-- [個人情報保護法における匿名加工情報と仮名加工情報](./2022-10-30-personal-info-protection-law-2021.md) (`Concept | stable | stale_after: 2027-02-04`) — 個人情報保護法における匿名加工情報と仮名加工情報の定義、加工基準や加工手法、第三者提供などの規律の違いを解説します。
+- [個人情報保護法における個人識別符号とは](./2024-02-04-personal-identification-code.md) (`Concept | stable | stale_after: 2029-12-31`) — 個人情報保護法における「特定」と「識別」の違いを整理し、個人識別符号の定義や該当例、判断基準について解説します。
+- [個人情報保護法における匿名加工情報と仮名加工情報](./2022-10-30-personal-info-protection-law-2021.md) (`Concept | stable | stale_after: 2029-12-31`) — 個人情報保護法における匿名加工情報と仮名加工情報の定義、加工基準や加工手法、第三者提供などの規律の違いを解説します。
 - [ブログ記事を書いてCPEを申請する](./2022-03-18-cpe-credit-blog.md) (`How-To | stable | stale_after: 2027-12-31`) — ISC2準会員向けに、専門ブログ記事の執筆を「専門的な活動による貢献」として10 CPEクレジット申請するWeb手順を解説します。
 - [アセンブリ言語を読むための基礎知識](./2022-02-26-assembly-language.md) (`Reference | stable | stale_after: 2025-03-13`) — x86系アセンブリ言語を読むための主要レジスタやEFLAGS、基本命令、関数呼び出し規約、静的解析向けWindows APIを整理したリファレンスです。
 - [CISSP合格後のISC2アソシエイト (準会員) の登録手順](./2022-02-13-isc2-associate.md) (`How-To | stable | stale_after: 2027-12-31`) — CISSP試験合格後に実務経験が不足している場合に行う、ISC2アソシエイト（準会員）のオンライン承認申請と年会費支払いの手順を解説します。

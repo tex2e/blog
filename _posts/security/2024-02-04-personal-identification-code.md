@@ -5,10 +5,13 @@ type:          Concept
 description:   "個人情報保護法における「特定」と「識別」の違いを整理し、個人識別符号の定義や該当例、判断基準について解説します。"
 tags:          [security, privacy, appi, personal-identification-code]
 status:        stable
-stale_after:   2027-02-04T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2024-02-04T02:30:32Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:45:00Z
 sources:
   - id:        ref-1
     resource:  https://kokkai.ndl.go.jp/simple/txt/118904889X00420150508/15

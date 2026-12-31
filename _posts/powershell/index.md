@@ -23,7 +23,7 @@ Parent: [All Categories](../index.md)
 - [[PowerShell] 標準出力に色付けをする (Write-Host)](./2022-04-15-Write-Host-Color.md) (`How-To | stable | stale_after: 2027-07-28`) — PowerShellのWrite-Hostコマンドレットで-ForegroundColorと-BackgroundColorを指定し出力文字に色を付ける方法を解説します。
 - [PowerShellでファイル内の文字列置換 (sed -i) をする](./2022-04-14-sed.md) (`How-To | stable | stale_after: 2026-09-17`) — PowerShellでGet-Contentと-replace、Set-Contentを組み合わせてsed -i相当のファイル内文字列置換を行う手順と注意点を解説します。
 - [PowerShellでhead, tail (Get-Content) を使う](./2022-04-13-Get-Content-TotalCount-Tail.md) (`Reference | stable | stale_after: 2025-04-13`) — Linuxのheadやtailコマンド相当の先頭行・末尾行取得をPowerShellのGet-Contentの-TotalCountと-Tailで行う方法を説明します。
-- [PowerShellでgrep (Select-String) を使う](./2022-04-12-Select-String.md) (`Reference | stable | stale_after: 2027-01-26`) — Linuxのgrepにおける再帰検索や否定マッチ、大文字小文字区別、エンコーディング指定をPowerShellのSelect-Stringで行う対応集です。
+- [PowerShellでgrep (Select-String) を使う](./2022-04-12-Select-String.md) (`Reference | stable | stale_after: 2029-12-31`) — Linuxのgrepにおける再帰検索や否定マッチ、大文字小文字区別、エンコーディング指定をPowerShellのSelect-Stringで行う対応集です。
 - [[PowerShell] Map, Filter, Reduceの使い方](./2022-04-11-map-filter-reduce.md) (`How-To | stable | stale_after: 2027-07-28`) — PowerShellでforeachやwhere、スクリプトブロックのbegin・process・endを用いてMap・Filter・Reduceを実装する方法を示します。
 - [[PowerShell] 関数とパイプラインの使い方](./2022-04-10-function.md) (`Reference | stable | stale_after: 2027-10-15`) — PowerShellにおける関数定義、paramや参照渡し、戻り値の仕様、begin・process・endブロック、高階関数を解説します。
 - [[PowerShell] 自動変数の使い方](./2022-04-09-automatic-variables.md) (`Reference | stable | stale_after: 2027-07-28`) — PowerShellで自動的に定義される$_や$args、$Error、$matches、$profileなどの自動変数の意味と用途をまとめます。
