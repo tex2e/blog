@@ -5,10 +5,13 @@ type:          How-To
 description:   "PrintNightmare脆弱性（CVE-2021-34527）への回避策として、PowerShellでPrint Spoolerサービスを停止・無効化する手順を解説。"
 tags:          [windows, cve, powershell, security]
 status:        stable
-stale_after:   2025-07-28T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2021-11-14T01:47:23Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T07:10:00Z
 sources:
   - id:        ref-1
     resource:  https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-34527

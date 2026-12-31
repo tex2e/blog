@@ -4,6 +4,9 @@
 記事の新規作成・更新・鮮度検証・非推奨化を行った際は、`ruby scripts/okf.rb log` または手動追記で記録してください。
 
 ## 2026-12-31
+- **Verification**: [_posts/windows/2022-10-05-aws-ec2-windows-server-timezone.md](./_posts/windows/2022-10-05-aws-ec2-windows-server-timezone.md) — Windowsカテゴリ残り記事（aws-ec2-windows-server-timezone, printnightmare）を再検証しstale_afterを更新 (`antigravity/gemini`)
+- **Update**: [_posts/windows/2020-05-12-mac-unzip-windows-file.md](./_posts/windows/2020-05-12-mac-unzip-windows-file.md) — 近年のmacOS標準アーカイブユーティリティとunarの補足を追記し再検証 (`antigravity/gemini`)
+- **Update**: [_posts/windows/2022-08-06-RDP-from-macos.md](./_posts/windows/2022-08-06-RDP-from-macos.md) — Microsoft Remote DesktopのWindows App改称（2024年9月）注記とMicrosoft Learn URL更新を実施 (`antigravity/gemini`)
 - **Verification**: [_posts/regex/2016-09-23-regex-extract-inside-quotation.md](./_posts/regex/2016-09-23-regex-extract-inside-quotation.md) — 正規表現パターン（regex-extract-inside-quotation, regex-perl-replace-matched-text）を再検証しstale_afterを更新 (`antigravity/gemini`)
 - **Update**: [_posts/regex/2023-01-29-regex-extract-html-comment.md](./_posts/regex/2023-01-29-regex-extract-html-comment.md) — 複数行コメント抽出におけるdotAll（sフラグ）の注記を追記し再検証 (`antigravity/gemini`)
 - **Update**: [_posts/regex/2017-02-19-regex-perl6.md](./_posts/regex/2017-02-19-regex-perl6.md) — Perl 6のRaku改称（2019年10月）注記を追記し再検証 (`antigravity/gemini`)
