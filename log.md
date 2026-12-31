@@ -4,6 +4,7 @@
 記事の新規作成・更新・鮮度検証・非推奨化を行った際は、`ruby scripts/okf.rb log` または手動追記で記録してください。
 
 ## 2026-12-31
+- **Deprecation**: [_posts/java/2022-01-23-tomcat-security-manager.md](./_posts/java/2022-01-23-tomcat-security-manager.md) — JDK 24（JEP 486）でのSecurity Manager恒久的無効化およびTomcat 10.1/11でのサポート削除に伴いdeprecated化し、OS/コンテナ分離への誘導を追記 (`antigravity/gemini`)
 - **Update**: [_posts/git/2016-05-21-check-if-inside-git-repo.md](./_posts/git/2016-05-21-check-if-inside-git-repo.md) — タイトル表記を「レポジトリ」から「リポジトリ」に統一 (`antigravity/gemini`)
 - **Update**: [_posts/keyboard/2021-04-05-xmodmap-err.md](./_posts/keyboard/2021-04-05-xmodmap-err.md) — タイトル内のHTML改行タグ（<br>）を削除 (`antigravity/gemini`)
 - **Update**: [_posts/selinux/2021-10-20-selinux-and-php-backdoor.md](./_posts/selinux/2021-10-20-selinux-and-php-backdoor.md) — タイトル内のHTML改行タグ（<br>）を削除 (`antigravity/gemini`)

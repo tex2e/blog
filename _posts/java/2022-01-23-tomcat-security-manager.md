@@ -4,15 +4,20 @@ title:         "Tomcatでwarのexec実行やネットワーク接続を禁止す
 type:          How-To
 description:   "Tomcatのセキュリティマネージャを有効化してwarアプリのコマンド実行やネットワーク接続権限を制限する設定方法。"
 tags:          [java, tomcat, security-manager, security]
-status:        stable
-stale_after:   2023-03-13T00:00:00Z
+status:        deprecated
 generated:
   by:          human:tex2e
   at:          2022-01-24T13:24:55Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:20:00Z
 sources:
   - id:        ref-1
     resource:  https://tomcat.apache.org/tomcat-9.0-doc/security-manager-howto.html
     title:     "Apache Tomcat 9 -- Security Manager How-To"
+  - id:        jep-486
+    resource:  https://openjdk.org/jeps/486
+    title:     "JEP 486: Permanently Disable the Security Manager"
 date:          2022-01-23
 category:      Java
 cover:         /assets/cover14.jpg
@@ -24,6 +29,8 @@ photoswipe:    false
 # sitemap: false
 # feed:    false
 ---
+
+> **追記（2026年12月）**: Java の Security Manager は JDK 17（JEP 411）で非推奨となり、**JDK 24（[JEP 486](https://openjdk.org/jeps/486)）で恒久的に無効化**されました（`-Djava.security.manager` 指定時は起動に失敗し、`System.setSecurityManager` も `UnsupportedOperationException` を投げます）。Apache Tomcat 10.1 / 11 でもセキュリティマネージャのサポートは削除されています。現在の環境では、JVM 内のサンドボックスではなくコンテナ・VM・SELinux・`seccomp` 等の OS/インフラ層での分離を利用してください（例: [Log4j2の脆弱性がSELinuxで防げるかを検証する](./log4j2-vuln-and-selinux)）。以下は 2022 年当時の検証記録です。
 
 Tomcatのセキュリティマネージャを有効にして、Tomcatを起動することで、各jarファイルが実行できる権限を制限することができます。
 
@@ -72,4 +79,5 @@ tomcat   14572  0.7  7.7 1426120 79028 ?       Ssl  12:00   0:11 java -Dlog4j.co
 
 #### 参考文献
 - [Apache Tomcat 9 -- Security Manager How-To](https://tomcat.apache.org/tomcat-9.0-doc/security-manager-howto.html)
+- [JEP 486: Permanently Disable the Security Manager](https://openjdk.org/jeps/486)
 
