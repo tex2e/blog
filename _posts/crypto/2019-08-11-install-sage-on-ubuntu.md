@@ -4,11 +4,13 @@ title:         "SageMathをUbuntu 16.04にインストール"
 type:          How-To
 description:   "Ubuntu 16.04へPPA経由でSageMathをインストールし、暗いターミナル向けにコンソール配色を変更する手順を解説。"
 tags:          [crypto, sagemath, ubuntu, installation]
-status:        stable
-stale_after:   2024-09-10T00:00:00Z
+status:        deprecated
 generated:
   by:          human:tex2e
   at:          2019-08-11T02:24:59Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:20:00Z
 sources:
   - id:        ref-1
     resource:  https://web.archive.org/web/20210816123743/https://www.unixmen.com/install-sage-on-ubuntu/
@@ -24,6 +26,8 @@ redirect_from: /linux/install-sage-on-ubuntu
 comments:      true
 published:     true
 ---
+
+> **追記（2026年12月）**: Ubuntu 16.04 の標準サポートは終了しており、PPA (`ppa:aims/sagemath`) も廃止済みです。また Ubuntu 24.04 では公式 apt リポジトリから `sagemath` パッケージが除外されたため、現在の SageMath 公式推奨のインストール方法は Miniforge / `conda-forge` 経由（`conda create -n sage sage`）です。以下は 2019 年当時の記録です。
 
 SageMath (セイジ) とは数学の幅広い処理を行うソフトウェアのことです。
 暗号をやっている者としては、このソフトを持ち歩いて、いつでも楕円曲線に関する計算をできるようにしておきたいものです。

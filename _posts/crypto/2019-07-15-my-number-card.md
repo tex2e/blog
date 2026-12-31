@@ -5,10 +5,13 @@ type:          Concept
 description:   "マイナンバーカードの券面偽造対策、ICチップ規格、4つのカードAP、公的個人認証の電子証明書と利用上の注意点を解説。"
 tags:          [crypto, mynumber-card, jpki, pki, smartcard]
 status:        stable
-stale_after:   2026-04-23T00:00:00Z
+stale_after:   2027-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2019-07-15T10:26:40Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:20:00Z
 sources:
   - id:        ref-1
     resource:  https://www.mhlw.go.jp/stf/newpage_08277.html
@@ -28,6 +31,12 @@ sources:
   - id:        ref-6
     resource:  https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/168c651a-a326-4f2d-8a8f-1fe58d205425/20220317_meeting_mynumber_outline_02.pdf
     title:     "マイナンバー制度の利活用について \\| デジタル庁"
+  - id:        digital-mynumber
+    resource:  https://www.digital.go.jp/policies/mynumber
+    title:     "マイナンバー（個人番号）制度・マイナンバーカード｜デジタル庁"
+  - id:        digital-iphone-mynumbercard
+    resource:  https://services.digital.go.jp/mynumbercard-iphone/
+    title:     "iPhoneのマイナンバーカード｜デジタル庁"
 date:          2019-07-15
 category:      Crypto
 author:        tex2e
@@ -205,6 +214,15 @@ J-LISによると、次のような利用方法を想定しているようです
 [^mynumber_faq_07]: [よくある質問：今後のスケジュール等について｜デジタル庁](https://www.digital.go.jp/policies/mynumber_faq_07/)
 <!-- markdown-link-check-enable -->
 
+### 2024〜2026年の主な制度・技術動向（追記）
+
+上記スケジュールで掲げられていた施策のうち、主要な項目が以下のように順次開始されています。
+
+- **2024年12月2日（健康保険証の移行）**: 従来の健康保険証の新規発行が終了し、マイナ保険証を基本とする仕組みへ移行しました。
+- **2025年3月24日（マイナ免許証の運用開始）**: マイナンバーカードの IC チップに運転免許情報を記録するマイナ免許証の運用が全国で開始され、住所変更等のワンストップ化が進みました。
+- **2025年6月24日（iPhoneのマイナンバーカード提供開始）**: Apple ウォレットにマイナンバーカード機能を搭載できるサービスが始まりました。Android のスマホ用電子証明書に続き、iPhone でも生体認証（Face ID / Touch ID）を用いてマイナポータルへのログイン、コンビニ証明書交付、マイナ保険証対応医療機関での受付等が可能になっています。
+- **次期マイナンバーカードに向けた検討**: デジタル庁を中心に、安全性・デザイン・券面記載事項および IC チップ性能の見直しを視野に入れた次期カードへの移行検討が進められています。
+
 今後、政府にはマイナンバーカードを基盤とした安全で利便性の高いデジタル社会と効率的な行政の構築を目指してもらいたいと思っています。
 
 以上です。
@@ -223,6 +241,8 @@ J-LISによると、次のような利用方法を想定しているようです
 
 
 #### 参考文献
+- [マイナンバー（個人番号）制度・マイナンバーカード｜デジタル庁](https://www.digital.go.jp/policies/mynumber)
+- [iPhoneのマイナンバーカード｜デジタル庁](https://services.digital.go.jp/mynumbercard-iphone/)
 - [J-LIS 利用者クライアントソフトに係る技術仕様について](https://www.j-lis.go.jp/jpki/procedure/procedure1_2_3.html)
 - [雑誌FUJITSU 2017-7月号 マイナンバー - 富士通](https://www.fujitsu.com/jp/about/resources/publications/magazine/backnumber/vol68-4.html)
 - [マイナンバーカードの疑問に答えます \| 衆議院議員 河野太郎公式サイト](https://www.taro.org/2022/10/%e3%83%9e%e3%82%a4%e3%83%8a%e3%83%b3%e3%83%90%e3%83%bc%e3%82%ab%e3%83%bc%e3%83%89%e3%81%ae%e7%96%91%e5%95%8f%e3%81%ab%e7%ad%94%e3%81%88%e3%81%be%e3%81%99.php)

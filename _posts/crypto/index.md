@@ -28,7 +28,7 @@ Parent: [All Categories](../index.md)
 - [離散対数問題に対する攻撃手法 (Python & SageMath)](./2020-12-09-DLP.md) (`Concept | stable`) — 有限体上の離散対数問題（DLP）に対するBSGS法・Pollardのrho法・Pohlig-Hellman法・指数計算法の理論と実装を解説。
 - [素数位数となる楕円曲線のパラメータ生成](./2020-11-23-elliptic-curves-of-prime-order.md) (`How-To | stable`) — Pohlig-Hellman法への対策として素数位数となる有限体上の楕円曲線パラメータをSageMathで生成する方法と実例集。
 - [フェルマーの素因数分解](./2020-09-14-fermat-factorization-method.md) (`Concept | stable`) — 平方根に近い素因数を持つ合成数を平方数の差N=x^2-y^2で表して分解するフェルマーの素因数分解とgmpy2実装を解説。
-- [SageMathをUbuntu 20.04にインストール](./2020-09-13-install-sage-on-ubuntu20.04.md) (`How-To | stable | stale_after: 2025-03-13`) — Ubuntu 20.04で古いPPAエラーを回避してaptからSageMathをインストールし、コンソール配色を変更する手順。
+- [SageMathをUbuntu 20.04にインストール](./2020-09-13-install-sage-on-ubuntu20.04.md) (`How-To | deprecated`) — Ubuntu 20.04で古いPPAエラーを回避してaptからSageMathをインストールし、コンソール配色を変更する手順。
 - [LWE格子暗号による加法準同型性](./2020-03-28-lwe-additively-homomorphic.md) (`Concept | stable`) — 平文空間Z_8におけるLWE格子暗号の暗号化と暗号文同士の加算による加法準同型性の仕組みとPython実装を解説。
 - [LWE格子暗号による暗号化・復号](./2020-03-27-lwe-encrypt.md) (`Concept | stable`) — Regev・Peikert方式に基づくLWE格子暗号の1ビットおよび複数ビット暗号化・復号アルゴリズムとNumPy実装を解説。
 - [ナップザック暗号](./2020-03-23-knapsack-cryptosystem.md) (`Concept | stable`) — 部分和問題と超増加数列を用いたナップザック暗号（Merkle-Hellman暗号）の構成と、解読された安全性上の理由を解説。
@@ -40,7 +40,7 @@ Parent: [All Categories](../index.md)
 - [Miller-Rabin素数判定法](./2020-02-20-miller-rabin-test.md) (`Concept | stable`) — 確率的素数判定アルゴリズムであるMiller-Rabin素数判定法の手順、誤判定確率の評価、およびPython実装を解説。
 - [中国人剰余定理](./2020-02-17-crt.md) (`Concept | stable`) — 中国人剰余定理の数学的定義と連立合同方程式を解くアルゴリズムを説明し、孫子算経を例にPython実装を解説。
 - [ヴェイユペアリングと3者間DH鍵共有](./2020-02-16-weil-pairing.md) (`Concept | stable`) — nねじれ群とヴェイユペアリングの性質、Balasubramanian-Koblitzの定理、および3者間DH鍵共有のSageMath実装を解説。
-- [楕円曲線上の加算・2倍算のグラフを作成する](./2020-02-14-graph-of-point-addition-on-EC.md) (`How-To | stable | stale_after: 2024-09-03`) — SageMathのnotebook上で楕円曲線上の点の加算と2倍算を対話的にグラフ描画するワークシートの作成手順を解説。
+- [楕円曲線上の加算・2倍算のグラフを作成する](./2020-02-14-graph-of-point-addition-on-EC.md) (`How-To | stable | stale_after: 2029-12-31`) — SageMathのnotebook上で楕円曲線上の点の加算と2倍算を対話的にグラフ描画するワークシートの作成手順を解説。
 - [有限体Fp上の楕円曲線のグラフ](./2020-02-10-elliptic-curve-over-fp.md) (`Concept | stable`) — 実数体上と有限体Fp上の楕円曲線のグラフを複数のパラメータでSageMath描画し、離散的な点集合になる様子を比較。
 - [ヒル暗号をPythonで実装する](./2019-12-18-hill-cipher.md) (`Concept | stable`) — 線形代数の行列演算に基づく古典暗号「ヒル暗号」の定義、暗号化・復号の例、Python実装および安全性の課題を解説。
 - [ガロア拡大体 GF(2^m) のベクトル表現](./2019-12-15-galois-extension-field.md) (`Reference | stable`) — ガロア拡大体GF(2^4)およびGF(2^8)のべき表現・多項式表現・ベクトル表現の対応一覧表とSageMath生成コードを掲載。
@@ -48,14 +48,14 @@ Parent: [All Categories](../index.md)
 - [剰余の逆元 (modinv) の手計算](./2019-12-04-calc-modinv-by-hand.md) (`How-To | stable`) — 連立一次合同式の係数の差が1になるよう式変形して、剰余の乗法逆元（modinv）を手計算で求める手順を解説。
 - [アルファベット出現率](./2019-12-01-letter-frequency.md) (`Reference | stable`) — 暗号解読の頻度解析やカシスキーテストで用いられる英語アルファベット1〜3文字の出現率一覧表をまとめたリファレンス。
 - [[ProVerif] WPA3プロトコルの安全性を検証する](./2019-09-17-proverif-wpa2-and-wpa3.md) (`How-To | stable | stale_after: 2027-08-07`) — 形式検証ツールProVerifの記法を解説し、WPA2とWPA3の秘匿性・認証・オフライン攻撃耐性・前方秘匿性を検証。
-- [WPA3 の規格と脆弱性](./2019-09-06-wifi-wpa3.md) (`Concept | stable | stale_after: 2026-07-09`) — Wi-Fi暗号化規格WPA3のSAE（Dragonfly鍵交換）、Hunting and Pecking、既知の脆弱性とCNSA準拠を解説。
+- [WPA3 の規格と脆弱性](./2019-09-06-wifi-wpa3.md) (`Concept | stable | stale_after: 2027-12-31`) — Wi-Fi暗号化規格WPA3のSAE（Dragonfly鍵交換）、Hunting and Pecking、既知の脆弱性とCNSA準拠を解説。
 - [[ProVerif] MacOSにProVerifをインストールする](./2019-09-02-install-proverif-on-macos.md) (`How-To | stable | stale_after: 2027-08-07`) — macOSへHomebrewとOPAMでProVerifをインストールする手順と、lablgtkのlibffiエラー解消法を解説。
 - [Tonelli-Shanks Algorithm](./2019-08-15-tonelli-shanks-algorithm.md) (`Concept | stable`) — 奇素数を法とする平方剰余の平方根を求めるTonelli-ShanksアルゴリズムのPython実装とテスト例を紹介。
 - [ラグランジュの定理と群の位数](./2019-08-11-lagranges-theorem.md) (`Concept | stable`) — 有限群におけるラグランジュの定理を説明し、楕円曲線上の点が生成する巡回部分群の位数の性質を具体例で解説。
-- [SageMathをUbuntu 16.04にインストール](./2019-08-11-install-sage-on-ubuntu.md) (`How-To | stable | stale_after: 2024-09-10`) — Ubuntu 16.04へPPA経由でSageMathをインストールし、暗いターミナル向けにコンソール配色を変更する手順を解説。
+- [SageMathをUbuntu 16.04にインストール](./2019-08-11-install-sage-on-ubuntu.md) (`How-To | deprecated`) — Ubuntu 16.04へPPA経由でSageMathをインストールし、暗いターミナル向けにコンソール配色を変更する手順を解説。
 - [ルジャンドル記号による楕円曲線の位数計算](./2019-08-10-order-of-elliptic-curve.md) (`Concept | stable`) — ルジャンドル記号を用いて有限体上の楕円曲線の位数（曲線上の全点の個数）を計算する数式とPython実装を解説。
 - [平方剰余とルジャンドル記号とヤコビ記号](./2019-08-09-legendre-and-jacobi-symbls.md) (`Concept | stable`) — 平方剰余の判定に用いるオイラーの規準・ルジャンドル記号・ヤコビ記号の定義と、平方剰余の相互法則に基づくPython実装を解説。
-- [マイナンバーカードの技術仕様](./2019-07-15-my-number-card.md) (`Concept | stable | stale_after: 2026-04-23`) — マイナンバーカードの券面偽造対策、ICチップ規格、4つのカードAP、公的個人認証の電子証明書と利用上の注意点を解説。
+- [マイナンバーカードの技術仕様](./2019-07-15-my-number-card.md) (`Concept | stable | stale_after: 2027-12-31`) — マイナンバーカードの券面偽造対策、ICチップ規格、4つのカードAP、公的個人認証の電子証明書と利用上の注意点を解説。
 - [誕生日攻撃 (Birthday Attack)](./2019-06-12-birthday-attack.md) (`Concept | stable`) — 誕生日のパラドックスの確率導出から、ハッシュ関数の衝突を探索する誕生日攻撃の計算量を数式で解説。
 - [数論変換(NTT)による有限体上の多項式環の乗算](./2019-05-31-ntt-polynomial-multiplication.md) (`Concept | stable`) — 数論変換（NTT）と高速フーリエ変換を用いて有限体上の多項式環の乗算を高速化する手順とPython・NumPy実装を解説。
 - [ChaCha20-Poly1305の解説と実装](./2019-05-17-chacha20poly1305.md) (`Concept | stable`) — AEAD暗号ChaCha20-Poly1305の採用背景と、ChaCha20・Poly1305の内部アルゴリズム、暗号化・検証の流れを解説。

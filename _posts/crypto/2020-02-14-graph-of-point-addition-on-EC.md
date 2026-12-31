@@ -5,10 +5,13 @@ type:          How-To
 description:   "SageMathのnotebook上で楕円曲線上の点の加算と2倍算を対話的にグラフ描画するワークシートの作成手順を解説。"
 tags:          [crypto, elliptic-curve, sagemath, visualization]
 status:        stable
-stale_after:   2024-09-03T00:00:00Z
+stale_after:   2029-12-31T00:00:00Z
 generated:
   by:          human:tex2e
   at:          2020-02-14T02:38:35Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:20:00Z
 date:          2020-02-14
 category:      Crypto
 cover:         /assets/cover4.jpg
@@ -40,6 +43,8 @@ SageMath で楕円曲線を描いて、その上で楕円曲線上の加算の�
 <img src="{{ site.baseurl }}/media/post/crypto/point-addition-on-EC-2.png" />
 <figcaption>楕円曲線上の2倍算のグラフ</figcaption>
 </figure>
+
+> **追記（2026年12月）**: 従来の SageNB（`sage` 内で `notebook()` を呼ぶ形式）は SageMath 9.2 以降で削除されています。現在の SageMath では `sage -n jupyterlab`（または `sage -n notebook`）で Jupyter を起動してください。下記の `@interact` コードは Jupyter 上でも利用できます。
 
 グラフの作り方は、まずSageMathを起動して、notebookを起動します。
 

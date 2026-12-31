@@ -4,6 +4,11 @@
 記事の新規作成・更新・鮮度検証・非推奨化を行った際は、`ruby scripts/okf.rb log` または手動追記で記録してください。
 
 ## 2026-12-31
+- **Update**: [_posts/crypto/2020-02-14-graph-of-point-addition-on-EC.md](./_posts/crypto/2020-02-14-graph-of-point-addition-on-EC.md) — SageNB（notebook()）廃止に伴うsage -n jupyterlab起動手順の注記を追記 (`antigravity/gemini`)
+- **Deprecation**: [_posts/crypto/2020-09-13-install-sage-on-ubuntu20.04.md](./_posts/crypto/2020-09-13-install-sage-on-ubuntu20.04.md) — Ubuntu 20.04サポート終了および24.04でのapt除外に伴いdeprecated化し、Miniforge/conda-forge推奨手順を追記 (`antigravity/gemini`)
+- **Deprecation**: [_posts/crypto/2019-08-11-install-sage-on-ubuntu.md](./_posts/crypto/2019-08-11-install-sage-on-ubuntu.md) — Ubuntu 16.04とPPA廃止に伴いdeprecated化し、Miniforge/conda-forge推奨手順を追記 (`antigravity/gemini`)
+- **Update**: [_posts/crypto/2019-09-06-wifi-wpa3.md](./_posts/crypto/2019-09-06-wifi-wpa3.md) — 誤記（Drangonfly/box）を修正し、SAE H2E・SAE-PK・Wi-Fi 6E/7必須化・CNSA 2.0の追記セクションを追加 (`antigravity/gemini`)
+- **Update**: [_posts/crypto/2019-07-15-my-number-card.md](./_posts/crypto/2019-07-15-my-number-card.md) — 2024〜2026年の制度動向（マイナ保険証移行・マイナ免許証・iPhoneのマイナンバーカード提供開始・次期カード検討）とデジタル庁公式出典を追記 (`antigravity/gemini`)
 - **Update**: [_posts/git/2023-12-09-gitattributes.md](./_posts/git/2023-12-09-gitattributes.md) — タイトルを「リポジトリ」に統一し、core.attributesFile設定の補足を追記 (`antigravity/gemini`)
 - **Update**: [_posts/git/2023-10-14-github-ssh-443-port.md](./_posts/git/2023-10-14-github-ssh-443-port.md) — ~/.ssh/confgのタイポを修正し、chmod 600のパーミッション設定を追記 (`antigravity/gemini`)
 - **Update**: [_posts/git/2023-06-24-create-diff-zip.md](./_posts/git/2023-06-24-create-diff-zip.md) — 削除ファイル除外（--diff-filter=ACMR）、日本語ファイル名（core.quotepath=false）、スペース対策（-zとxargs -0）の注意点を追記 (`antigravity/gemini`)

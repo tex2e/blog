@@ -4,11 +4,13 @@ title:         "SageMathをUbuntu 20.04にインストール"
 type:          How-To
 description:   "Ubuntu 20.04で古いPPAエラーを回避してaptからSageMathをインストールし、コンソール配色を変更する手順。"
 tags:          [crypto, sagemath, ubuntu, installation]
-status:        stable
-stale_after:   2025-03-13T00:00:00Z
+status:        deprecated
 generated:
   by:          human:tex2e
   at:          2020-09-12T13:10:50Z
+verified:
+  - by:        antigravity/gemini
+    at:        2026-12-31T04:20:00Z
 sources:
   - id:        ref-1
     resource:  https://askubuntu.com/questions/1031170/failing-to-install-sagemath-on-ubuntu-18-04-lts
@@ -27,6 +29,8 @@ photoswipe:    false
 # sitemap: false
 # feed:    false
 ---
+
+> **追記（2026年12月）**: Ubuntu 20.04 の標準サポートは終了しており、Ubuntu 24.04 では公式 apt リポジトリから `sagemath` パッケージが除外されています。現在の SageMath 公式推奨のインストール方法は Miniforge / `conda-forge` 経由です（`conda create -n sage sage` で環境を作成し、`conda activate sage && sage` で起動します）。以下は 2020 年当時の記録です。
 
 SageMath を Ubuntu 20.04 にインストールするときに Ubuntu 16.04 での手順でインストールしたらエラーが起きたので、解決する方法について備忘録をまとめます。
 
